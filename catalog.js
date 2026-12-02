@@ -21,7 +21,18 @@
       { id: "B", title: "Unit B", badge: "📦" },
       { id: "C", title: "At the farm", nick: "The farm", badge: "🐄" },
       { id: "D", title: "Unit D", badge: "📦" },
-      { id: "E", title: "Transportation", nick: "Transport", badge: "🚌" },
+      {
+        /* Unit E (branch unit-e, 2026-11-30–). Title from the sheet / handout "At the town". Rewards: "My Toy Garage" (approved, art not made yet). */
+        id: "E", title: "At the town", nick: "Town", badge: "🚌", ready: true,
+        cover: "assets/e1/img/scene-main.webp",
+        lessons: [
+          { id: "E1", title: "What colour is it?", skills: ["L", "S"], file: "lessons/e1.js", ready: true, cover: "assets/e1/img/item-bus.webp" },
+          { id: "E2", title: "A blue train!", skills: ["R", "W"] },
+          { id: "E3", title: "Town helpers", skills: ["L", "S"] },
+          { id: "E4", title: "Big, small, fast, slow", skills: ["R", "W"] },
+          { id: "E5", title: "Vehicle show", skills: ["L", "S", "R", "W"], review: true }
+        ]
+      },
       {
         /* Unit F (F1 built 2026-11-26, F2 2026-11-30 on branch unit-f; F3–F5 next). No unit backgrounds / rewards / logo yet (Image Pipeline after the lessons). */
         id: "F", title: "People around us", nick: "People", badge: "👪", ready: true,

@@ -1286,18 +1286,26 @@
     const root = h("div", { class: "st st-recap" });
     const words = step.words || Object.keys(L.words);
     const grid = tileGrid(words.length);
+    /* mid-part (E1 "Tap the colours": more steps of the part follow) — no PLAY AGAIN (it would restart the part), no "complete" jingle,
+       Kim says step.instruction, a heard card turns blue and the bar fills; CONTINUE shows once every word was heard (like the Explore
+       panel; its place is kept, so nothing jumps) and the teacher's record gets the words heard. A recap that ends its part is unchanged. */
+    const mid = !!(steps[idx + 1] && steps[idx + 1].block === step.block), heard = new Set();
+    const bar = h("i", { style: `width:${mid ? 0 : 100}%` });
     words.forEach((w) => {
       const t = wordTile(w);
-      t.onclick = () => { t.classList.remove("bounce"); void t.offsetWidth; t.classList.add("bounce"); Audio_.word(w); };
+      t.onclick = () => { t.classList.remove("bounce"); void t.offsetWidth; t.classList.add("bounce"); Audio_.word(w); if (mid) { t.classList.add("heard"); heard.add(w); bar.style.width = (100 * heard.size / words.length) + "%"; syncC(); } };
       grid.append(t);
     });
     const first = steps.findIndex((s) => s.block === step.block);
-    root.append(h("div", { class: "px-top st-ctop" }, iconBtn("px-x", "✕", "Back to the map", () => showMap()), h("span", { class: "px-prog" }, h("i", { style: "width:100%" }))),
+    const cont = h("button", { class: "px-btn red", type: "button", onclick: () => { if (mid) Results.put(step.id, { heard: [...heard], total: words.length }); endRecap(step); } }, "CONTINUE");
+    function syncC() { cont.style.visibility = !mid || heard.size >= words.length ? "" : "hidden"; }
+    syncC();
+    root.append(h("div", { class: "px-top st-ctop" }, iconBtn("px-x", "✕", "Back to the map", () => showMap()), h("span", { class: "px-prog" }, bar)),
       h("h2", { class: "st-h" }, wordsTitle(step)), h("div", { class: "st-gridwrap" }, grid),
-      h("div", { class: "st-cfoot two" }, h("button", { class: "px-btn white", type: "button", onclick: () => go(first) }, "PLAY AGAIN"),
-        h("button", { class: "px-btn red", type: "button", onclick: () => endRecap(step) }, "CONTINUE")));
+      mid ? h("div", { class: "st-cfoot" }, cont)
+        : h("div", { class: "st-cfoot two" }, h("button", { class: "px-btn white", type: "button", onclick: () => go(first) }, "PLAY AGAIN"), cont));
     main.append(root);
-    Audio_.sfx("complete");
+    if (mid) playSafe(() => kimVoice(step.instruction)); else Audio_.sfx("complete");
   };
   /* the recap ends its part (Vocabulary): the part's own Done screen follows, with its stamp (F4) */
   function endRecap(step) {
@@ -1359,7 +1367,9 @@
   /* ---------- speaking checks used by ANSWER: BE + every food (+ verb), or the short answer ---------- */
   /* they / we / you + are (F1+): speech recognition often writes "they're" as "there're" / "there are" and "we're" as "were" */
   const BE_RX = { he: /\bhe ?'?s\b|\bhe is\b|\bhis\b|\bhes\b/, she: /\bshe ?'?s\b|\bshe is\b|\bshes\b/, it: /\bit ?'?s\b|\bit is\b|\bits\b/, i: /\bi ?'?m\b|\bi am\b|\bim\b|\bam\b/,
-    they: /\bthey ?'?re\b|\bthey are\b|\btheyre\b|\bthere are\b|\bthere ?'?re\b/, we: /\bwe ?'?re\b|\bwe are\b|\bwere\b/, you: /\byou ?'?re\b|\byou are\b|\byoure\b|\byour\b/ };
+    they: /\bthey ?'?re\b|\bthey are\b|\btheyre\b|\bthere are\b|\bthere ?'?re\b|\btheir\b|\bthere\b(?!'s| is\b| isn| was)/,   /* their / there: how speech recognition often writes "they're" (E1 QA) */ we: /\bwe ?'?re\b|\bwe are\b|\bwere\b/, you: /\byou ?'?re\b|\byou are\b|\byoure\b|\byour\b/,
+    /* E1+ (opt-in by item s:"sg" / "pl"): a noun subject — "The bus is yellow." / "The cars are pink." The noun is one of the item's foods; the item gives its model + the step a beLine */
+    sg: /\bis\b|\w's\b/, pl: /\bare\b|\w ?'re\b/ };
   const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're" };
   /* adjective words (G1: big, tall…) have no -ing verb: the model sentence uses the full form "He is big." (as the G1 slides) */
   const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are" };
@@ -1909,7 +1919,7 @@
     return wid ? { word: wid, text: p.words[wid].label } : null;
   }
   const keyText = (k) => (k ? (k.then ? k.text + " " + k.then.text : k.text) : "");
-  const playKey = (p, k) => (!k ? Promise.resolve() : k.word ? Audio_.file(wordSrc(p, k.word))
+  const playKey = (p, k) => (!k ? Promise.resolve() : k.word ? (p.words[k.word].audio ? Audio_.file(wordSrc(p, k.word)) : Audio_.speak(k.text))   /* words without their own mp3 (Units E–H): the narrator reads the label, like Audio_.word */
     : Audio_.speak(k.text, k.who).then(() => (k.then ? sleep(250).then(() => Audio_.speak(k.then.text, k.then.who)) : null)));
   /* the sentence a lesson's cart says on the street: the lesson's first grammar model sentence
    * (avoid = sentences earlier carts already say: a reading lesson that reuses the same cards takes its next card) */
