@@ -203,7 +203,10 @@
         if (gaps.includes(k)) { const s = h("span", { class: "px-slot empty tap" }); s.dataset.want = c; slots.push(s); wordEl.append(s); }
         else wordEl.append(h("span", { class: "px-slot given" }, c));
       });
-      const pool = shuffle(slots.map((s) => s.dataset.want).concat([...(it.decoys || "")]));
+      const want = slots.map((s) => s.dataset.want);
+      /* never deal the letters already in order (a 3-letter word did that 1 time in 6) */
+      let pool = shuffle(want.concat([...(it.decoys || "")]));
+      for (let k = 0; k < 30 && new Set(want).size > 1 && pool.slice(0, want.length).join("") === want.join(""); k++) pool = shuffle(pool);
       tilesEl.innerHTML = "";
       state = { it, w, slots, checks: 0, hinted: false };
       const tiles = pool.map((c) => { const t = h("button", { class: "px-chip px-tile", type: "button" }, c); t.dataset.c = c; tilesEl.append(t); return t; });
@@ -332,7 +335,8 @@
   };
 
   /* ======================= SORT (P8: three trays, one item at a time) =======================
-   * step: { trays: [{ id, label, start: wordId, say }], items: [wordIds], showWords, nameAfter: true → tray names appear only at the end }
+   * step: { trays: [{ id, label, start: wordId, say }], items: [wordIds], showWords, nameAfter: true → tray names appear only at the end,
+   *         textFirst: true → the card shows only the words; its picture appears after the right tray (so it can't be matched by picture) }
    * The item is big in the middle; tap the tray it belongs to (word.group). The trays show their first item and "?" until named.
    */
   TYPES.sort = function (step, run) {
@@ -342,10 +346,11 @@
     const pic = h("img", { alt: "" });
     const wordEl = h("span", { class: "px-read" });
     const spk = P.speaker("xs", () => (step.skill === "L" || answered ? Audio_.word(items[r]) : instr(step)()), "Listen");
-    const card = h("div", { class: "px-obj sortpic" }, pic);
+    const txt = h("span", { class: "px-sorttxt" });
+    const card = h("div", { class: "px-obj sortpic" + (step.textFirst ? " txt" : "") }, pic, step.textFirst ? txt : null);
     const left = h("div", { class: "px-left" });
     const trayEls = {};
-    const traysEl = h("div", { class: "px-trays" + (step.trays.length === 4 ? " n4" : "") });   /* 4 trays (F2 man / woman / boy / girl): one row, 2 × 2 on a narrow phone */
+    const traysEl = h("div", { class: "px-trays" + (step.trays.length === 4 ? " n4" : step.trays.length === 2 ? " n2" : "") });   /* 4 trays (F2 man / woman / boy / girl): one row, 2 × 2 on a narrow phone; 2 trays: centred pair */
     step.trays.forEach((t) => {
       const n = h("span", { class: "px-tcount" }, "");
       const name = h("span", { class: "px-tname" }, step.nameAfter ? "?" : t.label);
@@ -354,7 +359,7 @@
       traysEl.append(el);
     });
     P.body.append(h("div", { class: "px-head grow" }, h("div", { class: "px-pic" }, card),
-      h("div", { class: "px-say" }, spk, step.showWords !== false ? h("span", { class: "px-sent" }, wordEl) : null)),
+      h("div", { class: "px-say" }, spk, step.showWords !== false && !step.textFirst ? h("span", { class: "px-sent" }, wordEl) : null)),
       h("div", { class: "px-opts trays" }, traysEl), left);
     const intro = P.intro(step.intro);
     let wrong = 0, locked = true;
@@ -363,7 +368,7 @@
       if (r >= items.length) return end();
       P.progress(r, items.length); answered = false; wrong = 0;
       const w = items[r];
-      pic.src = img(word(w).img); wordEl.textContent = word(w).label;
+      pic.src = img(word(w).img); wordEl.textContent = word(w).label; txt.textContent = word(w).label; card.classList.toggle("txt", !!step.textFirst);
       card.animate([{ transform: "scale(.85)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260 });
       const more = items.length - r - 1;
       left.textContent = more ? more + " more" : "Last one!";
@@ -377,6 +382,7 @@
         const w = items[r];
         if (word(w).group === id) {
           locked = true; res[r] = wrong === 0; answered = true;
+          if (step.textFirst) card.classList.remove("txt");
           t.count++; t.n.textContent = "+" + t.count; Audio_.sfx("sticker-place");
           t.el.classList.add("ok"); setTimeout(() => t.el.classList.remove("ok"), 900);
           await P.sheet({ ok: true, text: word(w).label, play: () => Audio_.word(w), auto: async (still) => { await sleep(200); if (still()) await Audio_.word(w); } });

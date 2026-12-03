@@ -1,72 +1,7 @@
 [
  {
-  "voice": "narrator",
-  "text": "red",
-  "id": "u110"
- },
- {
-  "voice": "narrator",
-  "text": "blue",
-  "id": "u111"
- },
- {
-  "voice": "narrator",
-  "text": "yellow",
-  "id": "u112"
- },
- {
-  "voice": "narrator",
-  "text": "green",
-  "id": "u113"
- },
- {
-  "voice": "narrator",
-  "text": "grey",
-  "id": "u114"
- },
- {
-  "voice": "narrator",
-  "text": "white",
-  "id": "u115"
- },
- {
-  "voice": "narrator",
-  "text": "purple",
-  "id": "u116"
- },
- {
-  "voice": "narrator",
-  "text": "pink",
-  "id": "u117"
- },
- {
-  "voice": "narrator",
-  "text": "orange",
-  "id": "u118"
- },
- {
-  "voice": "narrator",
-  "text": "black",
-  "id": "u119"
- },
- {
-  "voice": "narrator",
-  "text": "brown",
-  "id": "u120"
- },
- {
   "voice": "kim",
-  "text": "Tap a colour and listen!",
-  "id": "u121"
- },
- {
-  "voice": "kim",
-  "text": "Look at picture two again. Which vehicle? What colour?",
-  "id": "u122"
- },
- {
-  "voice": "kim",
-  "text": "Look at picture two again. Try again!",
-  "id": "u123"
+  "text": "Red, blue, green, grey: use a!",
+  "id": "u207"
  }
 ]

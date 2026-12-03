@@ -289,8 +289,14 @@ button.px-card:active{transform:translateY(2px)}
 .px-tray.named{border-style:solid;border-color:var(--green);color:var(--green-d);background:#fff}
 .px-trays.n4{grid-template-columns:repeat(4,minmax(0,1fr));max-width:720px}
 @media (max-width:540px){.px-trays.n4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.px-trays.n2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:380px;margin-inline:auto}   /* 2 trays: a centred pair, same tray size as 3 */
+.sortpic .px-sorttxt{display:none}
+.sortpic.txt img{visibility:hidden}   /* textFirst: read the words first, the picture comes after the right tray */
+.sortpic.txt .px-sorttxt{display:flex;position:absolute;inset:0;align-items:center;justify-content:center;text-align:center;padding:10%;
+  font:700 max(24px,calc(34 * var(--u)))/1.2 var(--read);color:var(--ink);text-wrap:balance}
 .px-tcount{position:absolute;top:6px;right:9px;font-size:13px;font-weight:800;color:var(--blue-d)}
 .px-left{flex:none;min-height:1.4em;font-size:14px;font-weight:700;color:var(--mute)}
+.px-sort .px-left{text-align:center}
 /* gaptext: picture · passage card (≤ 3 sentences) · words · page dots */
 .px-passage{flex:none;width:100%;border:3px solid var(--line);border-radius:24px;background:#fff;box-shadow:0 4px 0 var(--edge);padding:calc(12 * var(--u)) calc(16 * var(--u)) calc(14 * var(--u))}
 .px-ptitle{display:flex;align-items:center;gap:10px;margin-bottom:4px}
@@ -461,7 +467,10 @@ button.px-card:active{transform:translateY(2px)}
   .px-spell .px-main > :not(.px-head),.px-build .px-main > :not(.px-head),.px-gap .px-main > :not(.px-head),.px-sort .px-main > :not(.px-head){grid-column:2}
   .px-gap .px-ptext{font-size:18px;line-height:1.9}
   .px-spell .px-main > .px-spellhead{width:100%;justify-content:center}
-  .px-gap .px-head .px-pic{display:none}
+  /* gaptext: passage left; the picture (it holds the answer) small and right, above the word chips */
+  .px-gap .px-main > .px-head{display:contents}
+  .px-gap .px-head > .px-passage{grid-column:1;grid-row:1 / span 4;align-self:start}
+  .px-gap .px-head > .px-pic{grid-column:2;grid-row:1;aspect-ratio:auto;height:calc(36 * var(--vh));max-height:none;min-height:0}   /* leaves room for a 2nd row of word chips */
   .px-gap .px-main{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}
   .px-tray{height:88px}
   .px-build .px-main{row-gap:6px}
