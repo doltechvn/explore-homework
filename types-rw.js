@@ -363,15 +363,17 @@
       h("div", { class: "px-opts trays" }, traysEl), left);
     const intro = P.intro(step.intro);
     let wrong = 0, locked = true;
+    function paint(w) {
+      pic.src = img(word(w).img); wordEl.textContent = word(w).label; txt.textContent = word(w).label; card.classList.toggle("txt", !!step.textFirst);
+      const more = items.length - items.indexOf(w) - 1;
+      left.textContent = more ? more + " more" : "Last one!";
+    }
     function show() {
       if (!X.alive(run)) return;
       if (r >= items.length) return end();
       P.progress(r, items.length); answered = false; wrong = 0;
       const w = items[r];
-      pic.src = img(word(w).img); wordEl.textContent = word(w).label; txt.textContent = word(w).label; card.classList.toggle("txt", !!step.textFirst);
-      card.animate([{ transform: "scale(.85)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260 });
-      const more = items.length - r - 1;
-      left.textContent = more ? more + " more" : "Last one!";
+      if (!(r === 0 && shown0)) { paint(w); card.animate([{ transform: "scale(.85)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260 }); }
       Object.values(trayEls).forEach((t) => t.el.classList.remove("px-hint"));
       locked = false;
       if (step.skill === "L") P.play(spk, () => Audio_.word(w));
@@ -408,6 +410,7 @@
       if (!X.alive(run)) return;
       finish(P, step, res, items.length, { wrong: res.filter((x) => !x).length }, step.doneLine || "Well done!");
     }
+    paint(items[0]); const shown0 = true;   /* first card on screen (not tappable: locked + .pre) while Kim reads the instruction */
     intro.then(() => { if (X.alive(run)) show(); });
   };
 
@@ -434,13 +437,18 @@
       const spk = P.speaker("xs", () => (answered ? X.playSafe(() => say(cur.line)) : instr(step)()), "Listen");
       const textEl = h("div", { class: "px-ptext" });
       const gaps = [];
+      let glue = null;   /* the punctuation right after a gap stays on the gap's line (a lone "." used to wrap) */
       cur.text.split(/(\{[a-z\-|,]+\})/).forEach((part) => {
         const m = part.match(/^\{([a-z\-]+)(?:\|([a-z\-,]+))?\}$/);
         if (m) {
           const g = h("button", { class: "px-gapslot", type: "button", "aria-label": "Gap " + (gaps.length + 1) }, "");
           g.dataset.want = m[1]; g.dataset.opts = [m[1], ...(m[2] ? m[2].split(",") : [])].join(",");
-          gaps.push(g); textEl.append(g);
-        } else textEl.append(part);
+          gaps.push(g); glue = h("span", { class: "px-nowrap" }, g); textEl.append(glue);
+        } else {
+          const p = glue && part.match(/^[.,!?;:]+/);
+          if (p) { glue.append(p[0]); part = part.slice(p[0].length); }
+          glue = null; if (part) textEl.append(part);
+        }
       });
       const chips = h("div", { class: "px-bank" });
       const dots = h("div", { class: "px-dots", "aria-label": `Page ${pg + 1} of ${pages.length}` }, pages.map((x, k) => h("i", { class: k === pg ? "on" : k < pg ? "done" : "" })));
