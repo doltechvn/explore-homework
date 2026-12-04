@@ -22,7 +22,18 @@
       { id: "A", title: "At school", badge: "🎒" },
       { id: "B", title: "Unit B", badge: "📦" },
       { id: "C", title: "At the farm", nick: "The farm", badge: "🐄" },
-      { id: "D", title: "Unit D", badge: "📦" },
+      {
+        /* Unit D (D1 built 2026-12-03 on branch unit-d; D2–D5 next). No unit backgrounds / rewards ("My Garden") / logo yet (Image Pipeline after the lessons). */
+        id: "D", title: "At the market", nick: "Market", badge: "🍎", ready: true,
+        cover: "assets/d1/img/scene-market.webp",
+        lessons: [
+          { id: "D1", title: "Fruits", skills: ["L", "S"], file: "lessons/d1.js", ready: true, cover: "assets/d1/img/scene-table.webp", bg: "assets/d1/img/bg-shop.webp" },
+          { id: "D2", title: "Read and write: fruits", skills: ["R", "W"], file: "lessons/d2.js" },
+          { id: "D3", title: "Vegetables", skills: ["L", "S"], file: "lessons/d3.js" },
+          { id: "D4", title: "Read and write: vegetables", skills: ["R", "W"], file: "lessons/d4.js" },
+          { id: "D5", title: "Market day", skills: ["L", "S", "R", "W"], file: "lessons/d5.js", review: true }
+        ]
+      },
       { id: "E", title: "Transportation", nick: "Transport", badge: "🚌" },
       {
         /* Unit F (F1 built 2026-11-26, F2 + F3 2026-11-30, F4 + F5 2026-12-01 on branch unit-f). Rewards: pets → "My Pet Park"

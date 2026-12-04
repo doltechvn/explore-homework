@@ -1358,9 +1358,15 @@
   }
 
   /* ---------- speaking checks used by ANSWER: BE + every food (+ verb), or the short answer ---------- */
+  /* one spoken answer → lower case, letters / apostrophes only. D1: speech recognition writes numbers as digits ("There is 1 banana",
+     "2 hands") and drops the apostrophe ("theres") → words first, so "one" / "two" / "there's" are checked like the spoken words */
+  const NUM_W = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+  const normSay = (t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/\b\d+\b/g, (d) => NUM_W[+d] || d).replace(/\btheres\b/g, "there's").replace(/[^a-z' ]/g, " ") + " ";
   /* they / we / you + are (F1+): speech recognition often writes "they're" as "there're" / "there are" and "we're" as "were" */
   const BE_RX = { he: /\bhe ?'?s\b|\bhe is\b|\bhis\b|\bhes\b/, she: /\bshe ?'?s\b|\bshe is\b|\bshes\b/, it: /\bit ?'?s\b|\bit is\b|\bits\b/, i: /\bi ?'?m\b|\bi am\b|\bim\b|\bam\b/,
-    they: /\bthey ?'?re\b|\bthey are\b|\btheyre\b|\bthere are\b|\bthere ?'?re\b/, we: /\bwe ?'?re\b|\bwe are\b|\bwere\b/, you: /\byou ?'?re\b|\byou are\b|\byoure\b|\byour\b/ };
+    they: /\bthey ?'?re\b|\bthey are\b|\btheyre\b|\bthere are\b|\bthere ?'?re\b|\btheir\b|\bthere\b(?!'s| is\b| isn| was)/,   /* their / there: how speech recognition often writes "they're" (E1 QA) */ we: /\bwe ?'?re\b|\bwe are\b|\bwere\b/, you: /\byou ?'?re\b|\byou are\b|\byoure\b|\byour\b/,
+    /* E1+ (opt-in by item s:"sg" / "pl"): a noun subject — "The bus is yellow." / "The cars are pink." The noun is one of the item's foods; the item gives its model + the step a beLine */
+    sg: /\bis\b|\w's\b/, pl: /\bare\b|\w ?'re\b/ };
   const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're" };
   /* adjective words (G1: big, tall…) have no -ing verb: the model sentence uses the full form "He is big." (as the G1 slides) */
   const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are" };
@@ -1377,7 +1383,7 @@
   const NOT_RX = /\b(not|isn'?t|aren'?t|isnt|arent)\b/;
   /* neg: undefined = no polarity check (every lesson before F5) · true / false = the answer must be negative / positive (else "polar") */
   function judgeSentence(alts, subj, foods, verbs, pool = ["eating", "drinking"], who = false, neg) {
-    const norm = alts.map((t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z' ]/g, " ") + " ");
+    const norm = alts.map(normSay);
     /* sayRx (G5): regexes the word must match instead of say — "is big" counts, "two big hands" does not.
      * nearRx: a looser match for the hints only ("big" / "he big" → "Full sentence, please!", not "Look at the picture again") */
     const has = (t, f) => { const w = L.words[f]; return !(w.reject && w.reject.some((x) => t.includes(x))) && (w.sayRx ? w.sayRx.some((r) => new RegExp(r).test(t)) : w.say.some((k) => t.includes(k))); };
@@ -1402,7 +1408,7 @@
   /* sNot (G, opt-in by step.sNot): "No, she's not." is right too (is only — "No, he's not" is no answer to "Has he got…?") */
   function judgeShort(alts, it, sNot = false) {
     const yes = it.short.startsWith("Yes"), aux = auxOf(it);
-    const norm = alts.map((t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z' ]/g, " ") + " ");
+    const norm = alts.map(normSay);
     const yn = (t) => (yes ? /\b(yes|yeah|yep)\b/ : /\b(no|nope)\b/).test(t);
     const tail = (t) => yes ? new RegExp("\\b" + it.s + " " + aux + "\\b").test(t)   /* "Yes, she's" is the STS Insights error → not accepted */ && !new RegExp(aux + "n'?t|" + aux + " not").test(t)
                             : new RegExp("\\b" + it.s + " (" + aux + "n'?t|" + aux + " not|" + aux + "nt)\\b|\\b" + aux + "n'?t\\b").test(t);
@@ -1743,7 +1749,7 @@
     const verbOf = (f) => L.words[f].verb || "eating";
     const model = (it) => `${pron[it.s]}${it.s === "i" ? "'m" : "'s"} ${verbOf(it.f)} ${L.words[it.f].label}.`;
     function judge(alts, it) {
-      const norm = alts.map((t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z' ]/g, " ") + " ");
+      const norm = alts.map(normSay);
       const w = L.words[it.f];
       const hasFood = (t) => !(w.reject && w.reject.some((x) => t.includes(x))) && w.say.some((k) => t.includes(k));
       const vb = verbOf(it.f), other = vb === "eating" ? "drinking" : "eating";
@@ -1835,7 +1841,7 @@
     }
     return speaking(step, run, P, {
       items, speaker: spk, intro: step.intro, maxMs: 9000,
-      doneLine: "Well done! You can ask and answer!", praise: ["Great answer!", "Well done!", "Super!"],
+      doneLine: step.doneLine || "Well done! You can ask and answer!", praise: ["Great answer!", "Well done!", "Super!"],
       aa: (it) => it.q,
       paint: (it, tk, live) => { paintPic(it); if (live) pic.animate([{ opacity: 0, transform: "scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 300 }); },
       ask: (it) => Audio_.speak(it.q, "kim"),
