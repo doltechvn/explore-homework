@@ -112,6 +112,8 @@
     },
     /* a word with no recording yet (new unit, before the Voice Pipeline) → its label through speak() (recorded line or TTS) */
     word(id) { const a = L.words[id].audio; if (!a) return this.speak(L.words[id].label); return this.file((a.startsWith("@") ? "assets/" + a.slice(1) : L.aud + a) + ".mp3"); },
+    /* E3: a word's real-world sound (siren, rotor, horn…) — words.<id>.sound = mp3 path like audio; nothing when it has none */
+    sound(id) { const a = L.words[id] && L.words[id].sound; if (!a) return Promise.resolve(); return this.file((a.startsWith("@") ? "assets/" + a.slice(1) : L.aud + a) + ".mp3"); },
     sfx(name) { try { const a = new Audio(ver("assets/i1/audio/sfx-" + name + ".mp3"));   /* one shared set of sound effects */ a.volume = .6; a.play().catch(() => {}); } catch (e) {} },
     /* who: "narrator" | "kim" */
     speak(text, who = "narrator") {
@@ -912,6 +914,7 @@
       if (c.food && c.wordFirst) { await Audio_.word(c.food); if (tk !== token) return; await sleep(250); if (tk !== token) return; await Audio_.line(c.line); }
       else if (c.food) await Audio_.word(c.food);
       else if (c.line) await Audio_.line(c.line);
+      if (c.sound && tk === token) { await sleep(150); if (tk === token) await Audio_.sound(c.sound); }   /* E3: cue.sound = a word id → its real sound */
     };
     /* an open cart: its foods stand on the counter as Kim names them (same row as Explore vocab) */
     const cartOf = (scene) => (L.street && L.street.carts ? L.street.carts.find((x) => x.scene === scene) : null) || null;
@@ -1109,11 +1112,13 @@
         }
       }
     }
+    let hearTok = 0;
     async function hear(w, el) {
-      Audio_.stop();
+      Audio_.stop(); const t = ++hearTok;
       const fresh = !heard.has(w);
       if (fresh) { heard.add(w); Results.put(step.id, { heard: [...heard] }); fillSlot(w, el); drawBar(); }
       await Audio_.word(w);
+      if (step.sounds && L.words[w].sound) { await sleep(150); if (t === hearTok && alive(run)) await Audio_.sound(w); }   /* E3: tap → the word, then its real sound (not if another word was tapped meanwhile) */
     }
     function streetView() {
       backBtn.hidden = true;
@@ -1159,7 +1164,7 @@
       placeCounter();
       cam.show(c.scene, cartFocus());
     }
-    backBtn.onclick = () => { Audio_.stop(); streetView(); };
+    backBtn.onclick = () => { Audio_.stop(); hearTok++; streetView(); };   /* hearTok: a vehicle sound still waiting (E3 sounds) is not played on the street */
     /* panel: every word card; tap = hear */
     function panel() {
       const grid = tileGrid(all.length);
@@ -1423,7 +1428,7 @@
     P.aa(step.instruction || step.intro);
     function optionsFor(t) {
       const set = [t, L.confusable[t]];
-      const rest = shuffle(Object.keys(L.words).filter((w) => !set.includes(w)));
+      const rest = shuffle((step.pool || Object.keys(L.words)).filter((w) => !set.includes(w)));   /* pool (E3, opt-in): the words a 3rd bubble may be — not the colour words */
       while (set.length < step.options) set.push(rest.pop());
       return shuffle(set);
     }
@@ -1694,12 +1699,18 @@
     };
   }
 
-  /* ---------- SAY (P10): picture → the child says the word ---------- */
+  /* ---------- SAY (P10): picture → the child says the word ----------
+   * step.sounds (E3 What's that sound?, opt-in): the card shows the word's `shadow` (a silhouette) and each turn plays its `sound`
+   * (a real vehicle sound, mp3) before Kim asks; 💡 (shown once the sound has played) shows the real picture (counted as a hint); the answer shows it too. */
   TYPES.say = function (step, run) {
-    const P = practice(step, { cls: "px-speak" });
+    const P = practice(step, { cls: "px-speak" + (step.sounds ? " px-sounds" : "") });
     const spk = P.speaker("md");
     const pic = h("img", { alt: "" });
-    P.body.append(h("div", { class: "px-head" }, spk), h("div", { class: "px-stage" }, h("div", { class: "px-obj big" }, pic)));
+    const bulb = step.sounds ? h("button", { class: "px-bulb", type: "button", "aria-label": "Hint", hidden: true }, "💡") : null;
+    const card = h("div", { class: "px-obj big" }, pic, bulb);
+    P.body.append(h("div", { class: "px-head" }, spk), h("div", { class: "px-stage" }, card));
+    let hints = 0;
+    const showReal = (w) => { pic.src = img(L.words[w].img); card.classList.remove("hid"); };
     function matches(list, w) {
       const word = L.words[w];
       return list.some((t) => {
@@ -1708,17 +1719,32 @@
         return word.say.some((k) => s.includes(k));
       });
     }
-    return speaking(step, run, P, {
+    const ctl = speaking(step, run, P, {
       items: shuffle(step.items), speaker: spk, intro: step.intro || step.instruction, maxMs: 7000,
       doneLine: step.doneLine || "Well done! You said all the food words!", praise: ["Great!", "Well done!", "Yes!", "Super!"],
       aa: () => step.instruction || step.ask || "What's this?",
-      paint: (w, tk, anim) => { pic.src = img(L.words[w].img); if (anim) pic.animate([{ transform: "scale(.7)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 300, easing: "ease-out" }); },
-      ask: (w, mode) => Audio_.speak(mode === "mic" ? (step.ask || "What's this?") : "What's this? Say it out loud!", "kim"),
+      paint: (w, tk, anim) => {
+        if (step.sounds) { pic.src = img(L.words[w].shadow); card.classList.add("hid"); bulb.hidden = true; bulb.classList.remove("used"); bulb.dataset.w = w; }
+        else pic.src = img(L.words[w].img);
+        if (anim) pic.animate([{ transform: "scale(.7)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 300, easing: "ease-out" });
+      },
+      ask: async (w, mode) => {
+        if (step.sounds) { await Audio_.sound(w); if (bulb.dataset.w === w && card.classList.contains("hid")) bulb.hidden = false; await sleep(200); }   /* 💡 only after the sound: the picture is no way round listening (QA E3) */
+        return Audio_.speak(mode === "mic" || step.sounds ? (step.ask || "What's this?") : "What's this? Say it out loud!", "kim");   /* sounds: one recorded line (the note on screen says "say it out loud") */
+      },
+      onReveal: step.sounds ? (w) => { showReal(w); bulb.hidden = true; } : null,
+      extra: step.sounds ? () => ({ hints }) : null,
       judge: (alts, w) => matches(alts, w) || "Hmm… try again!",
       model: (w) => L.words[w].label,
       playModel: (w) => Audio_.word(w),
       missLines: () => ["Listen!", null, "Say it with me next time!"]
-    }).cleanup;
+    });
+    if (bulb) bulb.onclick = () => {
+      if (!bulb.classList.contains("used")) hints++;
+      bulb.classList.add("used"); showReal(bulb.dataset.w);
+      ctl.hold(() => sleep(300));
+    };
+    return ctl.cleanup;
   };
 
   /* ---------- LID (P11): shadow on the plate → full sentence (BE + food) → the lid lifts · Snack Machine (style "slot") ---------- */
@@ -1844,11 +1870,17 @@
         /* a short answer has no foods → no verb to check (H5 Let's Play Cards mixes short answers with checkVerb: crashed before) */
         const verbs = step.checkVerb && !it.short ? [...new Set(partsOf(it).map((p) => p.verb))] : null;
         const whoLine = it.whoLine || step.whoLine;   /* per item (G5: the robot) or per step */
-        let v = it.short ? judgeShort(alts, it, step.sNot) : judgeSentence(alts, it.s, it.foods, verbs, step.verbSet, !!whoLine);
+        /* not (E3 "Is it red or purple?", opt-in per item): the other colour said too ("It's red or purple") is no answer → foodLine */
+        const notSaid = (t) => it.not.some((f) => L.words[f].say.some((k) => (" " + t.toLowerCase().replace(/[^a-z' ]/g, " ") + " ").includes(k)));
+        const use = it.not && !it.short ? alts.filter((t) => !notSaid(t)) : alts;
+        let v = it.short ? judgeShort(alts, it, step.sNot) : judgeSentence(use, it.s, it.foods, verbs, step.verbSet, !!whoLine);
         if (v === "ok") return true;
+        if (use !== alts && judgeSentence(alts, it.s, it.foods, verbs, step.verbSet) === "ok") return step.foodLine || "Look at the picture again. Try again!";
         /* alsoOk: other things in the picture that are right too (H1: "He's wearing a T-shirt" when the model says trousers) */
         if (!it.short && it.alsoOk && it.alsoOk.some((f) => judgeSentence(alts, it.s, [f], verbs, step.verbSet) === "ok")) return true;
         if (whoLine && v !== "who" && !it.short && it.alsoOk && it.alsoOk.some((f) => judgeSentence(alts, it.s, [f], verbs, step.verbSet, true) === "who")) v = "who";   /* "She is young" for Kai (young = alsoOk) */
+        /* ynLine (E3 "Is it red or blue?", opt-in): "Yes" / "No" and no colour → its own hint, not "Look at the picture" */
+        if (step.ynLine && !it.short && v === "food" && alts.some((t) => /\b(yes|yeah|yep|no|nope)\b/i.test(t))) return step.ynLine;
         const pv = it.short ? "" : partsOf(it)[0].verb;   /* got (G3+) · an -ing verb (I, H) · none = an adjective (G1) */
         return v === "who" ? whoLine : v === "verb" ? (step.verbLine || "Eating or drinking? Try again!") : v === "yn" ? "Yes or no? Look again!" : v === "short" ? (it.short.startsWith("Yes") ? `Say: Yes, ${it.s} ${auxOf(it)}!` : `Say: No, ${it.s} ${auxOf(it)}n't!`)
           : v === "be" ? (step.beLine || it.beLine) ? (it.beLine || step.beLine) : (pv === "got" ? `Full sentence, please! ${PRON_GOT[it.s]} got…` : pv ? `Full sentence, please! ${PRON[it.s]} ${pv}…` : `Full sentence, please! ${FULL[it.s]}…`)

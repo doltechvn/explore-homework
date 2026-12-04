@@ -28,7 +28,7 @@
         lessons: [
           { id: "E1", title: "What colour is it?", skills: ["L", "S"], file: "lessons/e1.js", ready: true, cover: "assets/e1/img/item-bus.webp" },
           { id: "E2", title: "A blue train!", skills: ["R", "W"], file: "lessons/e2.js", ready: true, cover: "assets/e2/img/g-train-orange.webp" },
-          { id: "E3", title: "Town helpers", skills: ["L", "S"] },
+          { id: "E3", title: "Town helpers", skills: ["L", "S"], file: "lessons/e3.js", ready: true, cover: "assets/e3/img/item-fire-truck.webp" },
           { id: "E4", title: "Big, small, fast, slow", skills: ["R", "W"] },
           { id: "E5", title: "Vehicle show", skills: ["L", "S", "R", "W"], review: true }
         ]
