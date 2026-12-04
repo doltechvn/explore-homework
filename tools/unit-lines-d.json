@@ -1,22 +1,292 @@
 [
  {
   "voice": "kim",
-  "text": "Look at the basket again. One, some or lots? Which fruit?",
-  "id": "u077"
+  "text": "Hooray! You can read and write the fruit words!",
+  "id": "u081"
  },
  {
   "voice": "kim",
-  "text": "One banana: there is a banana! Try again!",
-  "id": "u078"
+  "text": "Let's read the fruit words!",
+  "id": "u082"
+ },
+ {
+  "voice": "narrator",
+  "text": "The word grapes ends with E and S.",
+  "id": "u083"
+ },
+ {
+  "voice": "narrator",
+  "text": "Orange ends with G and E.",
+  "id": "u084"
+ },
+ {
+  "voice": "narrator",
+  "text": "Pear. Look! The E and the A are together.",
+  "id": "u085"
+ },
+ {
+  "voice": "narrator",
+  "text": "Apple has two P's.",
+  "id": "u086"
+ },
+ {
+  "voice": "narrator",
+  "text": "Banana. B, A, N, A, N, A!",
+  "id": "u087"
+ },
+ {
+  "voice": "narrator",
+  "text": "Mango ends with O.",
+  "id": "u088"
+ },
+ {
+  "voice": "narrator",
+  "text": "Pineapple. Pine… and apple!",
+  "id": "u089"
+ },
+ {
+  "voice": "narrator",
+  "text": "Coconut. Coco… and nut!",
+  "id": "u090"
+ },
+ {
+  "voice": "narrator",
+  "text": "Watermelon. Water… and melon!",
+  "id": "u091"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now tap the table. Read and listen!",
+  "id": "u093"
  },
  {
   "voice": "kim",
-  "text": "One pear: there is a pear! Try again!",
-  "id": "u079"
+  "text": "Tap the table. Read the word, then tap and listen.",
+  "id": "u094"
  },
  {
   "voice": "kim",
-  "text": "One mango: there is a mango! Try again!",
-  "id": "u080"
+  "text": "Read the word. Tap the right fruit!",
+  "id": "u095"
+ },
+ {
+  "voice": "kim",
+  "text": "Read the word. A or an? Tap the right basket!",
+  "id": "u096"
+ },
+ {
+  "voice": "narrator",
+  "text": "A pear, a mango, a kiwi.",
+  "id": "u097"
+ },
+ {
+  "voice": "narrator",
+  "text": "An apple, an orange.",
+  "id": "u098"
+ },
+ {
+  "voice": "narrator",
+  "text": "Apple starts with A. Orange starts with O. So we say an!",
+  "id": "u099"
+ },
+ {
+  "voice": "kim",
+  "text": "Let's read about fruit!",
+  "id": "u100"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look in the fridge!",
+  "id": "u101"
+ },
+ {
+  "voice": "narrator",
+  "text": "There is a pear. One pear: there is.",
+  "id": "u102"
+ },
+ {
+  "voice": "narrator",
+  "text": "There is an orange. Orange: an!",
+  "id": "u103"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are lots of apples. Lots of apples: there are.",
+  "id": "u104"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are some bananas. Look at the S!",
+  "id": "u105"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are lots of mangoes. Mango, mangoes: E and S!",
+  "id": "u106"
+ },
+ {
+  "voice": "kim",
+  "text": "Read the sentence. Is or are? Tap the right word!",
+  "id": "u107"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are some coconuts.",
+  "id": "u108"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Build the sentence!",
+  "id": "u109"
+ },
+ {
+  "voice": "kim",
+  "text": "More fruits: there are!",
+  "id": "u110"
+ },
+ {
+  "voice": "kim",
+  "text": "Some bananas: look at the S!",
+  "id": "u111"
+ },
+ {
+  "voice": "kim",
+  "text": "One fruit: there is!",
+  "id": "u112"
+ },
+ {
+  "voice": "kim",
+  "text": "A pear!",
+  "id": "u113"
+ },
+ {
+  "voice": "kim",
+  "text": "An apple!",
+  "id": "u114"
+ },
+ {
+  "voice": "kim",
+  "text": "Mangoes: E and S!",
+  "id": "u115"
+ },
+ {
+  "voice": "kim",
+  "text": "Some kiwis: look at the S!",
+  "id": "u116"
+ },
+ {
+  "voice": "kim",
+  "text": "One orange: no S!",
+  "id": "u117"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is there an apple in the bag?",
+  "id": "u118"
+ },
+ {
+  "voice": "kim",
+  "text": "Yes, there is. It's red!",
+  "id": "u119"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is there a pear in the bag?",
+  "id": "u120"
+ },
+ {
+  "voice": "kim",
+  "text": "No, there isn't. But there's an orange in here.",
+  "id": "u121"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are there any kiwis?",
+  "id": "u122"
+ },
+ {
+  "voice": "kim",
+  "text": "No, there aren't. But there are lots of bananas!",
+  "id": "u123"
+ },
+ {
+  "voice": "kim",
+  "text": "Yes, there are. There are lots of kiwis!",
+  "id": "u124"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is there? Yes, there is. No, there isn't. Are there any? Yes, there are. No, there aren't. Now tap and read!",
+  "id": "u125"
+ },
+ {
+  "voice": "kim",
+  "text": "Yes, there is.",
+  "id": "u126"
+ },
+ {
+  "voice": "kim",
+  "text": "No, there isn't.",
+  "id": "u127"
+ },
+ {
+  "voice": "kim",
+  "text": "Yes, there are.",
+  "id": "u128"
+ },
+ {
+  "voice": "kim",
+  "text": "No, there aren't.",
+  "id": "u129"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is there a banana in the lunch box?",
+  "id": "u130"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is there a pear in the lunch box?",
+  "id": "u131"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is there a coconut in the lunch box?",
+  "id": "u132"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is there a mango in the lunch box?",
+  "id": "u133"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are there any grapes in the lunch box?",
+  "id": "u134"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are there any mangoes in the lunch box?",
+  "id": "u135"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are there any pears on the chair?",
+  "id": "u136"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are there any bananas in the lunch box?",
+  "id": "u137"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are there any kiwis on the table?",
+  "id": "u138"
+ },
+ {
+  "voice": "narrator",
+  "text": "Kiwi has two I's.",
+  "id": "u139"
  }
 ]

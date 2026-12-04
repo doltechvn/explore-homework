@@ -28,7 +28,7 @@
         cover: "assets/d1/img/scene-market.webp",
         lessons: [
           { id: "D1", title: "Fruits", skills: ["L", "S"], file: "lessons/d1.js", ready: true, cover: "assets/d1/img/scene-table.webp", bg: "assets/d1/img/bg-shop.webp" },
-          { id: "D2", title: "Read and write: fruits", skills: ["R", "W"], file: "lessons/d2.js" },
+          { id: "D2", title: "Read and write: fruits", skills: ["R", "W"], file: "lessons/d2.js", ready: true, cover: "assets/d2/img/scene-read.webp", bg: "assets/d1/img/bg-shop.webp" },
           { id: "D3", title: "Vegetables", skills: ["L", "S"], file: "lessons/d3.js" },
           { id: "D4", title: "Read and write: vegetables", skills: ["R", "W"], file: "lessons/d4.js" },
           { id: "D5", title: "Market day", skills: ["L", "S", "R", "W"], file: "lessons/d5.js", review: true }
