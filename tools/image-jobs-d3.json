@@ -1,0 +1,219 @@
+{
+ "unit": "D",
+ "note": "Unit D · D3 'The telephone game' (There is a / an … · There are some / lots of …): 10 NEW vegetable baskets in the D1 basket sticker style — Thanh approved 2026-12-04 ('Duyệt cả'). Refs: explore-unit-d/scripts/build_d3.py.",
+ "style": {
+  "obj": "Style: EXACTLY the same sticker illustration style as the reference basket pictures: soft watercolour with fine brown ink outlines, the same light-brown woven wicker basket with a twisted rope rim, one tall twisted rope handle and a pale peach ribbon bow tied on the upper left of the handle. The basket is the SAME size, shape and position as in the references: front view, centred, the whole basket visible with a clear white margin on every side, filling about 85% of the picture height, on a pure flat white background (#FFFFFF). No ground shadow, no table, no scenery. No people, no faces, no hands, no animals. No text, letters, numbers, labels or logos anywhere.",
+  "bg": ""
+ },
+ "check": {
+  "obj": [
+   "There is no person, face, hand or animal.",
+   "There is no text, letter, number or logo anywhere.",
+   "It is a soft watercolour illustration with ink outlines, like a children's book sticker.",
+   "The background is plain flat white, and nothing touches the edges of the picture (the whole basket is inside the frame with a margin)."
+  ],
+  "bg": []
+ },
+ "items": [
+  {
+   "id": "b-tomato-1",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "v-tomato",
+    "pl-tomato"
+   ],
+   "prompt": "A wicker vegetable basket with ONE single tomato lying on top inside the basket; the rest of the basket opening is empty. The vegetables: red round tomatoes, painted like the tomatoes in the reference vegetable pictures. Every vegetable in the basket is the same kind — only tomatoes, nothing else.",
+   "shows": "a wicker basket with exactly one tomato",
+   "extraCheck": [
+    "There are EXACTLY ONE tomato in the basket — count carefully.",
+    "Only tomatoes are in the basket, no other vegetable or fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-tomato-some",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "v-tomato",
+    "pl-tomato"
+   ],
+   "prompt": "A wicker vegetable basket with EXACTLY THREE separate tomatoes sitting inside the basket, all clearly visible and countable. The vegetables: red round tomatoes, painted like the tomatoes in the reference vegetable pictures. Every vegetable in the basket is the same kind — only tomatoes, nothing else.",
+   "shows": "a wicker basket with exactly three tomatoes",
+   "extraCheck": [
+    "There are EXACTLY THREE tomatoes in the basket — count carefully.",
+    "Only tomatoes are in the basket, no other vegetable or fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-tomato-lots",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "v-tomato",
+    "pl-tomato"
+   ],
+   "prompt": "A wicker vegetable basket with the basket FULL to the top with lots of tomatoes — about twelve or more, piled up and overflowing a little. The vegetables: red round tomatoes, painted like the tomatoes in the reference vegetable pictures. Every vegetable in the basket is the same kind — only tomatoes, nothing else.",
+   "shows": "a wicker basket full of tomatoes",
+   "extraCheck": [
+    "There are MANY tomatoes (ten or more) in the basket — count carefully.",
+    "Only tomatoes are in the basket, no other vegetable or fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-potato-some",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "v-potato",
+    "pl-potato"
+   ],
+   "prompt": "A wicker vegetable basket with EXACTLY THREE separate potatoes sitting inside the basket, all clearly visible and countable. The vegetables: light-brown potatoes, painted like the potatoes in the reference vegetable pictures. Every vegetable in the basket is the same kind — only potatoes, nothing else.",
+   "shows": "a wicker basket with exactly three potatoes",
+   "extraCheck": [
+    "There are EXACTLY THREE potatoes in the basket — count carefully.",
+    "Only potatoes are in the basket, no other vegetable or fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-potato-lots",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "v-potato",
+    "pl-potato"
+   ],
+   "prompt": "A wicker vegetable basket with the basket FULL to the top with lots of potatoes — about twelve or more, piled up and overflowing a little. The vegetables: light-brown potatoes, painted like the potatoes in the reference vegetable pictures. Every vegetable in the basket is the same kind — only potatoes, nothing else.",
+   "shows": "a wicker basket full of potatoes",
+   "extraCheck": [
+    "There are MANY potatoes (ten or more) in the basket — count carefully.",
+    "Only potatoes are in the basket, no other vegetable or fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-carrot-1",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "v-carrot",
+    "pl-carrot"
+   ],
+   "prompt": "A wicker vegetable basket with ONE single carrot lying on top inside the basket; the rest of the basket opening is empty. The vegetables: orange carrots with green leafy tops, painted like the carrots in the reference vegetable pictures. Every vegetable in the basket is the same kind — only carrots, nothing else.",
+   "shows": "a wicker basket with exactly one carrot",
+   "extraCheck": [
+    "There are EXACTLY ONE carrot in the basket — count carefully.",
+    "Only carrots are in the basket, no other vegetable or fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-carrot-lots",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "v-carrot",
+    "pl-carrot"
+   ],
+   "prompt": "A wicker vegetable basket with the basket FULL to the top with lots of carrots — about twelve or more, piled up and overflowing a little. The vegetables: orange carrots with green leafy tops, painted like the carrots in the reference vegetable pictures. Every vegetable in the basket is the same kind — only carrots, nothing else.",
+   "shows": "a wicker basket full of carrots",
+   "extraCheck": [
+    "There are MANY carrots (ten or more) in the basket — count carefully.",
+    "Only carrots are in the basket, no other vegetable or fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-onion-1",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "v-onion",
+    "pl-onion"
+   ],
+   "prompt": "A wicker vegetable basket with ONE single onion lying on top inside the basket; the rest of the basket opening is empty. The vegetables: golden-brown onions, painted like the onions in the reference vegetable pictures. Every vegetable in the basket is the same kind — only onions, nothing else.",
+   "shows": "a wicker basket with exactly one onion",
+   "extraCheck": [
+    "There are EXACTLY ONE onion in the basket — count carefully.",
+    "Only onions are in the basket, no other vegetable or fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-onion-some",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "v-onion",
+    "pl-onion"
+   ],
+   "prompt": "A wicker vegetable basket with EXACTLY THREE separate onions sitting inside the basket, all clearly visible and countable. The vegetables: golden-brown onions, painted like the onions in the reference vegetable pictures. Every vegetable in the basket is the same kind — only onions, nothing else.",
+   "shows": "a wicker basket with exactly three onions",
+   "extraCheck": [
+    "There are EXACTLY THREE onions in the basket — count carefully.",
+    "Only onions are in the basket, no other vegetable or fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-mushroom-lots",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "v-mushroom",
+    "pl-mushroom"
+   ],
+   "prompt": "A wicker vegetable basket with the basket FULL to the top with lots of mushrooms — about twelve or more, piled up and overflowing a little. The vegetables: white-brown button mushrooms, painted like the mushrooms in the reference vegetable pictures. Every vegetable in the basket is the same kind — only mushrooms, nothing else.",
+   "shows": "a wicker basket full of mushrooms",
+   "extraCheck": [
+    "There are MANY mushrooms (ten or more) in the basket — count carefully.",
+    "Only mushrooms are in the basket, no other vegetable or fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  }
+ ]
+}

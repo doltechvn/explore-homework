@@ -1366,7 +1366,10 @@
   const BE_RX = { he: /\bhe ?'?s\b|\bhe is\b|\bhis\b|\bhes\b/, she: /\bshe ?'?s\b|\bshe is\b|\bshes\b/, it: /\bit ?'?s\b|\bit is\b|\bits\b/, i: /\bi ?'?m\b|\bi am\b|\bim\b|\bam\b/,
     they: /\bthey ?'?re\b|\bthey are\b|\btheyre\b|\bthere are\b|\bthere ?'?re\b|\btheir\b|\bthere\b(?!'s| is\b| isn| was)/,   /* their / there: how speech recognition often writes "they're" (E1 QA) */ we: /\bwe ?'?re\b|\bwe are\b|\bwere\b/, you: /\byou ?'?re\b|\byou are\b|\byoure\b|\byour\b/,
     /* E1+ (opt-in by item s:"sg" / "pl"): a noun subject — "The bus is yellow." / "The cars are pink." The noun is one of the item's foods; the item gives its model + the step a beLine */
-    sg: /\bis\b|\w's\b/, pl: /\bare\b|\w ?'re\b/ };
+    sg: /\bis\b|\w's\b/, pl: /\bare\b|\w ?'re\b/,
+    /* D3+ (opt-in by item s:"like" + step.polarity): "I like peas." / "I don't like onions." (item.neg = the sad face) ·
+     * s:"likeany" = a question about the child: like or don't like, both right */
+    like: /\bi (?:really )?like\b/, likeany: /\bi (?:(?:don'?t|do not|dont) )?(?:really )?like\b/ };
   const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're" };
   /* adjective words (G1: big, tall…) have no -ing verb: the model sentence uses the full form "He is big." (as the G1 slides) */
   const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are" };
@@ -1379,7 +1382,8 @@
    * Only steps with polarity check it: a positive answer must have no not / isn't / aren't, a negative one needs pronoun + isn't / aren't / is not / 's not */
   const NEG_RX = { he: /\bhe (isn'?t|is not|isnt)\b|\bhe ?'?s not\b|\bhes not\b|\bhis not\b/, she: /\bshe (isn'?t|is not|isnt)\b|\bshe ?'?s not\b|\bshes not\b/,
     it: /\bit (isn'?t|is not|isnt)\b|\bit ?'?s not\b|\bits not\b/, i: /\bi ?'?m not\b|\bi am not\b|\bim not\b/,
-    they: /\b(they|there) (aren'?t|are not|arent)\b|\b(they|there) ?'?re not\b|\btheyre not\b/, we: /\bwe (aren'?t|are not|arent)\b|\bwe ?'?re not\b/, you: /\byou (aren'?t|are not|arent)\b|\byou ?'?re not\b/ };
+    they: /\b(they|there) (aren'?t|are not|arent)\b|\b(they|there) ?'?re not\b|\btheyre not\b/, we: /\bwe (aren'?t|are not|arent)\b|\bwe ?'?re not\b/, you: /\byou (aren'?t|are not|arent)\b|\byou ?'?re not\b/,
+    like: /\bi (?:don'?t|do not|dont) (?:really )?like\b/, likeany: /\bi (?:don'?t|do not|dont) (?:really )?like\b/ };   /* D3: "I don't like onions." */
   const NOT_RX = /\b(not|isn'?t|aren'?t|isnt|arent)\b/;
   /* neg: undefined = no polarity check (every lesson before F5) · true / false = the answer must be negative / positive (else "polar") */
   function judgeSentence(alts, subj, foods, verbs, pool = ["eating", "drinking"], who = false, neg) {
@@ -1391,7 +1395,7 @@
     const vx = (v) => new RegExp("\\b" + v.slice(0, -3));   /* word start, so "meat" doesn't count as "eat" */
     const verbOk = (t) => !verbs || (verbs.every((v) => vx(v).test(t)) && pool.filter((v) => !verbs.includes(v)).every((v) => !vx(v).test(t)));
     const got = foods.length && foods.every((f) => L.words[f].verb === "got");
-    const subjOk = (t) => (got ? HAS_RX[subj].test(t) && /\bgot\b/.test(t) : neg ? NEG_RX[subj].test(t) : BE_RX[subj].test(t) && (neg === undefined || !NOT_RX.test(t)));
+    const subjOk = (t) => (got ? HAS_RX[subj].test(t) && /\bgot\b/.test(t) : neg ? NEG_RX[subj].test(t) : BE_RX[subj].test(t) && (neg === undefined || subj === "likeany" || !NOT_RX.test(t)));
     if (norm.some((t) => subjOk(t) && foods.every((f) => has(t, f)) && (got || verbOk(t)))) return "ok";
     if (neg !== undefined && norm.some((t) => (BE_RX[subj].test(t) || NEG_RX[subj].test(t)) && foods.every((f) => has(t, f)))) return "polar";
     if (verbs && norm.some((t) => foods.every((f) => has(t, f)) && !verbOk(t))) return "verb";

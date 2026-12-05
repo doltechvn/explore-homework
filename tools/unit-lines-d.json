@@ -1,292 +1,432 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! You can read and write the fruit words!",
-  "id": "u081"
+  "text": "Hooray! You know all the new words!",
+  "id": "u140"
+ },
+ {
+  "voice": "narrator",
+  "text": "potato",
+  "id": "u141"
+ },
+ {
+  "voice": "narrator",
+  "text": "tomato",
+  "id": "u142"
+ },
+ {
+  "voice": "narrator",
+  "text": "pea",
+  "id": "u143"
+ },
+ {
+  "voice": "narrator",
+  "text": "bean",
+  "id": "u144"
+ },
+ {
+  "voice": "narrator",
+  "text": "carrot",
+  "id": "u145"
+ },
+ {
+  "voice": "narrator",
+  "text": "mushroom",
+  "id": "u146"
+ },
+ {
+  "voice": "narrator",
+  "text": "onion",
+  "id": "u147"
+ },
+ {
+  "voice": "narrator",
+  "text": "corn",
+  "id": "u148"
+ },
+ {
+  "voice": "narrator",
+  "text": "lemon",
+  "id": "u149"
+ },
+ {
+  "voice": "narrator",
+  "text": "lime",
+  "id": "u150"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look! A farm market!",
+  "id": "u151"
  },
  {
   "voice": "kim",
-  "text": "Let's read the fruit words!",
-  "id": "u082"
+  "text": "Let's go shopping!",
+  "id": "u152"
  },
  {
   "voice": "narrator",
-  "text": "The word grapes ends with E and S.",
-  "id": "u083"
+  "text": "Look at all this food! What can you see?",
+  "id": "u153"
  },
  {
   "voice": "narrator",
-  "text": "Orange ends with G and E.",
-  "id": "u084"
+  "text": "It's big and brown.",
+  "id": "u154"
  },
  {
   "voice": "narrator",
-  "text": "Pear. Look! The E and the A are together.",
-  "id": "u085"
+  "text": "It's red and round.",
+  "id": "u155"
  },
  {
   "voice": "narrator",
-  "text": "Apple has two P's.",
-  "id": "u086"
+  "text": "It's small, round and green.",
+  "id": "u156"
  },
  {
   "voice": "narrator",
-  "text": "Banana. B, A, N, A, N, A!",
-  "id": "u087"
+  "text": "Beans can be green or brown!",
+  "id": "u157"
  },
  {
   "voice": "narrator",
-  "text": "Mango ends with O.",
-  "id": "u088"
+  "text": "It's long and orange.",
+  "id": "u158"
  },
  {
   "voice": "narrator",
-  "text": "Pineapple. Pine… and apple!",
-  "id": "u089"
+  "text": "It's white and brown.",
+  "id": "u159"
  },
  {
   "voice": "narrator",
-  "text": "Coconut. Coco… and nut!",
-  "id": "u090"
+  "text": "It's round and brown.",
+  "id": "u160"
  },
  {
   "voice": "narrator",
-  "text": "Watermelon. Water… and melon!",
-  "id": "u091"
+  "text": "It's yellow.",
+  "id": "u161"
  },
  {
   "voice": "narrator",
-  "text": "Now tap the table. Read and listen!",
-  "id": "u093"
+  "text": "It's green.",
+  "id": "u162"
+ },
+ {
+  "voice": "narrator",
+  "text": "Pea or bean? A pea is small, round and green.",
+  "id": "u163"
+ },
+ {
+  "voice": "narrator",
+  "text": "Lemon or lime? A lemon is yellow. A lime is green.",
+  "id": "u164"
+ },
+ {
+  "voice": "narrator",
+  "text": "Potato or tomato? A potato is brown. A tomato is red.",
+  "id": "u165"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now it's your turn. Tap the table!",
+  "id": "u166"
  },
  {
   "voice": "kim",
-  "text": "Tap the table. Read the word, then tap and listen.",
-  "id": "u094"
+  "text": "Let's make pizzas! Look at the pizza. What's on it? Say the word. I'm listening!",
+  "id": "u167"
  },
  {
   "voice": "kim",
-  "text": "Read the word. Tap the right fruit!",
-  "id": "u095"
+  "text": "What's on the pizza? Say it!",
+  "id": "u168"
  },
  {
   "voice": "kim",
-  "text": "Read the word. A or an? Tap the right basket!",
-  "id": "u096"
+  "text": "Well done! The pizzas are ready!",
+  "id": "u169"
  },
  {
   "voice": "narrator",
-  "text": "A pear, a mango, a kiwi.",
-  "id": "u097"
+  "text": "Let's count!",
+  "id": "u170"
  },
  {
   "voice": "narrator",
-  "text": "An apple, an orange.",
-  "id": "u098"
+  "text": "One potato. There is a potato.",
+  "id": "u171"
  },
  {
   "voice": "narrator",
-  "text": "Apple starts with A. Orange starts with O. So we say an!",
-  "id": "u099"
+  "text": "There are some potatoes. Potatoes: E and S!",
+  "id": "u172"
+ },
+ {
+  "voice": "narrator",
+  "text": "A tomato. Tomatoes: E and S, too!",
+  "id": "u173"
+ },
+ {
+  "voice": "narrator",
+  "text": "There is an onion. Say an onion!",
+  "id": "u174"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are some mushrooms.",
+  "id": "u175"
+ },
+ {
+  "voice": "narrator",
+  "text": "Wow! So many! There are lots of peas.",
+  "id": "u176"
+ },
+ {
+  "voice": "narrator",
+  "text": "One: there is. More: there are! Now tap and listen!",
+  "id": "u177"
+ },
+ {
+  "voice": "narrator",
+  "text": "There is a potato.",
+  "id": "u178"
+ },
+ {
+  "voice": "narrator",
+  "text": "There is an onion.",
+  "id": "u179"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are lots of peas.",
+  "id": "u180"
  },
  {
   "voice": "kim",
-  "text": "Let's read about fruit!",
-  "id": "u100"
+  "text": "Listen and look. Is it right or silly? Tap tick or cross!",
+  "id": "u181"
  },
  {
   "voice": "narrator",
-  "text": "Look in the fridge!",
-  "id": "u101"
+  "text": "There is a carrot.",
+  "id": "u182"
  },
  {
   "voice": "narrator",
-  "text": "There is a pear. One pear: there is.",
-  "id": "u102"
+  "text": "There are some onions.",
+  "id": "u183"
  },
  {
   "voice": "narrator",
-  "text": "There is an orange. Orange: an!",
-  "id": "u103"
+  "text": "There is a tomato.",
+  "id": "u184"
  },
  {
   "voice": "narrator",
-  "text": "There are lots of apples. Lots of apples: there are.",
-  "id": "u104"
+  "text": "There are some potatoes.",
+  "id": "u185"
  },
  {
   "voice": "narrator",
-  "text": "There are some bananas. Look at the S!",
-  "id": "u105"
+  "text": "There is a lime.",
+  "id": "u186"
  },
  {
   "voice": "narrator",
-  "text": "There are lots of mangoes. Mango, mangoes: E and S!",
-  "id": "u106"
+  "text": "There is a lemon.",
+  "id": "u187"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are lots of potatoes.",
+  "id": "u188"
  },
  {
   "voice": "kim",
-  "text": "Read the sentence. Is or are? Tap the right word!",
-  "id": "u107"
+  "text": "Well done! You can count the vegetables!",
+  "id": "u189"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the basket again. One, some or lots? Which vegetable?",
+  "id": "u190"
+ },
+ {
+  "voice": "kim",
+  "text": "One tomato: there is a tomato! Try again!",
+  "id": "u191"
+ },
+ {
+  "voice": "kim",
+  "text": "One: there is. More: there are! Try again!",
+  "id": "u192"
  },
  {
   "voice": "narrator",
-  "text": "There are some coconuts.",
-  "id": "u108"
+  "text": "There are lots of carrots.",
+  "id": "u193"
  },
  {
   "voice": "kim",
-  "text": "Look at the picture. Build the sentence!",
-  "id": "u109"
- },
- {
-  "voice": "kim",
-  "text": "More fruits: there are!",
-  "id": "u110"
- },
- {
-  "voice": "kim",
-  "text": "Some bananas: look at the S!",
-  "id": "u111"
- },
- {
-  "voice": "kim",
-  "text": "One fruit: there is!",
-  "id": "u112"
- },
- {
-  "voice": "kim",
-  "text": "A pear!",
-  "id": "u113"
- },
- {
-  "voice": "kim",
-  "text": "An apple!",
-  "id": "u114"
- },
- {
-  "voice": "kim",
-  "text": "Mangoes: E and S!",
-  "id": "u115"
- },
- {
-  "voice": "kim",
-  "text": "Some kiwis: look at the S!",
-  "id": "u116"
- },
- {
-  "voice": "kim",
-  "text": "One orange: no S!",
-  "id": "u117"
+  "text": "One onion: there is an onion! Try again!",
+  "id": "u194"
  },
  {
   "voice": "narrator",
-  "text": "Is there an apple in the bag?",
-  "id": "u118"
+  "text": "There are lots of tomatoes.",
+  "id": "u195"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are lots of mushrooms.",
+  "id": "u196"
  },
  {
   "voice": "kim",
-  "text": "Yes, there is. It's red!",
-  "id": "u119"
+  "text": "One carrot: there is a carrot! Try again!",
+  "id": "u197"
  },
  {
   "voice": "narrator",
-  "text": "Is there a pear in the bag?",
-  "id": "u120"
+  "text": "There are some tomatoes.",
+  "id": "u198"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look! Peas for dinner!",
+  "id": "u199"
  },
  {
   "voice": "kim",
-  "text": "No, there isn't. But there's an orange in here.",
-  "id": "u121"
+  "text": "I like peas! Yummy!",
+  "id": "u200"
  },
  {
   "voice": "narrator",
-  "text": "Are there any kiwis?",
-  "id": "u122"
+  "text": "Now look. Onions!",
+  "id": "u201"
  },
  {
   "voice": "kim",
-  "text": "No, there aren't. But there are lots of bananas!",
-  "id": "u123"
+  "text": "I don't like onions.",
+  "id": "u202"
+ },
+ {
+  "voice": "narrator",
+  "text": "I like peas. I don't like onions. Don't forget the S! Now tap and listen!",
+  "id": "u203"
+ },
+ {
+  "voice": "narrator",
+  "text": "I like peas.",
+  "id": "u204"
+ },
+ {
+  "voice": "narrator",
+  "text": "I don't like onions.",
+  "id": "u205"
+ },
+ {
+  "voice": "narrator",
+  "text": "I like carrots.",
+  "id": "u206"
+ },
+ {
+  "voice": "narrator",
+  "text": "I don't like tomatoes.",
+  "id": "u207"
  },
  {
   "voice": "kim",
-  "text": "Yes, there are. There are lots of kiwis!",
-  "id": "u124"
- },
- {
-  "voice": "narrator",
-  "text": "Is there? Yes, there is. No, there isn't. Are there any? Yes, there are. No, there aren't. Now tap and read!",
-  "id": "u125"
+  "text": "Listen. Happy face or sad face? Which one? Tap the right card!",
+  "id": "u208"
  },
  {
   "voice": "kim",
-  "text": "Yes, there is.",
-  "id": "u126"
+  "text": "Listen. Which card is it? Tap the right one!",
+  "id": "u209"
+ },
+ {
+  "voice": "narrator",
+  "text": "I like potatoes.",
+  "id": "u210"
+ },
+ {
+  "voice": "narrator",
+  "text": "I don't like beans.",
+  "id": "u211"
+ },
+ {
+  "voice": "narrator",
+  "text": "I like lemons.",
+  "id": "u212"
+ },
+ {
+  "voice": "narrator",
+  "text": "I don't like limes.",
+  "id": "u213"
+ },
+ {
+  "voice": "narrator",
+  "text": "I don't like mushrooms.",
+  "id": "u214"
  },
  {
   "voice": "kim",
-  "text": "No, there isn't.",
-  "id": "u127"
+  "text": "Look at the face. Happy? Say I like. Sad? Say I don't like!",
+  "id": "u215"
  },
  {
   "voice": "kim",
-  "text": "Yes, there are.",
-  "id": "u128"
+  "text": "Well done! You can say what you like!",
+  "id": "u216"
  },
  {
   "voice": "kim",
-  "text": "No, there aren't.",
-  "id": "u129"
+  "text": "Look! A sad face. Start with I don't like! Try again!",
+  "id": "u217"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! A happy face. Start with I like! Try again!",
+  "id": "u218"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the face. Like or don't like?",
+  "id": "u219"
+ },
+ {
+  "voice": "kim",
+  "text": "Start with I like or I don't like!",
+  "id": "u220"
  },
  {
   "voice": "narrator",
-  "text": "Is there a banana in the lunch box?",
-  "id": "u130"
+  "text": "I like tomatoes.",
+  "id": "u221"
+ },
+ {
+  "voice": "kim",
+  "text": "What about you? Say I like peas, or I don't like peas!",
+  "id": "u222"
  },
  {
   "voice": "narrator",
-  "text": "Is there a pear in the lunch box?",
-  "id": "u131"
+  "text": "I like peas, or I don't like peas.",
+  "id": "u223"
+ },
+ {
+  "voice": "kim",
+  "text": "What about you? Say I like lemons, or I don't like lemons!",
+  "id": "u224"
  },
  {
   "voice": "narrator",
-  "text": "Is there a coconut in the lunch box?",
-  "id": "u132"
- },
- {
-  "voice": "narrator",
-  "text": "Is there a mango in the lunch box?",
-  "id": "u133"
- },
- {
-  "voice": "narrator",
-  "text": "Are there any grapes in the lunch box?",
-  "id": "u134"
- },
- {
-  "voice": "narrator",
-  "text": "Are there any mangoes in the lunch box?",
-  "id": "u135"
- },
- {
-  "voice": "narrator",
-  "text": "Are there any pears on the chair?",
-  "id": "u136"
- },
- {
-  "voice": "narrator",
-  "text": "Are there any bananas in the lunch box?",
-  "id": "u137"
- },
- {
-  "voice": "narrator",
-  "text": "Are there any kiwis on the table?",
-  "id": "u138"
- },
- {
-  "voice": "narrator",
-  "text": "Kiwi has two I's.",
-  "id": "u139"
+  "text": "I like lemons, or I don't like lemons.",
+  "id": "u225"
  }
 ]
