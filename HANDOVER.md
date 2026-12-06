@@ -10,7 +10,7 @@
 | Site chính `explore-homework.dol.vn` | (2026-11-25) Unit H (H1–H5) + Unit I (I1–I5), giao diện v4+v5 + phần thưởng (dấu chặng, chọn món, con phố / cửa hàng, hộ chiếu) |
 | `/preview/` | Bản sao để thử giao diện kế tiếp (hiện = trang chính) |
 | Unit H | Map đã chốt (mục 3), slide đã tải về máy, **chưa viết code** |
-| Unit E (nhánh `unit-e`, 2026-12-03) | Chứa cả `unit-f` + `unit-g` (commit 18582eb). ✅ E1, E2, E3 (2026-12-03) có giọng ElevenLabs, đã QA + sửa; E4–E5 + nền / thưởng "My Toy Garage" + logo chưa làm; E1 "Garage doors" (lid) còn chờ làm lại. Map: SOT mục 13 · tài liệu `explore-unit-e/` (ngoài git) · audit: bản sao `tools/audit/{serve.py,run5.js}` trong scratchpad đổi cổng 8766 → 8783 (để chạy song song với H/G/F). Chưa gộp lên `main` (Thanh quyết) |
+| Unit E (nhánh `unit-e`, 2026-12-03) | Chứa cả `unit-f` + `unit-g` (commit 18582eb). ✅ E1, E2, E3 (2026-12-03), E4 (2026-12-06) có giọng ElevenLabs, đã QA + sửa; E5 + nền / thưởng "My Toy Garage" + logo chưa làm; E1 "Garage doors" (lid) còn chờ làm lại. Map: SOT mục 13 · tài liệu `explore-unit-e/` (ngoài git) · audit: bản sao `tools/audit/{serve.py,run5.js}` trong scratchpad đổi cổng 8766 → 8783 (để chạy song song với H/G/F). Chưa gộp lên `main` (Thanh quyết) |
 
 ## 2. Việc kế tiếp (theo thứ tự)
 
