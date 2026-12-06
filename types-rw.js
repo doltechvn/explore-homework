@@ -428,13 +428,18 @@
       const spk = P.speaker("xs", () => (answered ? X.playSafe(() => say(cur.line)) : instr(step)()), "Listen");
       const textEl = h("div", { class: "px-ptext" });
       const gaps = [];
+      let glue = null;   /* the punctuation right after a gap stays on the gap's line (a lone "." used to wrap) */
       cur.text.split(/(\{[a-z\-|,]+\})/).forEach((part) => {
         const m = part.match(/^\{([a-z\-]+)(?:\|([a-z\-,]+))?\}$/);
         if (m) {
           const g = h("button", { class: "px-gapslot", type: "button", "aria-label": "Gap " + (gaps.length + 1) }, "");
           g.dataset.want = m[1]; g.dataset.opts = [m[1], ...(m[2] ? m[2].split(",") : [])].join(",");
-          gaps.push(g); textEl.append(g);
-        } else textEl.append(part);
+          gaps.push(g); glue = h("span", { class: "px-nowrap" }, g); textEl.append(glue);
+        } else {
+          const p = glue && part.match(/^[.,!?;:]+/);
+          if (p) { glue.append(p[0]); part = part.slice(p[0].length); }
+          glue = null; if (part) textEl.append(part);
+        }
       });
       const chips = h("div", { class: "px-bank" });
       const dots = h("div", { class: "px-dots", "aria-label": `Page ${pg + 1} of ${pages.length}` }, pages.map((x, k) => h("i", { class: k === pg ? "on" : k < pg ? "done" : "" })));
