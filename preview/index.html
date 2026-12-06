@@ -281,6 +281,8 @@ button.px-card:active{transform:translateY(2px)}
 .px-sort .px-head.grow{flex:0 1 auto}
 .px-sort .px-pic{--pmax:calc(320 * var(--u));min-height:90px}
 .px-sort .px-pic > .px-obj{width:min(100cqw,100cqh,calc(320 * var(--u)))}
+.px-obj.wordonly{display:grid;place-items:center;padding:6%}
+.px-obj.wordonly > .px-bigword{font-weight:800;font-size:clamp(24px,calc(52 * var(--u)),56px);line-height:1.1;text-align:center;overflow-wrap:anywhere;color:var(--ink,#1f2937)}
 .px-trays{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(12 * var(--u));width:100%;max-width:560px}
 .px-tray{position:relative;height:max(96px,calc(140 * var(--u)));border:3px dashed #D8CDB8;border-radius:24px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
   font-weight:800;font-size:max(15px,calc(16 * var(--u)));color:#9aa3ad;transition:background .2s,border-color .2s}

@@ -31,7 +31,7 @@
           { id: "D2", title: "Read and write: fruits", skills: ["R", "W"], file: "lessons/d2.js", ready: true, cover: "assets/d2/img/scene-read.webp", bg: "assets/d1/img/bg-shop.webp" },
           { id: "D3", title: "Vegetables", skills: ["L", "S"], file: "lessons/d3.js", ready: true, cover: "assets/d3/img/scene-table.webp", bg: "assets/d1/img/bg-shop.webp" },
           { id: "D4", title: "Read and write: vegetables", skills: ["R", "W"], file: "lessons/d4.js", ready: true, cover: "assets/d4/img/scene-garden.webp", bg: "assets/d1/img/bg-shop.webp" },
-          { id: "D5", title: "Market day", skills: ["L", "S", "R", "W"], file: "lessons/d5.js", review: true }
+          { id: "D5", title: "Market day", skills: ["L", "S", "R", "W"], file: "lessons/d5.js", review: true, ready: true, cover: "assets/d5/img/scene-racks.webp", bg: "assets/d1/img/bg-shop.webp" }
         ]
       },
       { id: "E", title: "Transportation", nick: "Transport", badge: "🚌" },

@@ -74,7 +74,9 @@ for (const id of lessons) {
         const pv = parts.length ? parts[0].verb : "";
         if (!it.short && !(it.beLine || s.beLine)) add("kim", pv === "got" ? `Full sentence, please! ${PRON_GOT[it.s]} got…` : pv ? `Full sentence, please! ${PRON[it.s]} ${pv}…` : `Full sentence, please! ${FULL[it.s]}…`);
         /* short answers: the hint "Say: Yes, it has!" / "Say: No, he isn't!" (engine: judgeShort — is or has from the model answer) */
-        if (it.short) { const aux = /\bhas(n'?t)?\b/i.test(it.short) ? "has" : /\bare(n'?t)?\b/i.test(it.short) ? "are" : "is"; add("kim", it.short.startsWith("Yes") ? `Say: Yes, ${it.s} ${aux}!` : `Say: No, ${it.s} ${aux}n't!`); }
+        if (it.short && it.shortLine) add("kim", it.shortLine);   /* D5: the item's own short-answer hint ("Say: Yes, I do! Or: No, I don't!") */
+        else if (it.short) { const aux = /\bhas(n'?t)?\b/i.test(it.short) ? "has" : /\bare(n'?t)?\b/i.test(it.short) ? "are" : "is"; add("kim", it.short.startsWith("Yes") ? `Say: Yes, ${it.s} ${aux}!` : `Say: No, ${it.s} ${aux}n't!`); }
+        add("kim", it.ynLine); add("kim", it.foodLine);   /* D5: item hints (engine answer judge: it.ynLine / it.foodLine first) */
       }
     });
     if (s.type === "lid") for (const sub of new Set(s.subjects)) for (const f of s.foods)

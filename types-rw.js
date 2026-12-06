@@ -332,7 +332,8 @@
   };
 
   /* ======================= SORT (P8: three trays, one item at a time) =======================
-   * step: { trays: [{ id, label, start: wordId, say }], items: [wordIds], showWords, nameAfter: true → tray names appear only at the end }
+   * step: { trays: [{ id, label, start: wordId, say }], items: [wordIds], showWords, nameAfter: true → tray names appear only at the end,
+   *         wordOnly: true (D5) → a reading sort: the card shows the word, the picture only after the right tray }
    * The item is big in the middle; tap the tray it belongs to (word.group). The trays show their first item and "?" until named.
    */
   TYPES.sort = function (step, run) {
@@ -342,7 +343,8 @@
     const pic = h("img", { alt: "" });
     const wordEl = h("span", { class: "px-read" });
     const spk = P.speaker("xs", () => (step.skill === "L" || answered ? Audio_.word(items[r]) : instr(step)()), "Listen");
-    const card = h("div", { class: "px-obj sortpic" }, pic);
+    const big = h("span", { class: "px-bigword" });
+    const card = h("div", { class: "px-obj sortpic" + (step.wordOnly ? " wordonly" : "") }, step.wordOnly ? big : pic);
     const left = h("div", { class: "px-left" });
     const trayEls = {};
     const traysEl = h("div", { class: "px-trays" + (step.trays.length === 4 ? " n4" : "") });   /* 4 trays (F2 man / woman / boy / girl): one row, 2 × 2 on a narrow phone */
@@ -364,6 +366,7 @@
       P.progress(r, items.length); answered = false; wrong = 0;
       const w = items[r];
       pic.src = img(word(w).img); wordEl.textContent = word(w).label;
+      if (step.wordOnly) { big.textContent = word(w).label; card.replaceChildren(big); }
       card.animate([{ transform: "scale(.85)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260 });
       const more = items.length - r - 1;
       left.textContent = more ? more + " more" : "Last one!";
@@ -378,6 +381,7 @@
         if (word(w).group === id) {
           locked = true; res[r] = wrong === 0; answered = true;
           t.count++; t.n.textContent = "+" + t.count; Audio_.sfx("sticker-place");
+          if (step.wordOnly) card.replaceChildren(pic);   /* right tray: now the picture */
           t.el.classList.add("ok"); setTimeout(() => t.el.classList.remove("ok"), 900);
           await P.sheet({ ok: true, text: word(w).label, play: () => Audio_.word(w), auto: async (still) => { await sleep(200); if (still()) await Audio_.word(w); } });
           if (!X.alive(run)) return; r++; show();
