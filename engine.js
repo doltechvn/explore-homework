@@ -1045,23 +1045,30 @@
       }
       txt.innerHTML = html;
     }
-    async function runFrom(k) {
-      const tk = ++token;
-      for (i = k; i < cues.length; i++) {
+    /* again = Kim's head tapped: cue k is already on screen, so only its sound plays again, then the sequence goes on */
+    let started = false;
+    async function runFrom(k, again) {
+      const tk = ++token; started = true;
+      /* own index j: a run cut off by a tap wakes from its sleep and must not move the shared i on (it would skip a cue) */
+      for (let j = k; j < cues.length; j++) {
         if (!alive(run) || tk !== token) return;
+        i = j;
         const c = cues[i];
-        drawLayer(c); drawText(c);
-        drawFoods(c, foodsBefore(i).concat(c.food ? [c.food] : []), !!c.food);
-        cam.show(c.scene, focusCue(c));
+        if (!(again && i === k)) {
+          drawLayer(c); drawText(c);
+          drawFoods(c, foodsBefore(i).concat(c.food ? [c.food] : []), !!c.food);
+          cam.show(c.scene, focusCue(c));
+        }
         head.classList.add("talk"); head.firstChild.style.backgroundImage = `url("${kimArt("head-point")}")`;
         await cueSound(c, tk);
+        if (!alive(run) || tk !== token) return;   /* a newer run (a tap) owns Kim's head now */
         head.classList.remove("talk");
-        if (!alive(run) || tk !== token) return;
         await sleep(c.after != null ? c.after : (c.food ? 550 : 450));
       }
-      if (alive(run) && tk === token) { goBtn.classList.add("pulse"); head.firstChild.style.backgroundImage = `url("${kimArt("head-wave")}")`; }
+      if (alive(run) && tk === token) { i = cues.length; goBtn.classList.add("pulse"); head.firstChild.style.backgroundImage = `url("${kimArt("head-wave")}")`; }
     }
-    head.onclick = () => { token++; head.classList.add("talk"); const c = cues[Math.min(i, cues.length - 1)]; playSafe(() => cueSound(c, token)).then(() => head.classList.remove("talk")); };
+    /* replay the cue on screen, then carry on from the next one (after the last cue: just that cue again) */
+    head.onclick = () => { if (started && alive(run)) runFrom(Math.min(i, cues.length - 1), true); };
     /* actors' picture ratios first, so the first framing is already right */
     Promise.all(cues.flatMap((c) => (c.actors || []).map((a) => aspectOf(a.img))).concat(cues.map((c) => aspectOf(c.scene)))).then(() => alive(run) && runFrom(0));
     return () => { token++; cam.stop(); };
