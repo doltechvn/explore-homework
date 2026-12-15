@@ -917,15 +917,24 @@
     /* an open cart: its foods stand on the counter as Kim names them (same row as Explore vocab) */
     const cartOf = (scene) => (L.street && L.street.carts ? L.street.carts.find((x) => x.scene === scene) : null) || null;
     const upright = () => cam.cam.clientWidth < cam.cam.clientHeight * 0.9;
+    /* lesson wordCards:"below" (Unit G): the word pictures ARE the people / body parts already in the scene, so the cards
+       never sit on the picture: a row of word cards between the picture and Kim's line, on every screen */
+    const below = L.wordCards === "below";
+    if (below) root.classList.add("below");
+    /* below: the row holds only the words THIS step says at that scene (G4 says some of a cart's words; G1's grammar
+       steps say none → no row at all), so a faint card always means "coming next", never "never comes" */
+    const saidAt = {};
+    cues.forEach((c) => { if (c.food) (saidAt[c.scene] = saidAt[c.scene] || new Set()).add(c.food); });
     let wc = null;   /* { cart, counter, items } of the cart on screen */
     /* landscape: the whole counter row (as Explore); upright: the cart itself, the row narrowed to it */
     function cartFrame(ct) {
       if (ct.focus) return ct.focus;
+      if (below) return focusOf(ct.scene);
       if (!upright()) return CART_WIDE;
       const f = focusOf(ct.scene); return union(f, { x: f.x, y: 84, w: f.w, h: 14 });
     }
     function placeRow() {
-      if (!wc) return;
+      if (!wc || below) return;
       const up = upright() && !wc.cart.focus, f = focusOf(wc.cart.scene);
       wc.counter.classList.toggle("tight", up);
       const m = f.w * 0.05;   /* a little in from the cart's edges, so the ring never touches the screen edge */
@@ -935,9 +944,16 @@
       const ct = cartOf(c.scene);
       if (wc && (!ct || wc.cart !== ct)) { wc.counter.remove(); wc = null; }
       if (!ct) return false;
-      if (!wc) { wc = { cart: ct, ...cartCounter(ct, "span") }; wc.counter.classList.add("watch"); cam.canvas.append(wc.counter); placeRow(); }
+      if (!wc) {
+        const foods = below ? ct.foods.filter((f) => saidAt[ct.scene] && saidAt[ct.scene].has(f)) : ct.foods;
+        if (!foods.length) return true;   /* below, no word said here: no row (and no solo card either) */
+        wc = { cart: ct, ...cartCounter({ ...ct, foods }, "span") }; wc.counter.classList.add("watch");
+        if (below) { wc.counter.classList.add("row"); bottom.insertBefore(wc.counter, cap); } else cam.canvas.append(wc.counter);
+        placeRow();
+      }
       ct.foods.forEach((f) => {
         const el = wc.items[f], on = list.includes(f);
+        if (!el) return;
         el.style.animationDelay = "0ms";
         el.classList.toggle("wait", !on);
         el.classList.toggle("sel", f === now); el.classList.toggle("heard", f === now);
@@ -979,12 +995,18 @@
       return list;
     }
     /* foods heard at this cart: on the cart's counter (drawCart); a scene without a cart (I5's sky) shows the word's
-       picture + label on the scene itself, at the bottom of the part the cue looks at — never a card row */
+       picture + label on the scene itself, at the bottom of the part the cue looks at — never a card row
+       (wordCards:"below", G5: the words heard so far as a row under the picture instead) */
     let solo = null;
     function drawFoods(c, list, popLast) {
       if (solo) { solo.remove(); solo = null; }
       if (drawCart(c, list, popLast ? list[list.length - 1] : null)) return;
-      if (list.length) {
+      if (list.length && below) {
+        solo = cartCounter({ foods: list }, "span").counter;
+        solo.classList.add("watch", "row");
+        const last = solo.lastChild; last.style.animationDelay = "0ms"; if (popLast) last.classList.add("sel", "heard");
+        bottom.insertBefore(solo, cap);
+      } else if (list.length) {
         const f = focusOf(c.scene), m = f.w * 0.05;
         solo = cartCounter({ foods: list }, "span").counter;
         solo.classList.add("watch", "tight", "solo");
@@ -1075,12 +1097,18 @@
     cam.onFrame = (f) => frameColumn(root, f, 0);
     let counter = null, cart = null;
     const upright = () => cam.cam.clientWidth < cam.cam.clientHeight * 0.9;
-    const cartFocus = () => cart.focus || (upright() ? focusOf(cart.scene) : CART_WIDE);
+    /* lesson wordCards:"below" (Unit G): the cards sit in the tray under the picture on landscape screens too (one row) */
+    const below = L.wordCards === "below";
+    if (below) root.classList.add("below");
+    const inTray = () => below || upright();
+    const cartFocus = () => cart.focus || (inTray() ? focusOf(cart.scene) : CART_WIDE);
     function placeCounter() {
-      const up = !!counter && upright();
+      const up = !!counter && inTray();
       if (counter && up && counter.parentNode !== tray) tray.append(counter);
       if (counter && !up && counter.parentNode !== cam.layer) cam.layer.append(counter);
       tray.hidden = !up;
+      /* below only: one row of cards when there is room — landscape, or an upright tablet (an upright phone keeps 2 per row) */
+      tray.classList.toggle("wide", below && up && (!upright() || cam.cam.clientWidth >= 600));
     }
     cam.onResize = () => { const was = tray.hidden; placeCounter(); if (cart && was !== tray.hidden) cam.show(cart.scene, cartFocus()); };
     const done = () => heard.size >= total;

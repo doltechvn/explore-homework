@@ -26,6 +26,7 @@
     img: "assets/g1/img/",
     aud: "assets/g1/audio/",
     finishLine: "Hooray! You met all the party guests!",
+    wordCards: "below",   /* the word cards sit in a row under the picture, never on it (engine: TYPES.watch / explore) */
 
     plan: [
       { id: "vocab",   label: "Vocabulary", img: "pair-big-small",      awning: "#e5534b" },

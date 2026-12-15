@@ -52,6 +52,7 @@
     img: "assets/g5/img/",
     aud: "assets/g5/audio/",
     finishLine: "Hooray! You can talk about the party guests!",
+    wordCards: "below",   /* the word cards sit in a row under the picture, never on it (engine: TYPES.watch / explore) */
 
     plan: [
       { id: "vocab",   label: "Vocabulary", img: "scene-bags",  awning: "#e5534b" },
