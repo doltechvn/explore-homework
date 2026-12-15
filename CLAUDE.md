@@ -5,7 +5,7 @@ Chủ dự án: **Thanh** — viết tiếng Việt, nội dung bài bằng ti�
 
 ## Đọc trước khi làm
 1. `HANDOVER.md` — đang ở đâu, việc kế tiếp, map Unit H.
-2. `SOURCE_OF_TRUTH.md` — mọi quyết định đã chốt (#1–57), mốc, changelog. **File gốc duy nhất**: mọi thay đổi/kế hoạch ghi vào đây (mục Mốc + Changelog), không tạo nhiều file nhỏ.
+2. `SOURCE_OF_TRUTH.md` — mọi quyết định đã chốt (#1–61; #60 đang ở nhánh `unit-g`), mốc, changelog. **File gốc duy nhất**: mọi thay đổi/kế hoạch ghi vào đây (mục Mốc + Changelog), không tạo nhiều file nhỏ.
 
 ## Cách làm việc với Thanh
 - Việc phức tạp/sửa nhiều file: **đề xuất plan trước**, chờ Thanh gật rồi mới sửa ("discuss với mình trước khi sửa").
@@ -16,7 +16,7 @@ Chủ dự án: **Thanh** — viết tiếng Việt, nội dung bài bằng ti�
 - Chỉ giao sản phẩm hoàn chỉnh, không chắp vá. Sửa giao diện xong phải tự kiểm tra bằng ảnh chụp (`tools/audit/`) ở nhiều cỡ màn (điện thoại dọc/ngang, iPad, laptop, Mac lớn) trước khi báo xong.
 
 ## Quy tắc an toàn
-- Không bao giờ hỏi, nhập hay in mật khẩu / API key. Thanh tự đăng nhập Dokploy; key API Thanh tự gõ vào trang trong trình duyệt của Thanh.
+- Không bao giờ hỏi, nhập hay in mật khẩu / API key. Thanh tự đăng nhập DOL Platform (admin.dol.vn) và GitHub; key API Thanh tự gõ vào trang trong trình duyệt của Thanh.
 - Không mở `~/Downloads/ELEVENLABS.env`.
 - Tải file về máy Thanh phải được Thanh cho phép từng lần.
 
@@ -29,5 +29,5 @@ Chủ dự án: **Thanh** — viết tiếng Việt, nội dung bài bằng ti�
 ## Kỹ thuật
 - Không build step: `index.html` + `engine.js` + `types-rw.js` + `catalog.js` + `lessons/*.js`, ảnh/giọng ở `assets/`.
 - Dockerfile + `deploy/nginx.conf` dựng site; `/preview/` là bản thử song song.
-- Deploy: push `main` → bấm Deploy trên Dokploy (xem HANDOVER §4).
+- Repo `doltechvn/explore-homework`. Deploy: **push `main` = lên web thật** (DOL Platform tự deploy, xem HANDOVER §4) → chỉ push `main` khi người phụ trách unit đồng ý (Thanh: A–H, Huy: I–O).
 - Commit kèm dòng `Co-Authored-By: Claude <noreply@anthropic.com>`.
