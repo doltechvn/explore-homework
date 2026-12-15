@@ -1,6 +1,6 @@
 # EXPLORE Homework Web — Source of Truth
 *Bản gốc cho app homework EXPLORE. Mọi quyết định / thay đổi ghi vào đây, kèm ngày.*
-*Tạo: 2026-11-09 · Cập nhật: 2026-12-03 (deploy `main` = Unit F + G + H + I lên site chính).*
+*Tạo: 2026-11-09 · Cập nhật: 2026-12-16 (nhánh `unit-g`: thẻ từ G dưới hình, sửa bấm đầu Kim ở Watch — chờ lên `main`).*
 
 ---
 
