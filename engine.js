@@ -1821,16 +1821,25 @@
     return ctl.cleanup;
   };
 
-  /* ---------- ANSWER (P12) + RACE HOME (P13, step.board): Kim asks → full sentence (BE + every food) or short answer ---------- */
+  /* ---------- ANSWER (P12) + RACE HOME (P13, step.board): Kim asks → full sentence (BE + every food) or short answer ----------
+   * style "garage" (E1 Garage doors): the picture sits behind a closed roll-up door; Kim says "Tap the door!" → the child taps →
+   * the door rolls up → Kim asks. step.pick (opt-in): each attempt takes that many items from the pool, the same number per subject
+   * (3 it + 3 they), so the answers can't be learnt by heart. */
   TYPES.answer = function (step, run) {
+    const garage = step.style === "garage";
     const P = practice(step, { cls: "px-speak" + (step.board ? " px-race" : "") });
     const spk = P.speaker("md");
     const pic = h("div", { class: "px-stage" });
     const head = h("div", { class: "px-head" });
     let board = null, token = null, pawnAt = 0;
+    let pool = step.keepOrder ? step.items.slice() : shuffle(step.items);
+    if (step.pick && !step.keepOrder) {   /* not with keepOrder (its items come in pairs) */
+      const subs = [...new Set(pool.map((it) => it.s))], per = Math.max(1, Math.round(step.pick / subs.length));
+      pool = shuffle(subs.flatMap((s) => pool.filter((it) => it.s === s).slice(0, per)));
+    }
     if (step.board) {
       board = h("div", { class: "px-board", "aria-label": "Race home" });
-      for (let k = 0; k <= step.items.length; k++) board.append(h("span", { class: k === step.items.length ? "home" : "" }, k === step.items.length ? step.home || "🏠" : String(k + 1)));
+      for (let k = 0; k <= pool.length; k++) board.append(h("span", { class: k === pool.length ? "home" : "" }, k === pool.length ? step.home || "🏠" : String(k + 1)));
       token = h("img", { class: "px-token", src: ver("assets/common/kim/kim-head-cheer.webp"), alt: "" });
       board.firstChild.append(token);
       head.append(board);
@@ -1840,11 +1849,11 @@
     const movePawn = () => {
       if (!board) return;
       board.children[pawnAt].classList.add("on");
-      pawnAt = Math.min(pawnAt + 1, step.items.length); board.children[pawnAt].append(token);
+      pawnAt = Math.min(pawnAt + 1, pool.length); board.children[pawnAt].append(token);
       token.animate([{ transform: "translate(-50%,-14px) scale(1.2)" }, { transform: "translate(-50%,0)" }], { duration: 400 });
     };
     /* keepOrder (G5 Zoom out): the items come in pairs (close-up → the whole picture), so they are not shuffled */
-    const items = (step.keepOrder ? step.items.slice() : shuffle(step.items)).map((it) => Object.assign({}, it, { foods: it.foods || it.plate || (it.parts ? it.parts.flatMap((p) => p.foods) : []) }));
+    const items = pool.map((it) => Object.assign({}, it, { foods: it.foods || it.plate || (it.parts ? it.parts.flatMap((p) => p.foods) : []) }));
     const join = (fs) => fs.map((f) => L.words[f].label).join(" and ");
     const vOf = (f) => (L.words[f].adj || L.words[f].be ? "" : L.words[f].verb || "eating");   /* adj / be: "He is big." · "He is Ben's dad." — no verb */
     /* parts: one sentence per verb — "She's eating rice. She's drinking milk." (same verb → one sentence with "and") */
@@ -1858,13 +1867,37 @@
         /* "What are you eating?": the hand points at the child, the plate shows the food */
         const pl = h("div", { class: "px-aplate" }); it.plate.forEach((f) => pl.append(h("img", { src: img(L.words[f].img), alt: "" })));
         pic.append(h("div", { class: "px-me" }, h("img", { class: "hand", src: img(it.img), alt: "" }), pl));
+      } else if (garage) {
+        gdoor = h("button", { class: "px-gdoor", type: "button", "aria-label": "Open the door" },
+          h("span", { class: "px-gno" }, String(items.indexOf(it) + 1)), h("span", { class: "px-gtap", "aria-hidden": "true" }, "👆"));
+        gscene = h("div", { class: "px-scene px-garage" }, h("img", { src: img(it.img), alt: "" }), h("div", { class: "px-gbox" }, gdoor));
+        pic.append(gscene);
       } else pic.append(picture(it.img, "photo"));
     }
+    let gdoor = null, gscene = null;
+    /* garage: tap the door (Kim says "Tap the door!" — not on door 1, the intro has just said it — and once more after 7 s;
+     * the speaker says it again), then the door rolls up. The pictures are loaded ahead so the next door is never empty. */
+    if (garage) items.forEach((it) => { const im = new Image(); im.src = img(it.img); });
+    const openDoor = (first) => new Promise((res) => {
+      const d = gdoor, sc = gscene, line = step.doorLine || "Tap the door!";
+      const say = () => playSafe(() => Audio_.speak(line, "kim"));
+      d.classList.add("ready"); if (!first) say();
+      spk.onclick = () => { if (d.classList.contains("ready")) P.play(spk, () => Audio_.speak(line, "kim")); };
+      const t = setTimeout(() => { if (alive(run) && d.classList.contains("ready")) say(); }, 7000);
+      d.onclick = () => {
+        clearTimeout(t); d.onclick = null; Audio_.stop(); d.classList.remove("ready");
+        sc.classList.add("open"); Audio_.sfx("region-enter");
+        setTimeout(res, 800);
+      };
+    });
     return speaking(step, run, P, {
       items, speaker: spk, intro: step.intro, maxMs: 9000,
       doneLine: "Well done! You can ask and answer!", praise: ["Great answer!", "Well done!", "Super!"],
       aa: (it) => it.q,
-      paint: (it, tk, live) => { paintPic(it); if (live) pic.animate([{ opacity: 0, transform: "scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 300 }); },
+      paint: async (it, tk, live) => {
+        paintPic(it); if (live) pic.animate([{ opacity: 0, transform: "scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 300 });
+        if (garage && live) await openDoor(it === items[0]);
+      },
       ask: (it) => Audio_.speak(it.q, "kim"),
       judge: (alts, it) => {
         /* a short answer has no foods → no verb to check (H5 Let's Play Cards mixes short answers with checkVerb: crashed before) */
@@ -1887,7 +1920,7 @@
           : v === "more" ? (step.moreLine || "Good! Say all the food on the plate!") : (step.foodLine || "Look at the picture again. Try again!");
       },
       model, playModel: (it) => Audio_.speak(model(it), "narrator"),
-      onReveal: (it, good) => { if (good) movePawn(); }
+      onReveal: (it, good) => { if (good) movePawn(); if (garage && good && gscene) gscene.classList.add("win"); }
     }).cleanup;
   };
 

@@ -1,442 +1,57 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! You know all the vehicles in town!",
-  "id": "u376"
- },
- {
-  "voice": "narrator",
-  "text": "a lorry",
-  "id": "u377"
+  "text": "Tap the garage door. Listen to my question. Answer with It's or They're!",
+  "id": "u464"
  },
  {
   "voice": "kim",
-  "text": "Welcome to the vehicle show!",
-  "id": "u378"
- },
- {
-  "voice": "narrator",
-  "text": "Common vehicles. We see them every day.",
-  "id": "u379"
- },
- {
-  "voice": "narrator",
-  "text": "Special vehicles. They have special jobs.",
-  "id": "u380"
+  "text": "Tap the door!",
+  "id": "u465"
  },
  {
   "voice": "kim",
-  "text": "Sixteen vehicles! Now listen to my riddles!",
-  "id": "u381"
+  "text": "What colour is the car?",
+  "id": "u466"
  },
  {
   "voice": "kim",
-  "text": "Listen to the riddle. What's my ride? Tap the picture!",
-  "id": "u382"
+  "text": "What colour is the train?",
+  "id": "u467"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's yellow.",
+  "id": "u468"
  },
  {
   "voice": "kim",
-  "text": "Listen to the riddle. What is it?",
-  "id": "u383"
+  "text": "What colour is the motorbike?",
+  "id": "u469"
  },
  {
   "voice": "kim",
-  "text": "It is big and long. It has many windows. It goes on the road. Many people get on it.",
-  "id": "u384"
+  "text": "What colour are the cars?",
+  "id": "u470"
  },
  {
   "voice": "kim",
-  "text": "It is white. It is very fast. Nee-naw, nee-naw! A doctor is in it.",
-  "id": "u385"
+  "text": "What colour are the motorbikes?",
+  "id": "u471"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're black.",
+  "id": "u472"
  },
  {
   "voice": "kim",
-  "text": "It has two wheels. It goes vroom, vroom! I sit behind Mum.",
-  "id": "u386"
- },
- {
-  "voice": "kim",
-  "text": "It flies. It can stop in the sky. Chop, chop, chop!",
-  "id": "u387"
- },
- {
-  "voice": "kim",
-  "text": "It is on the water. It is very, very big. Toot, toot!",
-  "id": "u388"
- },
- {
-  "voice": "kim",
-  "text": "It works on a farm. It is big and slow. It has two very big wheels.",
-  "id": "u389"
- },
- {
-  "voice": "kim",
-  "text": "Read the word. Is it a common vehicle or a special vehicle? Tap the right box!",
-  "id": "u390"
+  "text": "What colour are the vans?",
+  "id": "u473"
  },
  {
   "voice": "narrator",
-  "text": "Common vehicles: we see them every day. A car, a bus and a bike!",
-  "id": "u391"
- },
- {
-  "voice": "narrator",
-  "text": "Special vehicles: they have special jobs. An ambulance and a fire truck!",
-  "id": "u392"
- },
- {
-  "voice": "narrator",
-  "text": "One train.",
-  "id": "u393"
- },
- {
-  "voice": "narrator",
-  "text": "Two trains.",
-  "id": "u394"
- },
- {
-  "voice": "narrator",
-  "text": "One bus.",
-  "id": "u395"
- },
- {
-  "voice": "narrator",
-  "text": "Two buses!",
-  "id": "u396"
- },
- {
-  "voice": "narrator",
-  "text": "One lorry.",
-  "id": "u397"
- },
- {
-  "voice": "narrator",
-  "text": "Two lorries!",
-  "id": "u398"
- },
- {
-  "voice": "kim",
-  "text": "Look! One plane. It is a fast plane.",
-  "id": "u399"
- },
- {
-  "voice": "kim",
-  "text": "Look! Three planes. They are fast planes.",
-  "id": "u400"
- },
- {
-  "voice": "narrator",
-  "text": "The bus is red. Flip it! It is a red bus.",
-  "id": "u401"
- },
- {
-  "voice": "narrator",
-  "text": "The vans are blue. Flip it! They are blue vans.",
-  "id": "u402"
- },
- {
-  "voice": "narrator",
-  "text": "One: It is a red bus. Two or more: They are blue vans. Let's play!",
-  "id": "u403"
- },
- {
-  "voice": "kim",
-  "text": "Look at the picture. One or many? Tap the right word!",
-  "id": "u404"
- },
- {
-  "voice": "kim",
-  "text": "Super writing!",
-  "id": "u405"
- },
- {
-  "voice": "narrator",
-  "text": "Three buses.",
-  "id": "u406"
- },
- {
-  "voice": "narrator",
-  "text": "Two lorries.",
-  "id": "u407"
- },
- {
-  "voice": "narrator",
-  "text": "Two boats.",
-  "id": "u408"
- },
- {
-  "voice": "narrator",
-  "text": "Two helicopters.",
-  "id": "u409"
- },
- {
-  "voice": "narrator",
-  "text": "Three fire trucks.",
-  "id": "u410"
- },
- {
-  "voice": "kim",
-  "text": "Look at the picture. Say the colour and the vehicle. Like this: It's a red car!",
-  "id": "u411"
- },
- {
-  "voice": "kim",
-  "text": "Good! Say the colour and the vehicle!",
-  "id": "u412"
- },
- {
-  "voice": "kim",
-  "text": "Look! What is it?",
-  "id": "u413"
- },
- {
-  "voice": "narrator",
-  "text": "It's a yellow bus.",
-  "id": "u414"
- },
- {
-  "voice": "kim",
-  "text": "Look! What are they?",
-  "id": "u415"
- },
- {
-  "voice": "narrator",
-  "text": "They're green vans.",
-  "id": "u416"
- },
- {
-  "voice": "narrator",
-  "text": "It's a blue ambulance.",
-  "id": "u417"
- },
- {
-  "voice": "narrator",
-  "text": "They're red helicopters.",
-  "id": "u418"
- },
- {
-  "voice": "narrator",
-  "text": "It's a red tractor.",
-  "id": "u419"
- },
- {
-  "voice": "narrator",
-  "text": "They're pink boats.",
-  "id": "u420"
- },
- {
-  "voice": "kim",
-  "text": "Read the sentence. Flip it! The bus is red. It is a red bus!",
-  "id": "u421"
- },
- {
-  "voice": "kim",
-  "text": "Only one: plane!",
-  "id": "u422"
- },
- {
-  "voice": "narrator",
-  "text": "It is an orange plane.",
-  "id": "u423"
- },
- {
-  "voice": "kim",
-  "text": "Black starts with B. Use “a”!",
-  "id": "u424"
- },
- {
-  "voice": "kim",
-  "text": "Only one: ship!",
-  "id": "u425"
- },
- {
-  "voice": "narrator",
-  "text": "It is a black ship.",
-  "id": "u426"
- },
- {
-  "voice": "kim",
-  "text": "Red starts with R. Use “a”!",
-  "id": "u427"
- },
- {
-  "voice": "kim",
-  "text": "Only one: bike!",
-  "id": "u428"
- },
- {
-  "voice": "narrator",
-  "text": "It is a red bike.",
-  "id": "u429"
- },
- {
-  "voice": "kim",
-  "text": "Two or more: They!",
-  "id": "u430"
- },
- {
-  "voice": "kim",
-  "text": "Two or more: don't use “a”!",
-  "id": "u431"
- },
- {
-  "voice": "kim",
-  "text": "Two or more: buses!",
-  "id": "u432"
- },
- {
-  "voice": "narrator",
-  "text": "They are yellow buses.",
-  "id": "u433"
- },
- {
-  "voice": "kim",
-  "text": "Two or more: boats!",
-  "id": "u434"
- },
- {
-  "voice": "narrator",
-  "text": "They are red boats.",
-  "id": "u435"
- },
- {
-  "voice": "kim",
-  "text": "Two or more: tractors!",
-  "id": "u436"
- },
- {
-  "voice": "narrator",
-  "text": "They are purple tractors.",
-  "id": "u437"
- },
- {
-  "voice": "narrator",
-  "text": "What color is the car?",
-  "id": "u438"
- },
- {
-  "voice": "narrator",
-  "text": "What color are the cars?",
-  "id": "u439"
- },
- {
-  "voice": "narrator",
-  "text": "One: It's. Two or more: They're. Is it red or blue? Don't say yes or no. Say the colour! Let's play!",
-  "id": "u440"
- },
- {
-  "voice": "narrator",
-  "text": "What color is the van?",
-  "id": "u441"
- },
- {
-  "voice": "narrator",
-  "text": "What color are the boats?",
-  "id": "u442"
- },
- {
-  "voice": "kim",
   "text": "They're brown.",
-  "id": "u443"
- },
- {
-  "voice": "narrator",
-  "text": "Is the plane big or small?",
-  "id": "u444"
- },
- {
-  "voice": "narrator",
-  "text": "What are they?",
-  "id": "u445"
- },
- {
-  "voice": "kim",
-  "text": "They're ambulances.",
-  "id": "u446"
- },
- {
-  "voice": "narrator",
-  "text": "Is the bike purple or pink?",
-  "id": "u447"
- },
- {
-  "voice": "kim",
-  "text": "Listen to my question. Answer with a full sentence. Get to the flag!",
-  "id": "u448"
- },
- {
-  "voice": "kim",
-  "text": "Riding or driving? Look again!",
-  "id": "u449"
- },
- {
-  "voice": "kim",
-  "text": "Don't say yes or no. Say the word!",
-  "id": "u450"
- },
- {
-  "voice": "narrator",
-  "text": "It's a metro.",
-  "id": "u451"
- },
- {
-  "voice": "kim",
-  "text": "What are they?",
-  "id": "u452"
- },
- {
-  "voice": "narrator",
-  "text": "They're buses.",
-  "id": "u453"
- },
- {
-  "voice": "kim",
-  "text": "What color is the lorry?",
-  "id": "u454"
- },
- {
-  "voice": "narrator",
-  "text": "It's grey.",
-  "id": "u455"
- },
- {
-  "voice": "kim",
-  "text": "What color are the ships?",
-  "id": "u456"
- },
- {
-  "voice": "kim",
-  "text": "Is the helicopter red or grey?",
-  "id": "u457"
- },
- {
-  "voice": "kim",
-  "text": "Is the police car fast or slow?",
-  "id": "u458"
- },
- {
-  "voice": "narrator",
-  "text": "It's fast.",
-  "id": "u459"
- },
- {
-  "voice": "narrator",
-  "text": "They're police cars.",
-  "id": "u460"
- },
- {
-  "voice": "kim",
-  "text": "What is he doing?",
-  "id": "u461"
- },
- {
-  "voice": "narrator",
-  "text": "He's driving a van.",
-  "id": "u462"
- },
- {
-  "voice": "narrator",
-  "text": "It's a fire truck.",
-  "id": "u463"
+  "id": "u474"
  }
 ]

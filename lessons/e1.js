@@ -239,21 +239,27 @@
               { name: "purple", kid: "k5", q: "What colour is the bike?", a: "It's purple." }
             ] },
 
-          /* P2 · Speaking — Answer Kim: It's + colour (one) / They're + colour (two or more) */
-          { type: "answer", id: "f-p2", skill: "S", title: "Answer Kim",
-            intro: "Listen to my question. Answer with It's or They're!",
+          /* P2 · Speaking — Garage doors: tap a closed garage door → it rolls up → Kim asks → It's + colour (one) / They're + colour (two or more).
+           * 8 cards (gd-*, recoloured handout art, explore-unit-e/scripts/build_e1_garage.py); each attempt takes 3 + 3 of them. No vehicle + colour
+           * here is on any other E1 picture with a colour (Watch, Right or silly, Tell the difference diff-1…3, Car park, Ask and answer) —
+           * QA 12-15: the pink cars were in diff-1 picture 1 → grey cars. */
+          { type: "answer", id: "f-p2", skill: "S", title: "Garage doors", style: "garage", pick: 6,
+            intro: "Tap the garage door. Listen to my question. Answer with It's or They're!",
+            doorLine: "Tap the door!",
             beLine: "One? Say It's. Two or more? Say They're.",
             foodLine: "Look at the colour. Try again!",
             items: [
-              { s: "it",   img: "c-bike-red",     foods: ["red"],    q: "What colour is the bike?",    model: "It's red." },
-              { s: "they", img: "c-trucks-grey",  foods: ["grey"],   q: "What colour are the trucks?", model: "They're grey." },
-              { s: "it",   img: "c-van-green",    foods: ["green"],  q: "What colour is the van?",     model: "It's green." },
-              { s: "they", img: "c-buses-yellow", foods: ["yellow"], q: "What colour are the buses?",  model: "They're yellow." },
-              { s: "it",   img: "c-metro-white",  foods: ["white"],  q: "What colour is the metro?",   model: "It's white." },
-              { s: "they", img: "c-bikes-purple", foods: ["purple"], q: "What colour are the bikes?",  model: "They're purple." }
+              { s: "it",   img: "gd-car-orange",       foods: ["orange"], q: "What colour is the car?",         model: "It's orange." },
+              { s: "it",   img: "gd-train-red",        foods: ["red"],    q: "What colour is the train?",       model: "It's red." },
+              { s: "it",   img: "gd-bike-yellow",      foods: ["yellow"], q: "What colour is the bike?",        model: "It's yellow." },
+              { s: "it",   img: "gd-motorbike-purple", foods: ["purple"], q: "What colour is the motorbike?",   model: "It's purple." },
+              { s: "they", img: "gd-cars-grey",        foods: ["grey"],   q: "What colour are the cars?",       model: "They're grey." },
+              { s: "they", img: "gd-motorbikes-black", foods: ["black"],  q: "What colour are the motorbikes?", model: "They're black." },
+              { s: "they", img: "gd-buses-green",      foods: ["green"],  q: "What colour are the buses?",      model: "They're green." },
+              { s: "they", img: "gd-vans-brown",       foods: ["brown"],  q: "What colour are the vans?",       model: "They're brown." }
             ] },
 
-          { type: "done", id: "f-done", title: "Let's Talk done!", scores: [["f-p1", "👂 Car park"], ["f-p2", "💬 Answer Kim"]] }
+          { type: "done", id: "f-done", title: "Let's Talk done!", scores: [["f-p1", "👂 Car park"], ["f-p2", "🚪 Garage doors"]] }
         ]
       }
     ]

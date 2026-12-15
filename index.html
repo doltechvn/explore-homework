@@ -331,6 +331,23 @@ button.px-card:active{transform:translateY(2px)}
 .px-stage > .px-obj.big > img{inset:13%;width:74%;height:74%}
 .px-sounds .px-stage > .px-obj.big > .px-bulb{top:10px;right:10px}   /* E3 What's that sound?: 💡 in the card corner */
 .px-stage > .px-scene > img{max-width:100cqw;max-height:100cqh;width:auto;height:auto}
+/* E1 Garage doors (answer, style "garage"): a roll-up door over the picture; the child taps it → it rolls up → Kim asks */
+.px-garage > img{aspect-ratio:4/3;width:min(100cqw,calc(100cqh * 4 / 3));height:auto;max-width:none;max-height:none}   /* the box (and the door) exists before the picture arrives */
+.px-garage .px-gbox{position:absolute;inset:0;border-radius:24px;overflow:hidden;pointer-events:none}
+.px-gdoor{pointer-events:auto;position:absolute;inset:0;display:grid;place-items:center;border-radius:24px;
+  background:repeating-linear-gradient(180deg,#E3E9F0 0 calc(12.5% - 4px),#B7C3D1 calc(12.5% - 4px) 12.5%);
+  box-shadow:inset 0 0 0 3px #8E9BAC;transition:transform .75s cubic-bezier(.55,0,.3,1)}
+.px-gno{position:absolute;top:6%;left:50%;transform:translateX(-50%);min-width:2.1em;padding:.1em .45em;border-radius:12px;background:#fff;border:3px solid #8E9BAC;
+  font-weight:800;font-size:calc(28 * var(--u));line-height:1.15;color:#242938;text-align:center}
+.px-gtap{font-size:calc(56 * var(--u));line-height:1;opacity:0;filter:drop-shadow(0 3px 0 rgba(0,0,0,.18))}
+.px-gdoor.ready{animation:gpulse 1.2s ease-in-out infinite}
+.px-gdoor.ready .px-gtap{opacity:1;animation:gtap 1s ease-in-out infinite}
+@keyframes gpulse{50%{box-shadow:inset 0 0 0 3px #8E9BAC,inset 0 0 0 9px #FFC93C}}
+@keyframes gtap{50%{transform:translateY(-14%)}}
+.px-garage.open .px-gdoor{transform:translateY(-101%);pointer-events:none}
+.px-garage.win > img{border-color:#4CB46A;box-shadow:0 0 0 5px #BFE8C9,0 4px 0 var(--edge);animation:gwin .5s ease-out 2}
+@keyframes gwin{35%{transform:scale(1.035)}70%{transform:scale(.995)}}
+@media (prefers-reduced-motion: reduce){.px-gdoor{transition:none}}
 /* lift the lid: the friend stands beside the plate */
 .px-lid{display:flex;align-items:flex-end;justify-content:center;gap:calc(14 * var(--u))}
 .px-kidbox{height:min(100cqh,calc(330 * var(--u)));display:flex;align-items:flex-end}
@@ -484,6 +501,8 @@ button.px-card:active{transform:translateY(2px)}
   .px.has-mic .px-top{grid-column:1 / -1}
   .px.has-mic .px-foot{grid-column:2;grid-row:2;justify-content:center;padding:0 0 calc(var(--aares) - 20px) 18px}
   .px-speak .px-main{flex-direction:row}
+  /* no-mic note (QA 12-15): out of the row — as a flex item it took a column and squeezed the picture to a few px (Garage doors: the door could not be tapped) */
+  .px-speak .px-main > .px-note{position:absolute;left:10px;bottom:4px;max-width:min(40%,36ch);font-size:11px;text-align:left;z-index:1}
   .px-mic{width:72px;height:72px}
   .px-mline{max-width:200px}
 }
