@@ -1,6 +1,6 @@
 # HANDOVER — EXPLORE Homework Web (bàn giao sang Claude Code, 2026-11-24)
 
-> Đọc file này trước, rồi `SOURCE_OF_TRUTH.md` (quyết định #1–61, mốc, changelog).
+> Đọc file này trước, rồi `SOURCE_OF_TRUTH.md` (quyết định #1–61 — #60 đang ở nhánh `unit-g`; mốc, changelog).
 > Repo này là **nguồn duy nhất**. Thư mục `explore-hw` trên máy cloud cũ không còn dùng.
 
 ## 1. Đang ở đâu
@@ -55,9 +55,9 @@ Chi tiết sư phạm Unit H: Project doc `claude/unit-H-handover.md` (trong Pro
 
 - Repo: **`doltechvn/explore-homework`** (remote `origin`). Repo cũ `thanhtran-commits/explore-hw` chỉ còn để lưu (remote `personal`), không push nữa.
 - Hosting: **DOL Platform** (admin.dol.vn, đăng nhập Google DOL) → project *EXPLORE Homework* → app `web`. Nguồn: GitHub `doltechvn/explore-homework`, nhánh `main`, **Auto deploy bật** → **push `main` là lên web thật sau ~1 phút**, không cần bấm Deploy. (Dokploy cũ đã được chuyển sang DOL Platform ngày 12-11.)
-- Vì vậy: làm trên nhánh `unit-<u>`, push thoải mái; chỉ gộp / push `main` khi unit đã audit + QA và người phụ trách đã đồng ý.
-- Build lỗi hoặc cần deploy lại: admin.dol.vn → app `web` → Deployments (xem log) / **Deploy** → Confirm. Ai cũng tự đăng nhập (Claude không nhập mật khẩu).
-- Kiểm tra: mở site, console `window.EXPLORE_BUILD` = build mới.
+- Vì vậy: làm trên nhánh `unit-<u>`, push thoải mái; chỉ gộp / push `main` khi unit đã audit + QA và người phụ trách unit đó đã đồng ý (Thanh: A–H, Huy: I–O).
+- Build lỗi hoặc cần deploy lại: admin.dol.vn → app `web` → Deployments (xem log) / **Deploy** → Confirm. Mỗi người tự đăng nhập (Claude không nhập mật khẩu).
+- Kiểm tra: mở site, console `window.EXPLORE_BUILD` = build mới. (Push chỉ sửa `*.md` / `tools/` thì Docker dùng lại bản build cũ, số build giữ nguyên — bình thường.)
 - Cloudflare cache cả URL `.js` trần (kể cả 404) → trang luôn gọi `?v=<build>` (Dockerfile tự gắn).
 
 ## 5. Kiểm tra bố cục
