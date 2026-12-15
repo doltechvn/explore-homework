@@ -128,7 +128,7 @@ progress{width:260px;height:14px}
     <h2>1 · Chọn công cụ vẽ + API key</h2>
     <div class="row">
       <select id="prov"><option value="gemini">Google Gemini (Nano Banana)</option><option value="openai">OpenAI (gpt-image-1)</option></select>
-      <select id="gmModel"><option value="gemini-3.1-flash-image">Nano Banana 2 (gemini-3.1-flash-image)</option><option value="gemini-3-pro-image">Nano Banana Pro (gemini-3-pro-image)</option><option value="gemini-2.5-flash-image">Nano Banana (gemini-2.5-flash-image)</option></select>
+      <select id="gmModel"><option value="gemini-nano-banana-3">Nano Banana 3 (gemini-nano-banana-3)</option><option value="gemini-3.1-flash-image">Nano Banana 2 (gemini-3.1-flash-image)</option><option value="gemini-3-pro-image">Nano Banana Pro (gemini-3-pro-image)</option><option value="gemini-2.5-flash-image">Nano Banana (gemini-2.5-flash-image)</option></select>
     </div>
     <div class="row">
       <input type="password" id="oaKey" placeholder="Dán API key vào đây…" autocomplete="off">
@@ -840,7 +840,7 @@ Full body, centered, facing the viewer, no text, no logo, no background scene.`;
       try {
         const src = await draw(p);
         const card = document.createElement("div"); card.className = "shot";
-        card.innerHTML = `<img src="${src}" alt=""><div class="row"><b>kim-${p}</b><span style="flex:1"></span><button class="b ghost" data-a="ref">Dùng làm mẫu</button><a class="b" download="kim-${p}.png" href="${src}" style="text-decoration:none">⬇</a></div>`;
+        card.innerHTML = `<img src="${src}" alt=""><div class="row"><b>kim-${p}</b><span style="flex:1"></span><button class="b ghost" data-a="ref">Dùng làm mẫu</button><a class="b" download="kim-${p}.${/^data:image\/jpe?g/.test(src) ? "jpg" : "png"}" href="${src}" style="text-decoration:none">⬇</a></div>`;
         card.querySelector('[data-a="ref"]').onclick = () => { refs.unshift({ n: "kim-" + p, src, on: true }); drawRefs(); };
         card.dataset.pose = p; card.dataset.src = src;
         $("#shots").prepend(card);
@@ -855,7 +855,7 @@ Full body, centered, facing the viewer, no text, no logo, no background scene.`;
     const zip = new JSZip(); const seen = new Set();
     for (const c of document.querySelectorAll("#shots .shot")) {   /* newest first: keep the latest of each pose */
       const p = c.dataset.pose; if (!p || seen.has(p)) continue; seen.add(p);
-      zip.file(`kim-${p}.png`, c.dataset.src.split(",")[1], { base64: true });
+      zip.file(`kim-${p}.${/^data:image\/jpe?g/.test(c.dataset.src) ? "jpg" : "png"}`, c.dataset.src.split(",")[1], { base64: true });
     }
     if (!seen.size) return;
     const blob = await zip.generateAsync({ type: "blob" });
