@@ -626,6 +626,25 @@ button.px-card:active{transform:translateY(2px)}
 .st-tray .st-counter[data-fit] .st-cfood img{object-position:center}
 .st-tray .st-cfood.sel{border-color:var(--blue);box-shadow:0 0 0 4px rgba(74,111,214,.35)}
 .st-tray .st-cfood.sel::before{display:none}
+/* lesson wordCards:"below" (Unit G) — the word pictures are the people already in the scene, so the cards never sit on it.
+   Explore, landscape: the tray under the picture, all the cart's cards in one row */
+.st-tray.wide{max-width:min(720px,94vw)}
+.st-tray.wide .st-counter{--cols:var(--n);--C:min(calc((100cqw - (var(--cols) - 1) * 12px) / var(--cols)),calc(122 * var(--u) + 6px),calc(24 * var(--vh)))}
+/* Watch: a row of white word cards between the picture and Kim's line; the word being said = blue frame, words still to come = faint */
+.st-counter.row{position:static;left:auto;right:auto;bottom:auto;width:100%;--C:clamp(60px,min(calc(11 * var(--vw)),calc(15 * var(--vh))),118px);
+  display:flex;flex-wrap:wrap;justify-content:center;gap:10px;container-type:normal}
+/* a phone held upright: bigger cards (easy to read), a 5-word row wraps 4 + 1 */
+@media (orientation: portrait) { .st-counter.row{--C:clamp(72px,calc(19 * var(--vw)),112px)} }
+.st-counter.row .st-cfood{flex:0 0 var(--C);width:var(--C);aspect-ratio:1;justify-content:flex-end;gap:2px;padding:calc(var(--C) * .07);border-radius:18px;background:#fff;border:1.5px solid var(--line);
+  box-shadow:0 3px 12px rgba(36,41,56,.14);container-type:inline-size;animation:none}
+.st-counter.row .st-cfood img{flex:1 1 0;min-height:0;height:0;width:auto;max-width:100%;aspect-ratio:1;object-fit:contain;object-position:center;filter:none}
+.st-counter.row .st-cfood .lbl{flex:none;height:auto;background:none;box-shadow:none;padding:0;line-height:1.15;font-size:clamp(11px,calc(17cqw * var(--lf,1)),20px)}
+.st-counter.row .st-cfood.wait{visibility:visible}
+.st-counter.row .st-cfood.wait img,.st-counter.row .st-cfood.wait .lbl{opacity:.3}
+.st-counter.row .st-cfood.sel{border-color:var(--blue);box-shadow:0 0 0 4px rgba(74,111,214,.35)}
+.st-counter.row .st-cfood.sel .lbl{background:none;color:var(--blue-d)}
+/* a phone held sideways (short screen): low, wider cards, so the picture keeps its height */
+@media (orientation: landscape) and (max-height: 500px) { .st-counter.row{--C:70px;gap:8px} .st-counter.row .st-cfood{aspect-ratio:7/5;padding:4px 5px} }
 /* rule G: upright street = the scene fills the height, swiped sideways, snapping cart by cart */
 .st-cam[data-mode="pan"]{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
 .st-cam[data-mode="pan"]::-webkit-scrollbar{display:none}
