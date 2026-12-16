@@ -14,6 +14,7 @@
 (function () {
   const cart = (id, name) => ({ id, img: "assets/unit-i/cart-" + id + ".webp", name });
   const costume = (id, name) => ({ id, img: "assets/unit-h/costume-" + id + ".webp", name });
+  const toy = (id, name) => ({ id, img: "assets/unit-e/toy-" + id + ".webp", name });
   window.CATALOG = {
     splash: { bg: "assets/unit-i/bg-unit.webp" },
     units: [
@@ -22,15 +23,28 @@
       { id: "C", title: "At the farm", nick: "The farm", badge: "🐄" },
       { id: "D", title: "Unit D", badge: "📦" },
       {
-        /* Unit E (branch unit-e, 2026-11-30–). Title from the sheet / handout "At the town". Rewards: "My Toy Garage" (approved, art not made yet). */
-        id: "E", title: "At the town", nick: "Town", badge: "🚌", ready: true,
-        cover: "assets/e1/img/scene-main.webp",
+        /* Unit E (branch unit-e, 2026-11-30–). Title from the sheet / handout "At the town". Rewards: toy vehicles (none from the unit's words) → "My Toy Garage"
+           (Image Pipeline 12-16, tools/image-jobs-e.json; bg-e1 / bg-e3 / bg-e4 from the slides). */
+        id: "E", title: "At the town", nick: "Toy Garage", badge: "🚌", ready: true,
+        cover: "assets/e1/img/scene-main.webp", bg: "assets/unit-e/bg-unit.webp",
+        logo: { img: "assets/unit-e/logo.webp", text: "TOY GARAGE" },
+        street: { img: "assets/unit-e/street.webp", title: "My Toy Garage",
+          spots: [[12.4, 80.3], [30.7, 80.3], [49.65, 80.3], [68.2, 80.3], [86.4, 80.3]], cart: { w: 17, base: 1.6 } },
+        rewardPrompt: "Pick a toy for your garage!",
+        rewardButton: "ADD TO MY GARAGE",
+        rewardGoal: "Fill all 5 spots to get the *Toy Garage logo*!",
+        logoSay: "Hooray! You finished Toy Garage!",
         lessons: [
-          { id: "E1", title: "What colour is it?", skills: ["L", "S"], file: "lessons/e1.js", ready: true, cover: "assets/e1/img/item-bus.webp" },
-          { id: "E2", title: "A blue train!", skills: ["R", "W"], file: "lessons/e2.js", ready: true, cover: "assets/e2/img/g-train-orange.webp" },
-          { id: "E3", title: "Town helpers", skills: ["L", "S"], file: "lessons/e3.js", ready: true, cover: "assets/e3/img/item-fire-truck.webp" },
-          { id: "E4", title: "Big, small, fast, slow", skills: ["R", "W"], file: "lessons/e4.js", ready: true, cover: "assets/e4/img/item-helicopter.webp" },
-          { id: "E5", title: "Vehicle show", skills: ["L", "S", "R", "W"], review: true, file: "lessons/e5.js", ready: true, cover: "assets/e5/img/v-bus.webp" }
+          { id: "E1", title: "What colour is it?", skills: ["L", "S"], file: "lessons/e1.js", ready: true, cover: "assets/e1/img/item-bus.webp", bg: "assets/unit-e/bg-e1.webp",
+            rewards: [toy("racecar", "Race car"), toy("bulldozer", "Bulldozer"), toy("gokart", "Go-kart"), toy("icecream", "Ice-cream van")] },
+          { id: "E2", title: "A blue train!", skills: ["R", "W"], file: "lessons/e2.js", ready: true, cover: "assets/e2/img/g-train-orange.webp", bg: "assets/unit-e/bg-e2.webp",
+            rewards: [toy("monster", "Monster truck"), toy("mixer", "Cement mixer"), toy("digger", "Digger"), toy("scooter", "Scooter")] },
+          { id: "E3", title: "Town helpers", skills: ["L", "S"], file: "lessons/e3.js", ready: true, cover: "assets/e3/img/item-fire-truck.webp", bg: "assets/unit-e/bg-e3.webp",
+            rewards: [toy("garbage", "Garbage truck"), toy("crane", "Crane"), toy("roller", "Steamroller"), toy("rescue", "Rescue boat")] },
+          { id: "E4", title: "Big, small, fast, slow", skills: ["R", "W"], file: "lessons/e4.js", ready: true, cover: "assets/e4/img/item-helicopter.webp", bg: "assets/unit-e/bg-e4.webp",
+            rewards: [toy("balloon", "Hot-air balloon"), toy("rocket", "Rocket"), toy("submarine", "Submarine"), toy("sailboat", "Sailboat")] },
+          { id: "E5", title: "Vehicle show", skills: ["L", "S", "R", "W"], review: true, file: "lessons/e5.js", ready: true, cover: "assets/e5/img/v-bus.webp", bg: "assets/unit-e/bg-e5.webp",
+            rewards: [toy("steam", "Steam train"), toy("airship", "Airship"), toy("cablecar", "Cable car"), toy("hovercraft", "Hovercraft")] }
         ]
       },
       {

@@ -1,0 +1,325 @@
+{
+ "unit": "E",
+ "note": "Unit E roadmap backgrounds, reward toys, street (My Toy Garage) and logo — run with tools/image-pipeline.js (decision: Thanh 2026-12-16 'Duyệt, đổi 2 xe': school bus → go-kart, double-decker bus → airship). bg-e1 / bg-e3 / bg-e4 come from the slides (e1 scene-rail, e3 scene-water, e4 fl-sky), not from here. 12-16 after QA (Thanh 'Duyệt cả'): taxi → bulldozer, camper van → scooter, tow truck → cement mixer, mail van → steamroller (too close to the taught car / van, tow truck ≈ crane).",
+ "style": {
+  "obj": "Style: soft children's-book watercolour with fine brown ink outlines, gentle paper texture and warm soft light — the painting style of the vehicles in the reference pictures. ONE object, front three-quarter view, centred, the whole object visible with a clear white margin on every side, filling about 80% of the picture width, on a pure flat white background (#FFFFFF). No ground shadow, no floor, no scenery. No people, no drivers, no faces, no hands, no animals. No text, letters, numbers, logos or watermark anywhere.",
+  "costume": "A child's TOY {what}: a chunky, rounded, glossy toy (painted wood and plastic), the kind a child keeps on a shelf in a toy garage — clearly a toy, not a real vehicle, with no driver and empty seats or windows. Framing exactly like the reference cart picture. ",
+  "bg": "Style: soft children's-book watercolour with fine brown ink outlines, warm morning light and gentle paper texture — the same painting style as the reference pictures. A wide 16:9 scene at eye level, calm and tidy with soft details; keep the middle of the picture fairly open and uncluttered (buttons will sit on top of it). Absolutely NO people, NO children, NO drivers, NO animals, NO faces. NO text, letters, numbers or logos anywhere: every sign, banner, number plate and label is blank."
+ },
+ "check": {
+  "obj": [
+   "There is no person, driver, face, hand or animal (look inside every window and seat).",
+   "There is no text, letter, number or logo anywhere (a blank sign or a simple picture like an envelope is fine).",
+   "It is a soft watercolour illustration with ink outlines, like a children's book.",
+   "The background is plain flat white, and nothing touches the edges of the picture (the whole object is inside the frame with a margin)."
+  ],
+  "bg": [
+   "There is no person, child, driver, animal or face anywhere (look carefully inside vehicles, windows and at the edges).",
+   "There is no readable text, letter, number or logo anywhere (blank signs are fine).",
+   "It is a soft watercolour illustration with ink outlines, like a children's book.",
+   "The middle of the picture is fairly open, not crowded."
+  ]
+ },
+ "items": [
+  {
+   "id": "bg-unit",
+   "kind": "bg",
+   "aspect": "16:9",
+   "size": "2K",
+   "refs": [
+    "e-rail",
+    "e-port"
+   ],
+   "prompt": "A quiet little seaside town in the morning, painted like the references: a wide empty road curving through the middle of the picture, pastel houses and small shops on both sides with BLANK signs, trees with pink blossom, an elevated railway on a bridge in the distance, a small harbour and snowy mountains far away. A small garage with an open roller door at the side of the road. The road is empty: no moving vehicles. Open, calm middle.",
+   "shows": "a quiet town street with houses, a railway bridge in the distance and an empty road, no people"
+  },
+  {
+   "id": "bg-e2",
+   "kind": "bg",
+   "aspect": "16:9",
+   "size": "2K",
+   "refs": [
+    "e-rail",
+    "e-port"
+   ],
+   "prompt": "A street corner in the same town as the references: a road with a green bike lane beside the pavement, an empty bus stop shelter with a bench, a lamppost, a row of pastel houses, an elevated railway bridge behind the houses, blossom trees. Nobody is there and nothing is moving: the bike lane and the road are empty. Open, calm middle.",
+   "shows": "a street corner with a bike lane, an empty bus stop and a railway bridge, no people"
+  },
+  {
+   "id": "bg-e5",
+   "kind": "bg",
+   "aspect": "16:9",
+   "size": "2K",
+   "refs": [
+    "e-port",
+    "h-street"
+   ],
+   "prompt": "Inside a big, bright vehicle show hall before it opens: a high glass roof with sunlight, colourful triangle bunting, a few balloons, a big BLANK cream banner on the back wall (no words), a shiny light floor, and several low round empty display platforms with small rope barriers. The platforms are empty and the hall is empty. Open, calm middle.",
+   "shows": "an empty vehicle show hall with round empty platforms, bunting and a blank banner, no people"
+  },
+  {
+   "id": "street",
+   "kind": "bg",
+   "aspect": "21:9",
+   "size": "2K",
+   "refs": [
+    "h-street",
+    "e-item"
+   ],
+   "prompt": "A very wide, straight-on view of the inside of a cosy toy garage, like a long shop-window display: a soft blue back wall with a pegboard of small toy tools and a few shelves high up, a half-open garage roller door at the far left, a warm light-grey floor across the lower part of the picture. On the floor, FIVE empty round display platforms (low, round, cream-topped, like little turntables) in ONE straight row, evenly spaced across the whole width, all the same size, with nothing on them. Layout like the first reference (five evenly spaced round spots along the front).",
+   "shows": "a wide toy-garage interior with five empty round platforms in one row on the floor, no people, no vehicles"
+  },
+  {
+   "id": "logo",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "h-logo",
+    "e-item"
+   ],
+   "prompt": "A round badge emblem in the same design as the first reference: a thick tomato-red (#D9634F) outer ring, a cream inner circle, and a BLANK cream ribbon banner across the lower part of the badge (the ribbon is empty — no words). In the centre above the ribbon: a small chunky toy car painted sunny yellow with a little silver spanner beside it, painted in watercolour like the second reference.",
+   "shows": "a round badge with a yellow toy car and a spanner in the middle and an empty ribbon"
+  },
+  {
+   "id": "toy-racecar",
+   "kind": "costume",
+   "what": "race car",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A low red racing car with big black tyres, a rear wing and a round BLANK white circle on the side (no number).",
+   "shows": "a toy red race car"
+  },
+  {
+   "id": "toy-bulldozer",
+   "kind": "costume",
+   "what": "bulldozer",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A chunky yellow bulldozer on black caterpillar tracks with a big wide pushing blade at the front and a small empty cab.",
+   "shows": "a toy yellow bulldozer with a big front blade"
+  },
+  {
+   "id": "toy-gokart",
+   "kind": "costume",
+   "what": "go-kart",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A small open green go-kart: a low frame, four chunky black wheels, a little steering wheel and an empty seat.",
+   "shows": "a toy green go-kart with an empty seat"
+  },
+  {
+   "id": "toy-icecream",
+   "kind": "costume",
+   "what": "ice-cream van",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A pastel pink and white ice-cream van with a big ice-cream cone model on the roof, a serving window with a striped awning, no words.",
+   "shows": "a toy ice-cream van with a cone on the roof"
+  },
+  {
+   "id": "toy-monster",
+   "kind": "costume",
+   "what": "monster truck",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A bright blue pickup truck body raised high on four HUGE black tyres, chunky springs visible.",
+   "shows": "a toy blue monster truck with huge wheels"
+  },
+  {
+   "id": "toy-mixer",
+   "kind": "costume",
+   "what": "cement mixer",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A cement mixer truck with a big round striped drum (orange and white) turned at an angle on the back and a small blue cab.",
+   "shows": "a toy cement mixer truck with a big striped drum"
+  },
+  {
+   "id": "toy-digger",
+   "kind": "costume",
+   "what": "digger",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A yellow digger on black caterpillar tracks with a long bending arm and a toothed bucket at the end.",
+   "shows": "a toy yellow digger with an arm and a bucket"
+  },
+  {
+   "id": "toy-scooter",
+   "kind": "costume",
+   "what": "kick scooter",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A child's purple kick scooter: a low flat deck on two small wheels, a tall T-shaped handlebar with pink grips, standing upright on its own (a little kickstand), nobody riding it.",
+   "shows": "a toy purple kick scooter, nobody on it"
+  },
+  {
+   "id": "toy-garbage",
+   "kind": "costume",
+   "what": "garbage truck",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A green garbage truck with a big rounded box body, a rear loader and a small green bin hanging at the back.",
+   "shows": "a toy green garbage truck with a bin at the back"
+  },
+  {
+   "id": "toy-crane",
+   "kind": "costume",
+   "what": "crane",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A yellow mobile crane truck with a long folded lattice arm, a hook on a string, and big black wheels.",
+   "shows": "a toy yellow crane truck with a long arm and a hook"
+  },
+  {
+   "id": "toy-roller",
+   "kind": "costume",
+   "what": "steamroller",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "An old-fashioned green steamroller with one huge smooth front roller, big back wheels, a tall black chimney and an empty open driver's seat with a little roof.",
+   "shows": "a toy green steamroller with a huge front roller"
+  },
+  {
+   "id": "toy-rescue",
+   "kind": "costume",
+   "what": "rescue boat",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "An orange rescue boat with a white cabin, a round white-and-red life ring on the side, standing upright on its own (no water).",
+   "shows": "a toy orange rescue boat with a life ring"
+  },
+  {
+   "id": "toy-balloon",
+   "kind": "costume",
+   "what": "hot-air balloon",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A hot-air balloon with rainbow stripes and a small woven basket underneath (the basket is empty).",
+   "shows": "a toy rainbow hot-air balloon with an empty basket"
+  },
+  {
+   "id": "toy-rocket",
+   "kind": "costume",
+   "what": "rocket",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A white and red rocket standing upright on three fins, with one round blue window (empty).",
+   "shows": "a toy red and white rocket standing up"
+  },
+  {
+   "id": "toy-submarine",
+   "kind": "costume",
+   "what": "submarine",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A round yellow submarine with three round windows (empty), a periscope on top and a little propeller at the back, no water.",
+   "shows": "a toy yellow submarine"
+  },
+  {
+   "id": "toy-sailboat",
+   "kind": "costume",
+   "what": "sailboat",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A small blue wooden sailboat with a tall white triangle sail and a little flag (plain, no symbols), standing upright on its own (no water).",
+   "shows": "a toy blue sailboat with a white sail"
+  },
+  {
+   "id": "toy-steam",
+   "kind": "costume",
+   "what": "steam train",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A small dark-green steam engine with a tall black chimney, red wheels and a little puff of white steam, ONE engine only (no carriages).",
+   "shows": "a toy green steam train engine"
+  },
+  {
+   "id": "toy-airship",
+   "kind": "costume",
+   "what": "airship",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A plump silver-and-purple airship (a long oval balloon with tail fins) with a small cabin hanging underneath (empty windows).",
+   "shows": "a toy airship with a small cabin underneath"
+  },
+  {
+   "id": "toy-cablecar",
+   "kind": "costume",
+   "what": "cable car",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A red cable car cabin hanging from its arm on a short piece of cable, big empty windows.",
+   "shows": "a toy red cable car cabin on a short cable"
+  },
+  {
+   "id": "toy-hovercraft",
+   "kind": "costume",
+   "what": "hovercraft",
+   "refs": [
+    "i-cart",
+    "e-item",
+    "e-item2"
+   ],
+   "prompt": "A blue and white hovercraft with a black rubber skirt around the bottom and a big round fan at the back.",
+   "shows": "a toy hovercraft with a big fan at the back"
+  }
+ ]
+}

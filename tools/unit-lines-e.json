@@ -1,57 +1,7 @@
 [
  {
   "voice": "kim",
-  "text": "Tap the garage door. Listen to my question. Answer with It's or They're!",
-  "id": "u464"
- },
- {
-  "voice": "kim",
-  "text": "Tap the door!",
-  "id": "u465"
- },
- {
-  "voice": "kim",
-  "text": "What colour is the car?",
-  "id": "u466"
- },
- {
-  "voice": "kim",
-  "text": "What colour is the train?",
-  "id": "u467"
- },
- {
-  "voice": "narrator",
-  "text": "It's yellow.",
-  "id": "u468"
- },
- {
-  "voice": "kim",
-  "text": "What colour is the motorbike?",
-  "id": "u469"
- },
- {
-  "voice": "kim",
-  "text": "What colour are the cars?",
-  "id": "u470"
- },
- {
-  "voice": "kim",
-  "text": "What colour are the motorbikes?",
-  "id": "u471"
- },
- {
-  "voice": "narrator",
-  "text": "They're black.",
-  "id": "u472"
- },
- {
-  "voice": "kim",
-  "text": "What colour are the vans?",
-  "id": "u473"
- },
- {
-  "voice": "narrator",
-  "text": "They're brown.",
-  "id": "u474"
+  "text": "Hooray! You finished Toy Garage!",
+  "id": "u475"
  }
 ]
