@@ -188,6 +188,7 @@ Luật chung: **mum** (không "mom"); mother = mum, father = dad, grandmother = 
 ## 10. Changelog
 | Ngày | Phần | Trước | Sau |
 |---|---|---|---|
+| 12-16 | Unit C · C1 (nhánh `unit-c`) | Unit C chưa có bài | C1 "The pet room" (10 thú cưng + số 1–12 · There is a / There are + số): 75 hình cắt từ slide C1 + hình đếm dựng bằng code, 0 ảnh AI; quy ước chó/mèo lớn = khăn xanh, puppy = vòng chuông, kitten = không. Bối cảnh phòng thú cưng ở nông trại ("pet shop" dời sang C2). Engine: chép y nguyên phần D (normSay, BE_RX sg/pl…) từ `unit-d`. Audit 10 cỡ 0 lỗi; QA độc lập → đổi số đếm trùng bài về nhà, gợi ý/regex nói. Giọng: 94 câu mới u001–u094 (assets/common/vo-c, 3,4 MB; Kim/narrator mặc định), 94/94 ổn, 0 cờ; c1.voice.js 140/140 câu có giọng. Chưa commit. Map: `explore-unit-c/MAP-UNIT-C.md` |
 | 11-17 | Hosting | Chỉ có link artifact claude.ai | Live tại explore-homework.dol.vn (Dokploy, repo thanhtran-commits/explore-hw) |
 | 11-17 | Build Dokploy | Nixpacks (mặc định) + không registry → chữ vỡ, deploy mới không lên | Dockerfile + registry Harbor |
 | 11-17 | Cache JS | Cloudflare giữ bản cũ ≤30 phút | `?v=<build>` trên mọi script |

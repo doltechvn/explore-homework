@@ -1313,15 +1313,16 @@
       h("span", { class: "t px-read", html: wlabel(L.words[w]), style: `--lf:${lfit(L.words[w].label)}` }), h("i", { class: "spk", html: ICON3.speaker }));
   }
   /* a grid of word cards: equal cards on a grid, the group centred (columns / rows from the number of words) */
-  function tileGrid(n) {
-    const land = Math.min(6, n <= 6 ? n : Math.ceil(n / 2)), port = n <= 4 ? 2 : n <= 12 ? 3 : 4;
+  /* landCols (D5, opt-in by the recap step): more columns side by side on a wide screen (18 words: 9 × 2 instead of 6 × 3 — the tiles stay readable on a phone turned sideways) */
+  function tileGrid(n, landCols) {
+    const land = landCols ? Math.min(landCols, n) : Math.min(6, n <= 6 ? n : Math.ceil(n / 2)), port = n <= 4 ? 2 : n <= 12 ? 3 : 4;
     return h("div", { class: "st-grid", style: `--cl:${land};--rl:${Math.ceil(n / land)};--cp:${port};--rp:${Math.ceil(n / port)}` });
   }
   /* ---------- RECAP (F3): every word of the part; PLAY AGAIN · CONTINUE ---------- */
   TYPES.recap = function (step) {
     const root = h("div", { class: "st st-recap" });
     const words = step.words || Object.keys(L.words);
-    const grid = tileGrid(words.length);
+    const grid = tileGrid(words.length, step.landCols);
     words.forEach((w) => {
       const t = wordTile(w);
       t.onclick = () => { t.classList.remove("bounce"); void t.offsetWidth; t.classList.add("bounce"); Audio_.word(w); };
@@ -1393,9 +1394,20 @@
   }
 
   /* ---------- speaking checks used by ANSWER: BE + every food (+ verb), or the short answer ---------- */
+  /* one spoken answer → lower case, letters / apostrophes only. D1: speech recognition writes numbers as digits ("There is 1 banana",
+     "2 hands") and drops the apostrophe ("theres") → words first, so "one" / "two" / "there's" are checked like the spoken words */
+  const NUM_W = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+  const normSay = (t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/\b\d+\b/g, (d) => NUM_W[+d] || d).replace(/\btheres\b/g, "there's").replace(/[^a-z' ]/g, " ") + " ";
   /* they / we / you + are (F1+): speech recognition often writes "they're" as "there're" / "there are" and "we're" as "were" */
   const BE_RX = { he: /\bhe ?'?s\b|\bhe is\b|\bhis\b|\bhes\b/, she: /\bshe ?'?s\b|\bshe is\b|\bshes\b/, it: /\bit ?'?s\b|\bit is\b|\bits\b/, i: /\bi ?'?m\b|\bi am\b|\bim\b|\bam\b/,
-    they: /\bthey ?'?re\b|\bthey are\b|\btheyre\b|\bthere are\b|\bthere ?'?re\b/, we: /\bwe ?'?re\b|\bwe are\b|\bwere\b/, you: /\byou ?'?re\b|\byou are\b|\byoure\b|\byour\b/ };
+    they: /\bthey ?'?re\b|\bthey are\b|\btheyre\b|\bthere are\b|\bthere ?'?re\b|\btheir\b|\bthere\b(?!'s| is\b| isn| was)/,   /* their / there: how speech recognition often writes "they're" (E1 QA) */ we: /\bwe ?'?re\b|\bwe are\b|\bwere\b/, you: /\byou ?'?re\b|\byou are\b|\byoure\b|\byour\b/,
+    /* E1+ (opt-in by item s:"sg" / "pl"): a noun subject — "The bus is yellow." / "The cars are pink." The noun is one of the item's foods; the item gives its model + the step a beLine */
+    sg: /\bis\b|\w's\b/, pl: /\bare\b|\w ?'re\b/,
+    /* D3+ (opt-in by item s:"like" + step.polarity): "I like peas." / "I don't like onions." (item.neg = the sad face) ·
+     * s:"likeany" = a question about the child: like or don't like, both right */
+    like: /\bi (?:really )?like\b/, likeany: /\bi (?:(?:don'?t|do not|dont) )?(?:really )?like\b/,
+    /* D5+ (opt-in by item s:"favf" / "favv"): "My favourite fruit is an apple." / "My favorite vegetable's a carrot." (a / an is not checked: speech recognition) */
+    favf: /\bmy fav\w* fruit(?: is|'s|s)\b/, favv: /\bmy fav\w* vegetable(?: is|'s|s)\b/ };   /* fruit / vegetable question (QA 12-06) · "fruits a banana" = how speech recognition often writes "fruit's a banana" */
   const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're" };
   /* adjective words (G1: big, tall…) have no -ing verb: the model sentence uses the full form "He is big." (as the G1 slides) */
   const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are" };
@@ -1408,11 +1420,12 @@
    * Only steps with polarity check it: a positive answer must have no not / isn't / aren't, a negative one needs pronoun + isn't / aren't / is not / 's not */
   const NEG_RX = { he: /\bhe (isn'?t|is not|isnt)\b|\bhe ?'?s not\b|\bhes not\b|\bhis not\b/, she: /\bshe (isn'?t|is not|isnt)\b|\bshe ?'?s not\b|\bshes not\b/,
     it: /\bit (isn'?t|is not|isnt)\b|\bit ?'?s not\b|\bits not\b/, i: /\bi ?'?m not\b|\bi am not\b|\bim not\b/,
-    they: /\b(they|there) (aren'?t|are not|arent)\b|\b(they|there) ?'?re not\b|\btheyre not\b/, we: /\bwe (aren'?t|are not|arent)\b|\bwe ?'?re not\b/, you: /\byou (aren'?t|are not|arent)\b|\byou ?'?re not\b/ };
+    they: /\b(they|there) (aren'?t|are not|arent)\b|\b(they|there) ?'?re not\b|\btheyre not\b/, we: /\bwe (aren'?t|are not|arent)\b|\bwe ?'?re not\b/, you: /\byou (aren'?t|are not|arent)\b|\byou ?'?re not\b/,
+    like: /\bi (?:don'?t|do not|dont) (?:really )?like\b/, likeany: /\bi (?:don'?t|do not|dont) (?:really )?like\b/ };   /* D3: "I don't like onions." */
   const NOT_RX = /\b(not|isn'?t|aren'?t|isnt|arent)\b/;
   /* neg: undefined = no polarity check (every lesson before F5) · true / false = the answer must be negative / positive (else "polar") */
   function judgeSentence(alts, subj, foods, verbs, pool = ["eating", "drinking"], who = false, neg) {
-    const norm = alts.map((t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z' ]/g, " ") + " ");
+    const norm = alts.map(normSay);
     /* sayRx (G5): regexes the word must match instead of say — "is big" counts, "two big hands" does not.
      * nearRx: a looser match for the hints only ("big" / "he big" → "Full sentence, please!", not "Look at the picture again") */
     const has = (t, f) => { const w = L.words[f]; return !(w.reject && w.reject.some((x) => t.includes(x))) && (w.sayRx ? w.sayRx.some((r) => new RegExp(r).test(t)) : w.say.some((k) => t.includes(k))); };
@@ -1420,7 +1433,7 @@
     const vx = (v) => new RegExp("\\b" + v.slice(0, -3));   /* word start, so "meat" doesn't count as "eat" */
     const verbOk = (t) => !verbs || (verbs.every((v) => vx(v).test(t)) && pool.filter((v) => !verbs.includes(v)).every((v) => !vx(v).test(t)));
     const got = foods.length && foods.every((f) => L.words[f].verb === "got");
-    const subjOk = (t) => (got ? HAS_RX[subj].test(t) && /\bgot\b/.test(t) : neg ? NEG_RX[subj].test(t) : BE_RX[subj].test(t) && (neg === undefined || !NOT_RX.test(t)));
+    const subjOk = (t) => (got ? HAS_RX[subj].test(t) && /\bgot\b/.test(t) : neg ? NEG_RX[subj].test(t) : BE_RX[subj].test(t) && (neg === undefined || subj === "likeany" || !NOT_RX.test(t)));
     if (norm.some((t) => subjOk(t) && foods.every((f) => has(t, f)) && (got || verbOk(t)))) return "ok";
     if (neg !== undefined && norm.some((t) => (BE_RX[subj].test(t) || NEG_RX[subj].test(t)) && foods.every((f) => has(t, f)))) return "polar";
     if (verbs && norm.some((t) => foods.every((f) => has(t, f)) && !verbOk(t))) return "verb";
@@ -1433,11 +1446,15 @@
   }
   /* short answers: "Yes, she is." / "No, he isn't." — Yes/No must match, and the pronoun + is/isn't must be there.
    * G5: the verb comes from the model short answer — "Yes, it has." / "No, he hasn't." (Has … got?) check has / hasn't the same way */
-  const auxOf = (it) => (/\bhas(n'?t)?\b/i.test(it.short) ? "has" : /\bare(n'?t)?\b/i.test(it.short) ? "are" : "is");   /* F5: "Yes, they are." / "No, they aren't." */
+  const auxOf = (it) => (/\bdo(n'?t)?\b/i.test(it.short) ? "do" : /\bhas(n'?t)?\b/i.test(it.short) ? "has" : /\bare(n'?t)?\b/i.test(it.short) ? "are" : "is");   /* F5: "Yes, they are." / "No, they aren't." · D5: "Yes, I do." / "No, I don't." */
   /* sNot (G, opt-in by step.sNot): "No, she's not." is right too (is only — "No, he's not" is no answer to "Has he got…?") */
+  /* any (D5, opt-in by item): a question about the child — "Do you like peas?" → "Yes, I do." and "No, I don't." are both right */
   function judgeShort(alts, it, sNot = false) {
+    if (it.any) { const y = judgeShort(alts, Object.assign({}, it, { any: false, short: "Yes, " + it.s + " " + auxOf(it) + "." }), sNot);
+      const n = judgeShort(alts, Object.assign({}, it, { any: false, short: "No, " + it.s + " " + auxOf(it) + "n't." }), sNot);
+      return y === "ok" || n === "ok" ? "ok" : y === "short" || n === "short" ? "short" : "yn"; }   /* "Yes, I like." → the short-answer hint, not "Yes or no?" (QA 12-06) */
     const yes = it.short.startsWith("Yes"), aux = auxOf(it);
-    const norm = alts.map((t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z' ]/g, " ") + " ");
+    const norm = alts.map(normSay);
     const yn = (t) => (yes ? /\b(yes|yeah|yep)\b/ : /\b(no|nope)\b/).test(t);
     const tail = (t) => yes ? new RegExp("\\b" + it.s + " " + aux + "\\b").test(t)   /* "Yes, she's" is the STS Insights error → not accepted */ && !new RegExp(aux + "n'?t|" + aux + " not").test(t)
                             : new RegExp("\\b" + it.s + " (" + aux + "n'?t|" + aux + " not|" + aux + "nt)\\b|\\b" + aux + "n'?t\\b").test(t);
@@ -1778,7 +1795,7 @@
     const verbOf = (f) => L.words[f].verb || "eating";
     const model = (it) => `${pron[it.s]}${it.s === "i" ? "'m" : "'s"} ${verbOf(it.f)} ${L.words[it.f].label}.`;
     function judge(alts, it) {
-      const norm = alts.map((t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z' ]/g, " ") + " ");
+      const norm = alts.map(normSay);
       const w = L.words[it.f];
       const hasFood = (t) => !(w.reject && w.reject.some((x) => t.includes(x))) && w.say.some((k) => t.includes(k));
       const vb = verbOf(it.f), other = vb === "eating" ? "drinking" : "eating";
@@ -1870,7 +1887,7 @@
     }
     return speaking(step, run, P, {
       items, speaker: spk, intro: step.intro, maxMs: 9000,
-      doneLine: "Well done! You can ask and answer!", praise: ["Great answer!", "Well done!", "Super!"],
+      doneLine: step.doneLine || "Well done! You can ask and answer!", praise: ["Great answer!", "Well done!", "Super!"],
       aa: (it) => it.q,
       paint: (it, tk, live) => { paintPic(it); if (live) pic.animate([{ opacity: 0, transform: "scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 300 }); },
       ask: (it) => Audio_.speak(it.q, "kim"),
@@ -1879,15 +1896,17 @@
         const verbs = step.checkVerb && !it.short ? [...new Set(partsOf(it).map((p) => p.verb))] : null;
         const whoLine = it.whoLine || step.whoLine;   /* per item (G5: the robot) or per step */
         let v = it.short ? judgeShort(alts, it, step.sNot) : judgeSentence(alts, it.s, it.foods, verbs, step.verbSet, !!whoLine, step.polarity ? !!it.neg : undefined);
+        /* pool (D5, opt-in by item): a question about the child — any ONE word of the pool is right ("What fruit do you like?" → "I like mangoes.") */
+        if (it.pool && !it.short) { const vs = it.pool.map((f) => judgeSentence(alts, it.s, [f], null, step.verbSet)); v = vs.includes("ok") ? "ok" : vs.includes("be") ? "be" : "food"; }
         if (v === "ok") return true;
         /* alsoOk: other things in the picture that are right too (H1: "He's wearing a T-shirt" when the model says trousers) */
         if (!it.short && it.alsoOk && it.alsoOk.some((f) => judgeSentence(alts, it.s, [f], verbs, step.verbSet) === "ok")) return true;
         if (whoLine && v !== "who" && !it.short && it.alsoOk && it.alsoOk.some((f) => judgeSentence(alts, it.s, [f], verbs, step.verbSet, true) === "who")) v = "who";   /* "She is young" for Kai (young = alsoOk) */
         const pv = it.short ? "" : partsOf(it)[0].verb;   /* got (G3+) · an -ing verb (I, H) · none = an adjective (G1) */
         if (v === "polar") return it.neg ? step.negLine : step.posLine;   /* F5: the tick / the red line tells which */
-        return v === "who" ? whoLine : v === "verb" ? (step.verbLine || "Eating or drinking? Try again!") : v === "yn" ? "Yes or no? Look again!" : v === "short" ? (it.short.startsWith("Yes") ? `Say: Yes, ${it.s} ${auxOf(it)}!` : `Say: No, ${it.s} ${auxOf(it)}n't!`)
+        return v === "who" ? whoLine : v === "verb" ? (step.verbLine || "Eating or drinking? Try again!") : v === "yn" ? (it.ynLine || "Yes or no? Look again!") : v === "short" ? it.shortLine ? it.shortLine : (it.short.startsWith("Yes") ? `Say: Yes, ${it.s} ${auxOf(it)}!` : `Say: No, ${it.s} ${auxOf(it)}n't!`)
           : v === "be" ? (step.beLine || it.beLine) ? (it.beLine || step.beLine) : (pv === "got" ? `Full sentence, please! ${PRON_GOT[it.s]} got…` : pv ? `Full sentence, please! ${PRON[it.s]} ${pv}…` : `Full sentence, please! ${FULL[it.s]}…`)
-          : v === "more" ? (step.moreLine || "Good! Say all the food on the plate!") : (step.foodLine || "Look at the picture again. Try again!");
+          : v === "more" ? (step.moreLine || "Good! Say all the food on the plate!") : (it.foodLine || step.foodLine || "Look at the picture again. Try again!");
       },
       model, playModel: (it) => Audio_.speak(model(it), "narrator"),
       onReveal: (it, good) => { if (good) movePawn(); }

@@ -21,7 +21,18 @@
     units: [
       { id: "A", title: "At school", badge: "🎒" },
       { id: "B", title: "Unit B", badge: "📦" },
-      { id: "C", title: "At the farm", nick: "The farm", badge: "🐄" },
+      {
+        /* Unit C (C1 built 2026-12-16 on branch unit-c; map explore-unit-c/MAP-UNIT-C.md). Rewards "My Farm" (farm things, not animals) come later. */
+        id: "C", title: "At the farm", nick: "The farm", badge: "🐄", ready: true,
+        cover: "assets/c1/img/scene-room-pets.webp", bg: "assets/c1/img/bg-room2.webp",
+        lessons: [
+          { id: "C1", title: "The pet room", skills: ["L", "S"], file: "lessons/c1.js", ready: true, cover: "assets/c1/img/scene-room-pets.webp", bg: "assets/c1/img/bg-room2.webp" },
+          { id: "C2", title: "Read and write: pets", skills: ["R", "W"], file: "lessons/c2.js" },
+          { id: "C3", title: "Old MacDonald's farm", skills: ["L", "S"], file: "lessons/c3.js" },
+          { id: "C4", title: "Read and write: farm animals", skills: ["R", "W"], file: "lessons/c4.js" },
+          { id: "C5", title: "From farm to home", skills: ["L", "S", "R", "W"], file: "lessons/c5.js", review: true }
+        ]
+      },
       { id: "D", title: "Unit D", badge: "📦" },
       { id: "E", title: "Transportation", nick: "Transport", badge: "🚌" },
       {
