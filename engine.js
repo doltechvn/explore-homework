@@ -1395,10 +1395,14 @@
   /* ---------- speaking checks used by ANSWER: BE + every food (+ verb), or the short answer ---------- */
   /* they / we / you + are (F1+): speech recognition often writes "they're" as "there're" / "there are" and "we're" as "were" */
   const BE_RX = { he: /\bhe ?'?s\b|\bhe is\b|\bhis\b|\bhes\b/, she: /\bshe ?'?s\b|\bshe is\b|\bshes\b/, it: /\bit ?'?s\b|\bit is\b|\bits\b/, i: /\bi ?'?m\b|\bi am\b|\bim\b|\bam\b/,
-    they: /\bthey ?'?re\b|\bthey are\b|\btheyre\b|\bthere are\b|\bthere ?'?re\b/, we: /\bwe ?'?re\b|\bwe are\b|\bwere\b/, you: /\byou ?'?re\b|\byou are\b|\byoure\b|\byour\b/ };
-  const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're" };
+    they: /\bthey ?'?re\b|\bthey are\b|\btheyre\b|\bthere are\b|\bthere ?'?re\b/, we: /\bwe ?'?re\b|\bwe are\b|\bwere\b/, you: /\byou ?'?re\b|\byou are\b|\byoure\b|\byour\b/,
+    /* B (this / that / these / those as the subject — only lessons whose items say s: "this" … use them) */
+    this: /\bthis ?'?s\b|\bthis is\b|\bthisis\b/, that: /\bthat ?'?s\b|\bthat is\b|\bthats\b/, these: /\bthese ?'?re\b|\bthese are\b/, those: /\bthose ?'?re\b|\bthose are\b/ };
+  const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're", this: "This is", that: "That is", these: "These are", those: "Those are" };
   /* adjective words (G1: big, tall…) have no -ing verb: the model sentence uses the full form "He is big." (as the G1 slides) */
-  const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are" };
+  const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are", this: "This is", that: "That is", these: "These are", those: "Those are" };
+  /* B: the "who" hint for this ↔ that / these ↔ those mix-ups (near / far: the B1 / B3 STS error) */
+  const OTHER_SUBJ = { this: ["that", "these", "those", "it"], that: ["this", "these", "those", "it"], these: ["those", "this", "that"], those: ["these", "this", "that"] };
   /* "got" words (G3 body parts): has / have instead of BE — "He's got two hands." · "I've got two eyes." */
   const HAS_RX = { he: /\bhe ?'?s\b|\bhe has\b|\bhes\b|\bhis\b/, she: /\bshe ?'?s\b|\bshe has\b|\bshes\b/, it: /\bit ?'?s\b|\bit has\b|\bits\b/, i: /\bi ?'?ve\b|\bi have\b|\bive\b/ };
   const PRON_GOT = { he: "He's", she: "She's", it: "It's", i: "I've" };
@@ -1425,7 +1429,7 @@
     if (neg !== undefined && norm.some((t) => (BE_RX[subj].test(t) || NEG_RX[subj].test(t)) && foods.every((f) => has(t, f)))) return "polar";
     if (verbs && norm.some((t) => foods.every((f) => has(t, f)) && !verbOk(t))) return "verb";
     const near = (t, f) => (L.words[f].nearRx ? L.words[f].nearRx.some((r) => new RegExp(r).test(t)) : has(t, f));
-    const other = (t) => ["he", "she", "it"].filter((p) => p !== subj).some((p) => (got ? HAS_RX[p].test(t) && /\bgot\b/.test(t) : BE_RX[p].test(t)));
+    const other = (t) => (OTHER_SUBJ[subj] || ["he", "she", "it"].filter((p) => p !== subj)).some((p) => (got ? HAS_RX[p].test(t) && /\bgot\b/.test(t) : BE_RX[p].test(t)));
     if (who && subj !== "i" && norm.some((t) => !subjOk(t) && other(t) && foods.every((f) => has(t, f)))) return "who";
     if (norm.some((t) => foods.every((f) => near(t, f)))) return "be";
     if (norm.some((t) => foods.some((f) => has(t, f)))) return "more";
@@ -1880,6 +1884,8 @@
         const whoLine = it.whoLine || step.whoLine;   /* per item (G5: the robot) or per step */
         let v = it.short ? judgeShort(alts, it, step.sNot) : judgeSentence(alts, it.s, it.foods, verbs, step.verbSet, !!whoLine, step.polarity ? !!it.neg : undefined);
         if (v === "ok") return true;
+        /* sAlt (B): another subject is right too — "What is this?" → "This is a robot." or "It's a robot." */
+        if (!it.short && it.sAlt && it.sAlt.some((s2) => judgeSentence(alts, s2, it.foods, verbs, step.verbSet) === "ok")) return true;
         /* alsoOk: other things in the picture that are right too (H1: "He's wearing a T-shirt" when the model says trousers) */
         if (!it.short && it.alsoOk && it.alsoOk.some((f) => judgeSentence(alts, it.s, [f], verbs, step.verbSet) === "ok")) return true;
         if (whoLine && v !== "who" && !it.short && it.alsoOk && it.alsoOk.some((f) => judgeSentence(alts, it.s, [f], verbs, step.verbSet, true) === "who")) v = "who";   /* "She is young" for Kai (young = alsoOk) */

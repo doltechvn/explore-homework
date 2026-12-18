@@ -20,7 +20,19 @@
     splash: { bg: "assets/unit-i/bg-unit.webp" },
     units: [
       { id: "A", title: "At school", badge: "🎒" },
-      { id: "B", title: "Unit B", badge: "📦" },
+      {
+        /* Unit B — Toys (syllabus "Unit 2 - At home"; this / that / these / those). B1 built 2026-12-16 on branch unit-b.
+         * Rewards: theme A "My Toy Shelf" (approved with the map 2026-12-16) — pictures not drawn yet, so no rewards / street / logo here yet. */
+        id: "B", title: "Toys", nick: "Toy Box", badge: "🧸", ready: true,
+        cover: "assets/b1/img/scene-shelf.webp",
+        lessons: [
+          { id: "B1", title: "This and that", skills: ["L", "S"], file: "lessons/b1.js", ready: true, cover: "assets/b1/img/scene-shelf.webp", bg: "assets/b1/img/scene-this.webp" },
+          { id: "B2", title: "Read and write: toy friends", skills: ["R", "W"], file: "lessons/b2.js" },
+          { id: "B3", title: "These and those", skills: ["L", "S"], file: "lessons/b3.js" },
+          { id: "B4", title: "Read and write: indoor & outdoor fun", skills: ["R", "W"], file: "lessons/b4.js" },
+          { id: "B5", title: "Tidy-up time: revision", skills: ["L", "S", "R", "W"], file: "lessons/b5.js", review: true }
+        ]
+      },
       { id: "C", title: "At the farm", nick: "The farm", badge: "🐄" },
       { id: "D", title: "Unit D", badge: "📦" },
       { id: "E", title: "Transportation", nick: "Transport", badge: "🚌" },

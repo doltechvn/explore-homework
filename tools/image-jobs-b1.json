@@ -1,0 +1,31 @@
+{
+  "unit": "B1",
+  "note": "Unit B Lesson 1: 4 extra toy faces for the listening / this-that practice (approved by Thanh 2026-12-16 'Duyệt cả, dựng B1'). Style = the flat cartoon clip-art of the B1 slides (refs). Cut out by explore-unit-b/scripts/build_b1.py (white → transparent).",
+  "style": {
+    "obj": "Style: cute flat cartoon clip-art for young children, like the reference pictures: clean dark outlines, flat bright colours with simple soft shading, rounded friendly shapes. ONE single toy, centred, front view, the whole toy visible with a clear white margin on every side, filling about 85% of the picture height, on a pure flat white background (#FFFFFF). No ground shadow, no floor, no scenery. No people, no hands. No text, letters, numbers, logos or watermark anywhere.",
+    "bg": "unused"
+  },
+  "check": {
+    "obj": [
+      "There is no real person or hand (a toy that looks like a character is fine).",
+      "There is no text, letter, number or logo anywhere.",
+      "It is a flat cartoon clip-art illustration with outlines, like a children's sticker.",
+      "The background is plain flat white, and nothing touches the edges of the picture (the whole toy is inside the frame with a margin)."
+    ],
+    "bg": []
+  },
+  "items": [
+    { "id": "monster-2", "kind": "obj", "aspect": "1:1", "refs": ["monster", "teddy"],
+      "prompt": "A friendly toy monster for children that looks clearly DIFFERENT from the purple monster in reference picture 1: a round, fluffy ORANGE monster with two big eyes, two small blue horns, a wide happy smile with two little teeth, short arms and short legs. It must still read clearly as a monster (not a bear, not a cat, not an alien: no antennae, no spaceship).",
+      "shows": "one cute orange toy monster with two eyes, two small horns and a big smile" },
+    { "id": "alien-3", "kind": "obj", "aspect": "1:1", "refs": ["alien", "alien2"],
+      "prompt": "A friendly toy alien for children that looks clearly DIFFERENT from both reference aliens: a small PURPLE alien with a round head, three big eyes, two thin antennae with little balls on top, a tiny smile, wearing a small silver space suit, standing. It must read clearly as an alien (not a monster: no horns, no fur, no teeth).",
+      "shows": "one cute purple toy alien with antennae and a space suit" },
+    { "id": "puppet-3", "kind": "obj", "aspect": "1:1", "refs": ["puppet", "puppet2"],
+      "prompt": "A SOCK PUPPET: a striped blue-and-white sock shaped like a funny animal head, with two big button eyes, a red felt mouth that opens, and a small tuft of yellow yarn hair. Show ONLY the sock puppet standing upright on its own (empty, no hand or arm inside), like the giraffe hand puppet in reference picture 2.",
+      "shows": "one blue-and-white striped sock puppet with button eyes, no hand" },
+    { "id": "figure-2", "kind": "obj", "aspect": "1:1", "refs": ["figure", "robot"],
+      "prompt": "A small plastic ACTION FIGURE toy of a brave knight: silver armour, a red cape, a little sword held up and a round blue shield, standing in a heroic pose on a small round black plastic base. It must look like a toy figure (glossy plastic, visible joints at the shoulders and knees), not a real person. An original character: NOT any famous superhero, NOT Spider-Man, NOT Batman, no logos.",
+      "shows": "one toy knight action figure with sword and shield on a small base" }
+  ]
+}

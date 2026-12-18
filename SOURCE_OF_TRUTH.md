@@ -188,6 +188,7 @@ Luật chung: **mum** (không "mom"); mother = mum, father = dad, grandmother = 
 ## 10. Changelog
 | Ngày | Phần | Trước | Sau |
 |---|---|---|---|
+| 12-18 | Unit B · B1 (nhánh unit-b) | Unit B chưa có bài | B1 "Kim's Toy Shelf" (this/that, 8 đồ chơi; Thanh duyệt map 12-16): lessons/b1.js, assets/b1 (hình cắt từ slide lớp + 4 hình Image Pipeline), giọng ElevenLabs 72 câu (assets/common/vo-b). Engine opt-in: chủ ngữ this/that/these/those + `sAlt` cho câu trả lời (thêm, không đổi unit khác); collect-unit-lines biết this/that. Audit 10 cỡ màn 0 lỗi, QA độc lập 8 mục đã sửa |
 | 11-17 | Hosting | Chỉ có link artifact claude.ai | Live tại explore-homework.dol.vn (Dokploy, repo thanhtran-commits/explore-hw) |
 | 11-17 | Build Dokploy | Nixpacks (mặc định) + không registry → chữ vỡ, deploy mới không lên | Dockerfile + registry Harbor |
 | 11-17 | Cache JS | Cloudflare giữ bản cũ ≤30 phút | `?v=<build>` trên mọi script |

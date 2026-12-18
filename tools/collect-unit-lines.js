@@ -17,9 +17,9 @@ const SUF = UNIT && UNIT !== "i" ? "-" + UNIT : "";
 const out = new Map();   // key "voice|text"
 const add = (voice, text) => { if (!text) return; text = String(text).replace(/\s+/g, " ").trim(); if (text) out.set(voice + "|" + text, { voice, text }); };
 const sayLine = (l, def = "narrator") => { if (!l) return; if (typeof l === "string") add(def, l); else if (l.text) add(l.who || def, l.text); };
-const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're" }, PR = { he: "He", she: "She", it: "It", i: "I" };
+const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're", this: "This is", that: "That is", these: "These are", those: "Those are" }, PR = { he: "He", she: "She", it: "It", i: "I" };
 /* Unit G (engine answer): adjective words → "He is big." · got words → "He's got two hands." / "I've got…" */
-const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are" }, PRON_GOT = { he: "He's", she: "She's", it: "It's", i: "I've" };
+const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are", this: "This is", that: "That is", these: "These are", those: "Those are" }, PRON_GOT = { he: "He's", she: "She's", it: "It's", i: "I've" };
 
 /* engine + add-on types: fixed lines Kim says */
 ["Great!", "Well done!", "Super!", "Yes!", "Listen!", "Good job!", "Super listening!", "Super reading!", "Super spelling!", "Great sentences!", "Great answer!",
