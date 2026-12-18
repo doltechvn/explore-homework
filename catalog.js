@@ -27,7 +27,7 @@
         cover: "assets/b1/img/scene-shelf.webp",
         lessons: [
           { id: "B1", title: "This and that", skills: ["L", "S"], file: "lessons/b1.js", ready: true, cover: "assets/b1/img/scene-shelf.webp", bg: "assets/b1/img/scene-this.webp" },
-          { id: "B2", title: "Read and write: toy friends", skills: ["R", "W"], file: "lessons/b2.js" },
+          { id: "B2", title: "Read and write: toy friends", skills: ["R", "W"], file: "lessons/b2.js", ready: true, cover: "assets/b2/img/scene-isthis-2.webp", bg: "assets/b2/img/scene-isthat-2.webp" },
           { id: "B3", title: "These and those", skills: ["L", "S"], file: "lessons/b3.js" },
           { id: "B4", title: "Read and write: indoor & outdoor fun", skills: ["R", "W"], file: "lessons/b4.js" },
           { id: "B5", title: "Tidy-up time: revision", skills: ["L", "S", "R", "W"], file: "lessons/b5.js", review: true }

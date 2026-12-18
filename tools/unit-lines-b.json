@@ -1,362 +1,367 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! You know all the toys on the shelf!",
-  "id": "u001"
- },
- {
-  "voice": "narrator",
-  "text": "a teddy bear",
-  "id": "u002"
- },
- {
-  "voice": "narrator",
-  "text": "a monster",
-  "id": "u003"
- },
- {
-  "voice": "narrator",
-  "text": "a robot",
-  "id": "u004"
- },
- {
-  "voice": "narrator",
-  "text": "an alien",
-  "id": "u005"
- },
- {
-  "voice": "narrator",
-  "text": "a doll",
-  "id": "u006"
- },
- {
-  "voice": "narrator",
-  "text": "a dinosaur",
-  "id": "u007"
- },
- {
-  "voice": "narrator",
-  "text": "a puppet",
-  "id": "u008"
- },
- {
-  "voice": "narrator",
-  "text": "an action figure",
-  "id": "u009"
+  "text": "Hooray! You can read and write about your toy friends!",
+  "id": "u073"
  },
  {
   "voice": "kim",
-  "text": "Hello! Look at my toys. Let's put them on the shelf!",
-  "id": "u010"
+  "text": "Let's read the toy words on the shelf!",
+  "id": "u074"
  },
  {
   "voice": "narrator",
-  "text": "Here is a teddy bear.",
-  "id": "u011"
+  "text": "Teddy bear. Two words. Bear has an E and an A.",
+  "id": "u075"
  },
  {
   "voice": "narrator",
-  "text": "Here is a robot.",
-  "id": "u012"
+  "text": "Robot. Two O's.",
+  "id": "u076"
  },
  {
   "voice": "narrator",
-  "text": "Here is a doll.",
-  "id": "u013"
+  "text": "Doll. Double L at the end.",
+  "id": "u077"
  },
  {
   "voice": "narrator",
-  "text": "Here is a puppet.",
-  "id": "u014"
+  "text": "Puppet. Double P in the middle.",
+  "id": "u078"
  },
  {
   "voice": "narrator",
-  "text": "Here is a monster.",
-  "id": "u015"
+  "text": "Monster. E and R at the end.",
+  "id": "u079"
  },
  {
   "voice": "narrator",
-  "text": "Here is an alien.",
-  "id": "u016"
+  "text": "Alien. I and E together. An alien!",
+  "id": "u080"
  },
  {
   "voice": "narrator",
-  "text": "Here is a dinosaur.",
-  "id": "u017"
+  "text": "Dinosaur. An A and a U together.",
+  "id": "u081"
  },
  {
   "voice": "narrator",
-  "text": "Here is an action figure.",
-  "id": "u018"
+  "text": "Action figure. Two words. An action figure!",
+  "id": "u082"
+ },
+ {
+  "voice": "narrator",
+  "text": "Alien and action figure start with an A. So we say: an alien, an action figure!",
+  "id": "u083"
  },
  {
   "voice": "kim",
-  "text": "Now it's your turn. Tap the shelves!",
-  "id": "u019"
+  "text": "Now tap a shelf. Read and listen!",
+  "id": "u084"
  },
  {
   "voice": "kim",
-  "text": "Tap a shelf. Then tap the toys and listen.",
-  "id": "u020"
+  "text": "Tap a shelf. Read the word, then tap and listen.",
+  "id": "u085"
  },
  {
   "voice": "kim",
-  "text": "Listen to the toy. Then tap it!",
-  "id": "u021"
+  "text": "Make the word! Tap the letters in the right order.",
+  "id": "u086"
  },
  {
   "voice": "kim",
-  "text": "Listen. Tap the toy!",
-  "id": "u022"
+  "text": "Read the word. A or an? Tap the right one!",
+  "id": "u087"
+ },
+ {
+  "voice": "narrator",
+  "text": "Alien starts with an A… an alien!",
+  "id": "u088"
+ },
+ {
+  "voice": "narrator",
+  "text": "Action figure starts with an A… an action figure!",
+  "id": "u089"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look! The robot is near. She asks: Is this…?",
+  "id": "u090"
+ },
+ {
+  "voice": "girl",
+  "text": "Is this an action figure?",
+  "id": "u091"
+ },
+ {
+  "voice": "boy",
+  "text": "No, it isn't.",
+  "id": "u092"
+ },
+ {
+  "voice": "girl",
+  "text": "Is this a robot?",
+  "id": "u093"
+ },
+ {
+  "voice": "boy",
+  "text": "Yes, it is.",
+  "id": "u094"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now the monster is far away. She asks: Is that…?",
+  "id": "u095"
+ },
+ {
+  "voice": "girl",
+  "text": "Is that an alien?",
+  "id": "u096"
+ },
+ {
+  "voice": "girl",
+  "text": "Is that a monster?",
+  "id": "u097"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is this…? Is that…? Yes, it is. No, it isn't. Now tap and read!",
+  "id": "u098"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is this a robot? Yes, it is.",
+  "id": "u099"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is this a robot?",
+  "id": "u100"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is this an action figure? No, it isn't.",
+  "id": "u101"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is this an action figure?",
+  "id": "u102"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is that a monster? Yes, it is.",
+  "id": "u103"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is that a monster?",
+  "id": "u104"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is that an alien? No, it isn't.",
+  "id": "u105"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is that an alien?",
+  "id": "u106"
  },
  {
   "voice": "kim",
-  "text": "It's a toy race! Say the toy's name. Cheer for it! I'm listening!",
-  "id": "u023"
+  "text": "Look at the hand and the toy. Read the question. Yes or no?",
+  "id": "u107"
  },
  {
   "voice": "kim",
-  "text": "Look at the toy. Say its name!",
-  "id": "u024"
+  "text": "No, it isn't. It's an alien.",
+  "id": "u108"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is this a doll?",
+  "id": "u109"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is that a teddy bear?",
+  "id": "u110"
  },
  {
   "voice": "kim",
-  "text": "Well done! Your toys won the race!",
-  "id": "u025"
+  "text": "No, it isn't. It's a dinosaur.",
+  "id": "u111"
  },
  {
   "voice": "kim",
-  "text": "Say the name!",
-  "id": "u026"
+  "text": "No, it isn't. It's an action figure.",
+  "id": "u112"
  },
  {
   "voice": "narrator",
-  "text": "Look! The monster is in his hand. It's near.",
-  "id": "u027"
+  "text": "Is that a puppet?",
+  "id": "u113"
  },
  {
   "voice": "narrator",
-  "text": "This is a monster.",
-  "id": "u028"
- },
- {
-  "voice": "narrator",
-  "text": "Now look! The robot is on the shelf. It's far away.",
-  "id": "u029"
- },
- {
-  "voice": "narrator",
-  "text": "That is a robot.",
-  "id": "u030"
- },
- {
-  "voice": "narrator",
-  "text": "The teddy bear is near the hand. This is a teddy bear.",
-  "id": "u031"
- },
- {
-  "voice": "narrator",
-  "text": "The teddy bear is far away. That is a teddy bear.",
-  "id": "u032"
- },
- {
-  "voice": "narrator",
-  "text": "Near: this. Far away: that. Now tap and listen!",
-  "id": "u033"
- },
- {
-  "voice": "narrator",
-  "text": "This is a doll.",
-  "id": "u034"
- },
- {
-  "voice": "narrator",
-  "text": "That is a doll.",
-  "id": "u035"
- },
- {
-  "voice": "narrator",
-  "text": "This is an alien.",
-  "id": "u036"
- },
- {
-  "voice": "narrator",
-  "text": "That is an alien.",
-  "id": "u037"
+  "text": "Is this a dinosaur?",
+  "id": "u114"
  },
  {
   "voice": "kim",
-  "text": "Listen! This or that? Near or far? Tap the right picture!",
-  "id": "u038"
+  "text": "No, it isn't. It's a teddy bear.",
+  "id": "u115"
  },
  {
   "voice": "kim",
-  "text": "Listen. Tap the right picture!",
-  "id": "u039"
+  "text": "Look at the hand and the toy. Read the answer. Build the question!",
+  "id": "u116"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! The doll is far away. That!",
+  "id": "u117"
+ },
+ {
+  "voice": "kim",
+  "text": "Doll — a doll!",
+  "id": "u118"
  },
  {
   "voice": "narrator",
-  "text": "This is a robot.",
-  "id": "u040"
+  "text": "Is that a doll?",
+  "id": "u119"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! The alien is near. This!",
+  "id": "u120"
+ },
+ {
+  "voice": "kim",
+  "text": "Alien starts with an A — an alien!",
+  "id": "u121"
  },
  {
   "voice": "narrator",
-  "text": "That is a dinosaur.",
-  "id": "u041"
+  "text": "Is this an alien?",
+  "id": "u122"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! The robot is near. This!",
+  "id": "u123"
+ },
+ {
+  "voice": "kim",
+  "text": "The answer is: It's a robot. So ask: What is this?",
+  "id": "u124"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! The action figure is far away. That!",
+  "id": "u125"
+ },
+ {
+  "voice": "kim",
+  "text": "Action figure starts with an A — an action figure!",
+  "id": "u126"
  },
  {
   "voice": "narrator",
-  "text": "That is a puppet.",
-  "id": "u042"
+  "text": "Is that an action figure?",
+  "id": "u127"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! The monster is far away. That!",
+  "id": "u128"
+ },
+ {
+  "voice": "kim",
+  "text": "The answer is: It's a monster. So ask: What is that?",
+  "id": "u129"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! The puppet is near. This!",
+  "id": "u130"
+ },
+ {
+  "voice": "kim",
+  "text": "Puppet — a puppet!",
+  "id": "u131"
  },
  {
   "voice": "narrator",
-  "text": "This is a teddy bear.",
-  "id": "u043"
- },
- {
-  "voice": "kim",
-  "text": "Look at the hand and the toy. Near or far? Say: This is a… or That is a…",
-  "id": "u044"
- },
- {
-  "voice": "kim",
-  "text": "Look at the hand! Near: this. Far away: that.",
-  "id": "u045"
- },
- {
-  "voice": "kim",
-  "text": "Near or far? Say it!",
-  "id": "u046"
- },
- {
-  "voice": "kim",
-  "text": "Full sentence, please! This is a… That is a…",
-  "id": "u047"
- },
- {
-  "voice": "kim",
-  "text": "Full sentence, please! Don't forget: an alien, an action figure.",
-  "id": "u048"
+  "text": "Is this a puppet?",
+  "id": "u132"
  },
  {
   "voice": "narrator",
-  "text": "This is an action figure.",
-  "id": "u049"
- },
- {
-  "voice": "narrator",
-  "text": "That is a teddy bear.",
-  "id": "u050"
- },
- {
-  "voice": "narrator",
-  "text": "What is this?",
-  "id": "u051"
+  "text": "What is it?",
+  "id": "u133"
  },
  {
   "voice": "kim",
-  "text": "This is a monster.",
-  "id": "u052"
+  "text": "It's an action figure.",
+  "id": "u134"
+ },
+ {
+  "voice": "kim",
+  "text": "Read the question. Build the answer!",
+  "id": "u135"
+ },
+ {
+  "voice": "kim",
+  "text": "Dinosaur — a dinosaur!",
+  "id": "u136"
  },
  {
   "voice": "narrator",
-  "text": "What is that?",
-  "id": "u053"
- },
- {
-  "voice": "kim",
-  "text": "That is a robot.",
-  "id": "u054"
- },
- {
-  "voice": "kim",
   "text": "It's a dinosaur.",
-  "id": "u055"
+  "id": "u137"
  },
  {
   "voice": "narrator",
-  "text": "You can say: This is a… That is a… Or: It's a… Now tap and listen!",
-  "id": "u056"
- },
- {
-  "voice": "kim",
-  "text": "This is a puppet.",
-  "id": "u057"
- },
- {
-  "voice": "kim",
-  "text": "That is an action figure.",
-  "id": "u058"
- },
- {
-  "voice": "kim",
-  "text": "It's a teddy bear.",
-  "id": "u059"
- },
- {
-  "voice": "kim",
-  "text": "Listen to the question and the answer. Which picture is it? Tap it!",
-  "id": "u060"
- },
- {
-  "voice": "kim",
-  "text": "Listen to the question and the answer. Tap the picture!",
-  "id": "u061"
- },
- {
-  "voice": "kim",
   "text": "It's an alien.",
-  "id": "u062"
+  "id": "u138"
  },
  {
   "voice": "kim",
-  "text": "This is a robot.",
-  "id": "u063"
+  "text": "Look again! A puppet.",
+  "id": "u139"
  },
  {
-  "voice": "kim",
-  "text": "It's a doll.",
-  "id": "u064"
- },
- {
-  "voice": "kim",
-  "text": "That is a dinosaur.",
-  "id": "u065"
- },
- {
-  "voice": "kim",
+  "voice": "narrator",
   "text": "It's a puppet.",
-  "id": "u066"
+  "id": "u140"
  },
  {
   "voice": "kim",
-  "text": "I ask: What is this? What is that? You answer: This is a… That is a… or It's a…",
-  "id": "u067"
- },
- {
-  "voice": "kim",
-  "text": "What is that?",
-  "id": "u068"
- },
- {
-  "voice": "kim",
-  "text": "Full sentence, please! It's a…",
-  "id": "u069"
- },
- {
-  "voice": "kim",
-  "text": "What is this?",
-  "id": "u070"
+  "text": "Look again! An action figure.",
+  "id": "u141"
  },
  {
   "voice": "narrator",
-  "text": "This is a dinosaur.",
-  "id": "u071"
+  "text": "It's an action figure.",
+  "id": "u142"
+ },
+ {
+  "voice": "kim",
+  "text": "Monster — a monster!",
+  "id": "u143"
+ },
+ {
+  "voice": "kim",
+  "text": "Look again! Horns and fur… a monster!",
+  "id": "u144"
  },
  {
   "voice": "narrator",
-  "text": "That is an action figure.",
-  "id": "u072"
+  "text": "It's a monster.",
+  "id": "u145"
  }
 ]

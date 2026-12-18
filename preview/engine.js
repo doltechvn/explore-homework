@@ -2262,7 +2262,7 @@
     for (const u of CAT.units) for (const l of (u.lessons || [])) if (l.ready) {
       const keep = window.LESSON; window.LESSON = null; await loadScript(l.file); const pack = window.LESSON; window.LESSON = keep;
       if (!pack) continue;
-      const ws = Object.values(pack.words || {});
+      const ws = Object.values(pack.words || {}).filter((w) => w.audio);   /* words with no DOL recording (B1, B2: label through the Voice Pipeline) are not listed */
       box.append(h("h3", {}, `Từ vựng ${pack.id} (audio DOL) · ${ws.length}`));
       ws.forEach((w) => { const src = (w.audio.startsWith("@") ? "assets/" + w.audio.slice(1) : pack.aud + w.audio) + ".mp3"; const row = h("button", { class: "nv-vrow", type: "button" }, h("span", { class: "p" }, "▶"), h("span", {}, w.label)); row.onclick = () => playRow(row, src); all.push([row, src]); box.append(row); });
     }

@@ -363,7 +363,7 @@
       if (r >= items.length) return end();
       P.progress(r, items.length); answered = false; wrong = 0;
       const w = items[r];
-      pic.src = img(word(w).img); wordEl.textContent = word(w).label;
+      pic.src = img(word(w).img); wordEl.textContent = step.bare ? word(w).label.replace(/^an? /, "") : word(w).label;   /* step.bare: the word without a / an (B2 "A or an?") */
       card.animate([{ transform: "scale(.85)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260 });
       const more = items.length - r - 1;
       left.textContent = more ? more + " more" : "Last one!";
