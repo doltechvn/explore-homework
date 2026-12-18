@@ -26,6 +26,13 @@ Chủ dự án: **Thanh** — viết tiếng Việt, nội dung bài bằng ti�
 - Mô hình đơn giản, phần tử nào không khớp thì loại; ngôn ngữ chỉ để tiếp xúc thì không chấm.
 - Lesson 1 mỗi unit phải chơi được với HV mới (rolling intake).
 
+## Làm chung hai người (chốt 2026-12-18)
+Thanh làm Unit A–H, Huy (`huytrandol`) làm Unit I–O. Cả hai đều được merge vào `main` và cùng giữ engine dùng chung (`engine.js`, `preview/engine.js`, `index.html`, `types-rw.js`, `tools/`).
+- **Đầu mỗi phiên**, trước khi sửa gì: `git fetch origin && git merge origin/main` vào nhánh đang làm. Có xung đột thì báo người dùng, không tự chọn bên.
+- **Sửa engine / file dùng chung:** làm trên **nhánh riêng** (`engine-<việc>`), không để lẫn trong nhánh unit. Sửa nhỏ và chỉ thêm, sửa cả `engine.js` lẫn `preview/engine.js`, ghi vào SOURCE_OF_TRUTH. Chạy lại audit im lặng **mọi unit đang chạy trên web**, rồi merge vào `main` ngay khi người dùng đồng ý, để bên kia kéo về được.
+- Trước khi sửa engine: nhắc người dùng **báo người kia** để hai người không cùng sửa một chỗ.
+- **Trước khi merge vào `main`:** kéo `origin/main` về nhánh lần nữa và audit lại, vì người kia có thể vừa merge.
+
 ## Kỹ thuật
 - Không build step: `index.html` + `engine.js` + `types-rw.js` + `catalog.js` + `lessons/*.js`, ảnh/giọng ở `assets/`.
 - Dockerfile + `deploy/nginx.conf` dựng site; `/preview/` là bản thử song song.
