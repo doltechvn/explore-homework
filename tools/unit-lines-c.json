@@ -1,472 +1,357 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! You know the pet words!",
-  "id": "u001"
- },
- {
-  "voice": "narrator",
-  "text": "dog",
-  "id": "u002"
- },
- {
-  "voice": "narrator",
-  "text": "puppy",
-  "id": "u003"
- },
- {
-  "voice": "narrator",
-  "text": "cat",
-  "id": "u004"
- },
- {
-  "voice": "narrator",
-  "text": "kitten",
-  "id": "u005"
- },
- {
-  "voice": "narrator",
-  "text": "hamster",
-  "id": "u006"
- },
- {
-  "voice": "narrator",
-  "text": "rabbit",
-  "id": "u007"
- },
- {
-  "voice": "narrator",
-  "text": "parrot",
-  "id": "u008"
- },
- {
-  "voice": "narrator",
-  "text": "iguana",
-  "id": "u009"
- },
- {
-  "voice": "narrator",
-  "text": "fish",
-  "id": "u010"
- },
- {
-  "voice": "narrator",
-  "text": "turtle",
-  "id": "u011"
- },
- {
-  "voice": "narrator",
-  "text": "one",
-  "id": "u012"
- },
- {
-  "voice": "narrator",
-  "text": "two",
-  "id": "u013"
- },
- {
-  "voice": "narrator",
-  "text": "three",
-  "id": "u014"
- },
- {
-  "voice": "narrator",
-  "text": "four",
-  "id": "u015"
- },
- {
-  "voice": "narrator",
-  "text": "five",
-  "id": "u016"
- },
- {
-  "voice": "narrator",
-  "text": "six",
-  "id": "u017"
- },
- {
-  "voice": "narrator",
-  "text": "seven",
-  "id": "u018"
- },
- {
-  "voice": "narrator",
-  "text": "eight",
-  "id": "u019"
- },
- {
-  "voice": "narrator",
-  "text": "nine",
-  "id": "u020"
- },
- {
-  "voice": "narrator",
-  "text": "ten",
-  "id": "u021"
- },
- {
-  "voice": "narrator",
-  "text": "eleven",
-  "id": "u022"
- },
- {
-  "voice": "narrator",
-  "text": "twelve",
-  "id": "u023"
- },
- {
-  "voice": "narrator",
-  "text": "Look! A farm! And a big red barn.",
-  "id": "u024"
+  "text": "Hooray! You can read and write the pet words!",
+  "id": "u095"
  },
  {
   "voice": "kim",
-  "text": "Wow! A room for pets!",
-  "id": "u025"
+  "text": "Welcome to my pet shop! Let's read the pet words!",
+  "id": "u096"
  },
  {
   "voice": "narrator",
-  "text": "So many pets! What are they? Let's find out!",
-  "id": "u026"
+  "text": "Parrot has two R's.",
+  "id": "u097"
  },
  {
   "voice": "narrator",
-  "text": "It's green, blue and red. It's a bird!",
-  "id": "u027"
+  "text": "Hamster has an S in the middle.",
+  "id": "u098"
  },
  {
   "voice": "narrator",
-  "text": "It's small and round.",
-  "id": "u028"
+  "text": "Rabbit has two B's.",
+  "id": "u099"
  },
  {
   "voice": "narrator",
-  "text": "It has long ears.",
-  "id": "u029"
+  "text": "Kitten has two T's.",
+  "id": "u100"
  },
  {
   "voice": "narrator",
-  "text": "It's a dog.",
-  "id": "u030"
+  "text": "Turtle. Look at the letters U and R. They are together.",
+  "id": "u101"
  },
  {
   "voice": "narrator",
-  "text": "A puppy is a baby dog. It's small.",
-  "id": "u031"
+  "text": "Iguana. Look at the letters G and U. They are together.",
+  "id": "u102"
  },
  {
   "voice": "narrator",
-  "text": "It's a cat.",
-  "id": "u032"
+  "text": "Puppy has two P's in the middle. It ends with Y.",
+  "id": "u103"
  },
  {
   "voice": "narrator",
-  "text": "A kitten is a baby cat. It's small.",
-  "id": "u033"
+  "text": "Dog has three letters.",
+  "id": "u104"
  },
  {
   "voice": "narrator",
-  "text": "It's orange. It lives in the water.",
-  "id": "u034"
+  "text": "Cat has three letters, too.",
+  "id": "u105"
  },
  {
   "voice": "narrator",
-  "text": "It lives in the water, too. It's slow.",
-  "id": "u035"
- },
- {
-  "voice": "narrator",
-  "text": "It's green. It has a long tail.",
-  "id": "u036"
- },
- {
-  "voice": "narrator",
-  "text": "Now let's count to twelve! One, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve!",
-  "id": "u037"
- },
- {
-  "voice": "narrator",
-  "text": "Now it's your turn. Tap the pets!",
-  "id": "u038"
+  "text": "Now tap the shop. Read and listen!",
+  "id": "u106"
  },
  {
   "voice": "kim",
-  "text": "Tap a part of the room. Then tap the cards and listen.",
-  "id": "u039"
+  "text": "Tap a part of the shop. Read the word, then tap and listen.",
+  "id": "u107"
  },
  {
   "voice": "kim",
-  "text": "The pets are playing! Listen. Which pet is it? Tap the right one!",
-  "id": "u040"
+  "text": "Look at the pet. Read the names. Tap the right one!",
+  "id": "u108"
  },
  {
   "voice": "kim",
-  "text": "Listen. Which pet is it? Tap the right one!",
-  "id": "u041"
- },
- {
-  "voice": "narrator",
-  "text": "A kitten.",
-  "id": "u042"
- },
- {
-  "voice": "narrator",
-  "text": "A dog.",
-  "id": "u043"
- },
- {
-  "voice": "narrator",
-  "text": "A puppy.",
-  "id": "u044"
- },
- {
-  "voice": "narrator",
-  "text": "A cat.",
-  "id": "u045"
- },
- {
-  "voice": "narrator",
-  "text": "A parrot.",
-  "id": "u046"
- },
- {
-  "voice": "narrator",
-  "text": "An iguana.",
-  "id": "u047"
- },
- {
-  "voice": "narrator",
-  "text": "A turtle.",
-  "id": "u048"
- },
- {
-  "voice": "narrator",
-  "text": "A rabbit.",
-  "id": "u049"
- },
- {
-  "voice": "narrator",
-  "text": "A hamster.",
-  "id": "u050"
- },
- {
-  "voice": "narrator",
-  "text": "A fish.",
-  "id": "u051"
+  "text": "Look at the number. Tap the letters in the right order!",
+  "id": "u109"
  },
  {
   "voice": "kim",
-  "text": "Now it's your turn to talk! Look at the pet. What is it? Say the word. I'm listening!",
-  "id": "u052"
+  "text": "Let's read about the pets!",
+  "id": "u110"
+ },
+ {
+  "voice": "narrator",
+  "text": "There is a cat. One cat: there is.",
+  "id": "u111"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are three cats. Look at the S!",
+  "id": "u112"
+ },
+ {
+  "voice": "narrator",
+  "text": "A puppy. Two puppies. Look at the letters I, E, S.",
+  "id": "u113"
+ },
+ {
+  "voice": "narrator",
+  "text": "A fish. Four fish. Not fishes!",
+  "id": "u114"
+ },
+ {
+  "voice": "narrator",
+  "text": "One pet: there is. More pets: there are! Now tap and read!",
+  "id": "u115"
+ },
+ {
+  "voice": "narrator",
+  "text": "There is a cat.",
+  "id": "u116"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are three cats.",
+  "id": "u117"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are two puppies.",
+  "id": "u118"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are four fish.",
+  "id": "u119"
  },
  {
   "voice": "kim",
-  "text": "What pet is it? Say it!",
-  "id": "u053"
+  "text": "Look at the picture. Read the sentence. Is it right? Tap the tick or the cross!",
+  "id": "u120"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are five turtles.",
+  "id": "u121"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are eight hamsters.",
+  "id": "u122"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are three puppies.",
+  "id": "u123"
+ },
+ {
+  "voice": "narrator",
+  "text": "There is a parrot.",
+  "id": "u124"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are eleven parrots.",
+  "id": "u125"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are seven fish.",
+  "id": "u126"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are ten kittens.",
+  "id": "u127"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are twelve rabbits.",
+  "id": "u128"
  },
  {
   "voice": "kim",
-  "text": "Well done! You know the pets!",
-  "id": "u054"
+  "text": "Look at the picture. Build the sentence!",
+  "id": "u129"
  },
  {
   "voice": "kim",
-  "text": "Numbers now! Listen to the number. Then pop the right bubble!",
-  "id": "u055"
+  "text": "More pets: there are!",
+  "id": "u130"
  },
  {
   "voice": "kim",
-  "text": "Listen. Pop the right number!",
-  "id": "u056"
+  "text": "Three dogs: look at the S!",
+  "id": "u131"
  },
  {
   "voice": "narrator",
-  "text": "Look! A dog and puppies! How many dogs are there?",
-  "id": "u057"
- },
- {
-  "voice": "narrator",
-  "text": "One dog. There is a dog.",
-  "id": "u058"
- },
- {
-  "voice": "narrator",
-  "text": "There is one dog. A dog, one dog. They are the same!",
-  "id": "u059"
- },
- {
-  "voice": "narrator",
-  "text": "One, two. There are two dogs.",
-  "id": "u060"
- },
- {
-  "voice": "narrator",
-  "text": "One, two, three, four. There are four puppies.",
-  "id": "u061"
- },
- {
-  "voice": "narrator",
-  "text": "One puppy. Two puppies.",
-  "id": "u062"
- },
- {
-  "voice": "narrator",
-  "text": "One fish. Three fish. Not fishes!",
-  "id": "u063"
- },
- {
-  "voice": "narrator",
-  "text": "One pet: there is. More pets: there are! Now tap and listen!",
-  "id": "u064"
- },
- {
-  "voice": "narrator",
-  "text": "There is a dog.",
-  "id": "u065"
- },
- {
-  "voice": "narrator",
-  "text": "There are two dogs.",
-  "id": "u066"
- },
- {
-  "voice": "narrator",
-  "text": "There are four puppies.",
-  "id": "u067"
- },
- {
-  "voice": "narrator",
-  "text": "There are three fish.",
-  "id": "u068"
+  "text": "There are three dogs.",
+  "id": "u132"
  },
  {
   "voice": "kim",
-  "text": "Let's count the pets! Listen. Which picture is it? Tap the right one!",
-  "id": "u069"
+  "text": "One pet: there is!",
+  "id": "u133"
  },
  {
   "voice": "kim",
-  "text": "Listen. Which picture is it? Tap the right one!",
-  "id": "u070"
+  "text": "One rabbit: no S!",
+  "id": "u134"
  },
  {
   "voice": "narrator",
-  "text": "There are seven rabbits.",
-  "id": "u071"
- },
- {
-  "voice": "narrator",
-  "text": "There are twelve puppies.",
-  "id": "u072"
- },
- {
-  "voice": "narrator",
-  "text": "There are three kittens.",
-  "id": "u073"
- },
- {
-  "voice": "narrator",
-  "text": "There are six parrots.",
-  "id": "u074"
- },
- {
-  "voice": "narrator",
-  "text": "There are ten fish.",
-  "id": "u075"
- },
- {
-  "voice": "narrator",
-  "text": "There is an iguana.",
-  "id": "u076"
- },
- {
-  "voice": "narrator",
-  "text": "There are nine turtles.",
-  "id": "u077"
- },
- {
-  "voice": "narrator",
-  "text": "There are four dogs.",
-  "id": "u078"
+  "text": "There is a rabbit.",
+  "id": "u135"
  },
  {
   "voice": "kim",
-  "text": "Look at the picture. How many pets are there? Start with there is or there are!",
-  "id": "u079"
+  "text": "Puppies: the letters I, E, S!",
+  "id": "u136"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are seven puppies.",
+  "id": "u137"
  },
  {
   "voice": "kim",
-  "text": "Well done! You can count the pets!",
-  "id": "u080"
+  "text": "Five fish. Not fishes!",
+  "id": "u138"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are five fish.",
+  "id": "u139"
  },
  {
   "voice": "kim",
-  "text": "Look again! Which pet? How many?",
-  "id": "u081"
+  "text": "Count again!",
+  "id": "u140"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are six cats.",
+  "id": "u141"
  },
  {
   "voice": "kim",
-  "text": "How many are there?",
-  "id": "u082"
+  "text": "Eight turtles: look at the S!",
+  "id": "u142"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are eight turtles.",
+  "id": "u143"
+ },
+ {
+  "voice": "narrator",
+  "text": "How many rabbits are there?",
+  "id": "u144"
  },
  {
   "voice": "kim",
-  "text": "One kitten. Say: there is… Try again!",
-  "id": "u083"
+  "text": "There are two rabbits.",
+  "id": "u145"
  },
  {
   "voice": "narrator",
-  "text": "There is a kitten.",
-  "id": "u084"
+  "text": "How many iguanas are there?",
+  "id": "u146"
  },
  {
   "voice": "kim",
-  "text": "One pet: there is. More pets: there are! Try again!",
-  "id": "u085"
+  "text": "There is one iguana.",
+  "id": "u147"
  },
  {
   "voice": "narrator",
-  "text": "There are nine hamsters.",
-  "id": "u086"
- },
- {
-  "voice": "narrator",
-  "text": "There are two fish.",
-  "id": "u087"
+  "text": "How many puppies are there?",
+  "id": "u148"
  },
  {
   "voice": "kim",
-  "text": "Look again! How many fish? One fish, two fish. Not fishes!",
-  "id": "u088"
+  "text": "There are five puppies.",
+  "id": "u149"
  },
  {
   "voice": "narrator",
-  "text": "There are ten puppies.",
-  "id": "u089"
- },
- {
-  "voice": "narrator",
-  "text": "There are four rabbits.",
-  "id": "u090"
+  "text": "How many? One: there is. More: there are! Now tap and read!",
+  "id": "u150"
  },
  {
   "voice": "kim",
-  "text": "One turtle. Say: there is… Try again!",
-  "id": "u091"
+  "text": "Look at the shop. Read the question. Tap the right answer!",
+  "id": "u151"
  },
  {
   "voice": "narrator",
-  "text": "There is a turtle.",
-  "id": "u092"
+  "text": "How many hamsters are there?",
+  "id": "u152"
+ },
+ {
+  "voice": "kim",
+  "text": "There are six hamsters.",
+  "id": "u153"
  },
  {
   "voice": "narrator",
-  "text": "There are eight parrots.",
-  "id": "u093"
+  "text": "How many kittens are there?",
+  "id": "u154"
+ },
+ {
+  "voice": "kim",
+  "text": "There are four kittens.",
+  "id": "u155"
  },
  {
   "voice": "narrator",
-  "text": "There are twelve kittens.",
-  "id": "u094"
+  "text": "How many parrots are there?",
+  "id": "u156"
+ },
+ {
+  "voice": "kim",
+  "text": "There are two parrots.",
+  "id": "u157"
+ },
+ {
+  "voice": "narrator",
+  "text": "How many turtles are there?",
+  "id": "u158"
+ },
+ {
+  "voice": "kim",
+  "text": "There are two turtles.",
+  "id": "u159"
+ },
+ {
+  "voice": "narrator",
+  "text": "How many fish are there?",
+  "id": "u160"
+ },
+ {
+  "voice": "kim",
+  "text": "There are eleven fish.",
+  "id": "u161"
+ },
+ {
+  "voice": "narrator",
+  "text": "How many dogs are there?",
+  "id": "u162"
+ },
+ {
+  "voice": "kim",
+  "text": "There is one dog.",
+  "id": "u163"
+ },
+ {
+  "voice": "narrator",
+  "text": "How many cats are there?",
+  "id": "u164"
+ },
+ {
+  "voice": "kim",
+  "text": "There is one cat.",
+  "id": "u165"
  }
 ]
