@@ -28,7 +28,7 @@
         lessons: [
           { id: "C1", title: "The pet room", skills: ["L", "S"], file: "lessons/c1.js", ready: true, cover: "assets/c1/img/scene-room-pets.webp", bg: "assets/c1/img/bg-room2.webp" },
           { id: "C2", title: "Read and write: pets", skills: ["R", "W"], file: "lessons/c2.js", ready: true, cover: "assets/c2/img/shop.webp", bg: "assets/c1/img/bg-room2.webp" },
-          { id: "C3", title: "Old MacDonald's farm", skills: ["L", "S"], file: "lessons/c3.js" },
+          { id: "C3", title: "Old MacDonald's farm", skills: ["L", "S"], file: "lessons/c3.js", ready: true, cover: "assets/c3/img/farm.webp", bg: "assets/c3/img/farm.webp" },
           { id: "C4", title: "Read and write: farm animals", skills: ["R", "W"], file: "lessons/c4.js" },
           { id: "C5", title: "From farm to home", skills: ["L", "S", "R", "W"], file: "lessons/c5.js", review: true }
         ]

@@ -1407,7 +1407,9 @@
      * s:"likeany" = a question about the child: like or don't like, both right */
     like: /\bi (?:really )?like\b/, likeany: /\bi (?:(?:don'?t|do not|dont) )?(?:really )?like\b/,
     /* D5+ (opt-in by item s:"favf" / "favv"): "My favourite fruit is an apple." / "My favorite vegetable's a carrot." (a / an is not checked: speech recognition) */
-    favf: /\bmy fav\w* fruit(?: is|'s|s)\b/, favv: /\bmy fav\w* vegetable(?: is|'s|s)\b/ };   /* fruit / vegetable question (QA 12-06) · "fruits a banana" = how speech recognition often writes "fruit's a banana" */
+    favf: /\bmy fav\w* fruit(?: is|'s|s)\b/, favv: /\bmy fav\w* vegetable(?: is|'s|s)\b/,
+    /* C3+ (opt-in by item s:"favany"): What's your favourite animal? → "My favourite animal is a pig." OR "I like pigs." (both taught, sheet C3) */
+    favany: /\bmy fav\w* animal(?: is|'s|s)\b|\bi (?:really )?like\b/ };   /* fruit / vegetable question (QA 12-06) · "fruits a banana" = how speech recognition often writes "fruit's a banana" */
   const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're" };
   /* adjective words (G1: big, tall…) have no -ing verb: the model sentence uses the full form "He is big." (as the G1 slides) */
   const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are" };

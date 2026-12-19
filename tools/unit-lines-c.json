@@ -1,357 +1,517 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! You can read and write the pet words!",
-  "id": "u095"
+  "text": "Hooray! You know the farm animals!",
+  "id": "u166"
+ },
+ {
+  "voice": "narrator",
+  "text": "rooster",
+  "id": "u167"
+ },
+ {
+  "voice": "narrator",
+  "text": "hen",
+  "id": "u168"
+ },
+ {
+  "voice": "narrator",
+  "text": "duck",
+  "id": "u169"
+ },
+ {
+  "voice": "narrator",
+  "text": "cow",
+  "id": "u170"
+ },
+ {
+  "voice": "narrator",
+  "text": "sheep",
+  "id": "u171"
+ },
+ {
+  "voice": "narrator",
+  "text": "pig",
+  "id": "u172"
+ },
+ {
+  "voice": "narrator",
+  "text": "goat",
+  "id": "u173"
+ },
+ {
+  "voice": "narrator",
+  "text": "horse",
+  "id": "u174"
+ },
+ {
+  "voice": "narrator",
+  "text": "donkey",
+  "id": "u175"
+ },
+ {
+  "voice": "narrator",
+  "text": "mouse",
+  "id": "u176"
  },
  {
   "voice": "kim",
-  "text": "Welcome to my pet shop! Let's read the pet words!",
-  "id": "u096"
+  "text": "Look! It's Old MacDonald's farm! Let's meet the animals!",
+  "id": "u177"
  },
  {
   "voice": "narrator",
-  "text": "Parrot has two R's.",
-  "id": "u097"
+  "text": "A rooster. Cock-a-doodle-doo!",
+  "id": "u178"
  },
  {
   "voice": "narrator",
-  "text": "Hamster has an S in the middle.",
-  "id": "u098"
+  "text": "A hen. Cluck, cluck! A rooster and a hen are chickens.",
+  "id": "u179"
  },
  {
   "voice": "narrator",
-  "text": "Rabbit has two B's.",
-  "id": "u099"
+  "text": "A duck. Quack, quack! A duck can swim. A hen can't swim.",
+  "id": "u180"
  },
  {
   "voice": "narrator",
-  "text": "Kitten has two T's.",
-  "id": "u100"
+  "text": "A sheep. Baa, baa! A sheep has lots of wool.",
+  "id": "u181"
  },
  {
   "voice": "narrator",
-  "text": "Turtle. Look at the letters U and R. They are together.",
-  "id": "u101"
+  "text": "A goat. Look! A goat has horns.",
+  "id": "u182"
  },
  {
   "voice": "narrator",
-  "text": "Iguana. Look at the letters G and U. They are together.",
-  "id": "u102"
+  "text": "A pig. Oink, oink!",
+  "id": "u183"
  },
  {
   "voice": "narrator",
-  "text": "Puppy has two P's in the middle. It ends with Y.",
-  "id": "u103"
+  "text": "A horse. Neigh! A horse can run fast.",
+  "id": "u184"
  },
  {
   "voice": "narrator",
-  "text": "Dog has three letters.",
-  "id": "u104"
+  "text": "A donkey. Hee-haw! A donkey has long ears.",
+  "id": "u185"
  },
  {
   "voice": "narrator",
-  "text": "Cat has three letters, too.",
-  "id": "u105"
+  "text": "A cow. Moo!",
+  "id": "u186"
  },
  {
   "voice": "narrator",
-  "text": "Now tap the shop. Read and listen!",
-  "id": "u106"
+  "text": "And a little mouse. Squeak, squeak!",
+  "id": "u187"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now tap the farm and listen!",
+  "id": "u188"
  },
  {
   "voice": "kim",
-  "text": "Tap a part of the shop. Read the word, then tap and listen.",
-  "id": "u107"
+  "text": "Tap a part of the farm. Then tap an animal and listen.",
+  "id": "u189"
  },
  {
   "voice": "kim",
-  "text": "Look at the pet. Read the names. Tap the right one!",
-  "id": "u108"
+  "text": "Listen to the animal. Then pop the right bubble!",
+  "id": "u190"
  },
  {
   "voice": "kim",
-  "text": "Look at the number. Tap the letters in the right order!",
-  "id": "u109"
+  "text": "Listen. Pop the right animal!",
+  "id": "u191"
  },
  {
   "voice": "kim",
-  "text": "Let's read about the pets!",
-  "id": "u110"
- },
- {
-  "voice": "narrator",
-  "text": "There is a cat. One cat: there is.",
-  "id": "u111"
- },
- {
-  "voice": "narrator",
-  "text": "There are three cats. Look at the S!",
-  "id": "u112"
- },
- {
-  "voice": "narrator",
-  "text": "A puppy. Two puppies. Look at the letters I, E, S.",
-  "id": "u113"
- },
- {
-  "voice": "narrator",
-  "text": "A fish. Four fish. Not fishes!",
-  "id": "u114"
- },
- {
-  "voice": "narrator",
-  "text": "One pet: there is. More pets: there are! Now tap and read!",
-  "id": "u115"
- },
- {
-  "voice": "narrator",
-  "text": "There is a cat.",
-  "id": "u116"
- },
- {
-  "voice": "narrator",
-  "text": "There are three cats.",
-  "id": "u117"
- },
- {
-  "voice": "narrator",
-  "text": "There are two puppies.",
-  "id": "u118"
- },
- {
-  "voice": "narrator",
-  "text": "There are four fish.",
-  "id": "u119"
+  "text": "Old MacDonald is tired. It's time to go home! Look at the animal. Say its name!",
+  "id": "u192"
  },
  {
   "voice": "kim",
-  "text": "Look at the picture. Read the sentence. Is it right? Tap the tick or the cross!",
-  "id": "u120"
- },
- {
-  "voice": "narrator",
-  "text": "There are five turtles.",
-  "id": "u121"
- },
- {
-  "voice": "narrator",
-  "text": "There are eight hamsters.",
-  "id": "u122"
- },
- {
-  "voice": "narrator",
-  "text": "There are three puppies.",
-  "id": "u123"
- },
- {
-  "voice": "narrator",
-  "text": "There is a parrot.",
-  "id": "u124"
- },
- {
-  "voice": "narrator",
-  "text": "There are eleven parrots.",
-  "id": "u125"
- },
- {
-  "voice": "narrator",
-  "text": "There are seven fish.",
-  "id": "u126"
- },
- {
-  "voice": "narrator",
-  "text": "There are ten kittens.",
-  "id": "u127"
- },
- {
-  "voice": "narrator",
-  "text": "There are twelve rabbits.",
-  "id": "u128"
+  "text": "What animal is it? Say it!",
+  "id": "u193"
  },
  {
   "voice": "kim",
-  "text": "Look at the picture. Build the sentence!",
-  "id": "u129"
+  "text": "Well done! All the animals are home!",
+  "id": "u194"
  },
  {
   "voice": "kim",
-  "text": "More pets: there are!",
-  "id": "u130"
- },
- {
-  "voice": "kim",
-  "text": "Three dogs: look at the S!",
-  "id": "u131"
+  "text": "Let's count the animals!",
+  "id": "u195"
  },
  {
   "voice": "narrator",
-  "text": "There are three dogs.",
-  "id": "u132"
- },
- {
-  "voice": "kim",
-  "text": "One pet: there is!",
-  "id": "u133"
- },
- {
-  "voice": "kim",
-  "text": "One rabbit: no S!",
-  "id": "u134"
+  "text": "A goat. There is a goat.",
+  "id": "u196"
  },
  {
   "voice": "narrator",
-  "text": "There is a rabbit.",
-  "id": "u135"
- },
- {
-  "voice": "kim",
-  "text": "Puppies: the letters I, E, S!",
-  "id": "u136"
+  "text": "Two goats. There are two goats.",
+  "id": "u197"
  },
  {
   "voice": "narrator",
-  "text": "There are seven puppies.",
-  "id": "u137"
- },
- {
-  "voice": "kim",
-  "text": "Five fish. Not fishes!",
-  "id": "u138"
+  "text": "A sheep. There is a sheep.",
+  "id": "u198"
  },
  {
   "voice": "narrator",
-  "text": "There are five fish.",
-  "id": "u139"
- },
- {
-  "voice": "kim",
-  "text": "Count again!",
-  "id": "u140"
+  "text": "Two sheep. Not sheeps! There are two sheep.",
+  "id": "u199"
  },
  {
   "voice": "narrator",
-  "text": "There are six cats.",
-  "id": "u141"
- },
- {
-  "voice": "kim",
-  "text": "Eight turtles: look at the S!",
-  "id": "u142"
+  "text": "A mouse. There is a mouse.",
+  "id": "u200"
  },
  {
   "voice": "narrator",
-  "text": "There are eight turtles.",
-  "id": "u143"
+  "text": "Two mice. Not mouses! There are two mice.",
+  "id": "u201"
  },
  {
   "voice": "narrator",
-  "text": "How many rabbits are there?",
-  "id": "u144"
- },
- {
-  "voice": "kim",
-  "text": "There are two rabbits.",
-  "id": "u145"
+  "text": "One animal: there is. More animals: there are! Now tap and listen!",
+  "id": "u202"
  },
  {
   "voice": "narrator",
-  "text": "How many iguanas are there?",
-  "id": "u146"
- },
- {
-  "voice": "kim",
-  "text": "There is one iguana.",
-  "id": "u147"
+  "text": "There are two goats.",
+  "id": "u203"
  },
  {
   "voice": "narrator",
-  "text": "How many puppies are there?",
-  "id": "u148"
- },
- {
-  "voice": "kim",
-  "text": "There are five puppies.",
-  "id": "u149"
+  "text": "Two goats.",
+  "id": "u204"
  },
  {
   "voice": "narrator",
-  "text": "How many? One: there is. More: there are! Now tap and read!",
-  "id": "u150"
- },
- {
-  "voice": "kim",
-  "text": "Look at the shop. Read the question. Tap the right answer!",
-  "id": "u151"
+  "text": "There are two sheep.",
+  "id": "u205"
  },
  {
   "voice": "narrator",
-  "text": "How many hamsters are there?",
-  "id": "u152"
- },
- {
-  "voice": "kim",
-  "text": "There are six hamsters.",
-  "id": "u153"
+  "text": "Two sheep.",
+  "id": "u206"
  },
  {
   "voice": "narrator",
-  "text": "How many kittens are there?",
-  "id": "u154"
- },
- {
-  "voice": "kim",
-  "text": "There are four kittens.",
-  "id": "u155"
+  "text": "There are two mice.",
+  "id": "u207"
  },
  {
   "voice": "narrator",
-  "text": "How many parrots are there?",
-  "id": "u156"
- },
- {
-  "voice": "kim",
-  "text": "There are two parrots.",
-  "id": "u157"
+  "text": "Two mice.",
+  "id": "u208"
  },
  {
   "voice": "narrator",
-  "text": "How many turtles are there?",
-  "id": "u158"
- },
- {
-  "voice": "kim",
-  "text": "There are two turtles.",
-  "id": "u159"
+  "text": "There is a mouse.",
+  "id": "u209"
  },
  {
   "voice": "narrator",
-  "text": "How many fish are there?",
-  "id": "u160"
+  "text": "A mouse.",
+  "id": "u210"
  },
  {
   "voice": "kim",
-  "text": "There are eleven fish.",
-  "id": "u161"
+  "text": "Look at the picture. Listen to the sentence. Is it right or silly? Tap the tick or the cross!",
+  "id": "u211"
  },
  {
   "voice": "narrator",
-  "text": "How many dogs are there?",
-  "id": "u162"
+  "text": "There are three mouses.",
+  "id": "u212"
  },
  {
   "voice": "kim",
-  "text": "There is one dog.",
-  "id": "u163"
+  "text": "There are three mice.",
+  "id": "u213"
  },
  {
   "voice": "narrator",
-  "text": "How many cats are there?",
-  "id": "u164"
+  "text": "There are five sheeps.",
+  "id": "u214"
  },
  {
   "voice": "kim",
-  "text": "There is one cat.",
-  "id": "u165"
+  "text": "There are five sheep.",
+  "id": "u215"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are six ducks.",
+  "id": "u216"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are four donkeys.",
+  "id": "u217"
+ },
+ {
+  "voice": "kim",
+  "text": "There are four horses.",
+  "id": "u218"
+ },
+ {
+  "voice": "narrator",
+  "text": "There is a pig.",
+  "id": "u219"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are three cows.",
+  "id": "u220"
+ },
+ {
+  "voice": "kim",
+  "text": "There are two cows.",
+  "id": "u221"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are three donkeys.",
+  "id": "u222"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are eight hens.",
+  "id": "u223"
+ },
+ {
+  "voice": "kim",
+  "text": "Let's do some maths! Count all the animals. Start with there are!",
+  "id": "u224"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! You can count the farm animals!",
+  "id": "u225"
+ },
+ {
+  "voice": "kim",
+  "text": "Count again! How many? Which animal?",
+  "id": "u226"
+ },
+ {
+  "voice": "kim",
+  "text": "How many ducks are there?",
+  "id": "u227"
+ },
+ {
+  "voice": "kim",
+  "text": "More animals: there are! Try again!",
+  "id": "u228"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are five ducks.",
+  "id": "u229"
+ },
+ {
+  "voice": "kim",
+  "text": "How many mice are there?",
+  "id": "u230"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are three mice.",
+  "id": "u231"
+ },
+ {
+  "voice": "kim",
+  "text": "Count again! And one mouse, two mice. Not mouses!",
+  "id": "u232"
+ },
+ {
+  "voice": "kim",
+  "text": "How many sheep are there?",
+  "id": "u233"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are six sheep.",
+  "id": "u234"
+ },
+ {
+  "voice": "kim",
+  "text": "Count again! And one sheep, two sheep. Not sheeps!",
+  "id": "u235"
+ },
+ {
+  "voice": "kim",
+  "text": "How many goats are there?",
+  "id": "u236"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are four goats.",
+  "id": "u237"
+ },
+ {
+  "voice": "kim",
+  "text": "How many cows are there?",
+  "id": "u238"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are five cows.",
+  "id": "u239"
+ },
+ {
+  "voice": "kim",
+  "text": "How many hens are there?",
+  "id": "u240"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are four hens.",
+  "id": "u241"
+ },
+ {
+  "voice": "kim",
+  "text": "What's your favourite animal, Old MacDonald?",
+  "id": "u242"
+ },
+ {
+  "voice": "oldmac",
+  "text": "My favourite animal is a cow.",
+  "id": "u243"
+ },
+ {
+  "voice": "oldmac",
+  "text": "What's your favourite animal, Kim?",
+  "id": "u244"
+ },
+ {
+  "voice": "kim",
+  "text": "I like ducks!",
+  "id": "u245"
+ },
+ {
+  "voice": "kim",
+  "text": "My favourite animal is a horse. I like horses. One horse, or lots of horses!",
+  "id": "u246"
+ },
+ {
+  "voice": "narrator",
+  "text": "What's your favourite animal?",
+  "id": "u247"
+ },
+ {
+  "voice": "kim",
+  "text": "My favourite animal is a cow.",
+  "id": "u248"
+ },
+ {
+  "voice": "kim",
+  "text": "I like ducks.",
+  "id": "u249"
+ },
+ {
+  "voice": "kim",
+  "text": "I like mice.",
+  "id": "u250"
+ },
+ {
+  "voice": "kim",
+  "text": "Four friends hold an animal card. Listen to the friend. Tap the right one!",
+  "id": "u251"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen. Who said it? Tap the friend!",
+  "id": "u252"
+ },
+ {
+  "voice": "kim",
+  "text": "My favourite animal is a donkey.",
+  "id": "u253"
+ },
+ {
+  "voice": "kim",
+  "text": "I like sheep.",
+  "id": "u254"
+ },
+ {
+  "voice": "kim",
+  "text": "I like goats.",
+  "id": "u255"
+ },
+ {
+  "voice": "kim",
+  "text": "Pick a card! What's your favourite animal? Say: My favourite animal is… Or: I like…",
+  "id": "u256"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! You can talk about your favourite animal!",
+  "id": "u257"
+ },
+ {
+  "voice": "kim",
+  "text": "What's your favourite animal?",
+  "id": "u258"
+ },
+ {
+  "voice": "kim",
+  "text": "Start with: My favourite animal is… Or: I like…",
+  "id": "u259"
+ },
+ {
+  "voice": "narrator",
+  "text": "My favourite animal is a pig. Or: I like pigs.",
+  "id": "u260"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the card again. Which animal is it?",
+  "id": "u261"
+ },
+ {
+  "voice": "narrator",
+  "text": "My favourite animal is a horse. Or: I like horses.",
+  "id": "u262"
+ },
+ {
+  "voice": "narrator",
+  "text": "My favourite animal is a sheep. Or: I like sheep.",
+  "id": "u263"
+ },
+ {
+  "voice": "narrator",
+  "text": "My favourite animal is a mouse. Or: I like mice.",
+  "id": "u264"
+ },
+ {
+  "voice": "narrator",
+  "text": "My favourite animal is a goat. Or: I like goats.",
+  "id": "u265"
+ },
+ {
+  "voice": "kim",
+  "text": "And you? What's your favourite animal?",
+  "id": "u266"
+ },
+ {
+  "voice": "narrator",
+  "text": "My favourite animal is a rabbit. Or: I like rabbits.",
+  "id": "u267"
+ },
+ {
+  "voice": "kim",
+  "text": "Say an animal. My favourite animal is a horse!",
+  "id": "u268"
  }
 ]
