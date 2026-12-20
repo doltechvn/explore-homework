@@ -194,10 +194,10 @@
         steps: [
           { type: "qa", id: "f-explore", title: "Questions and answers", instruction: "Tap a card. Read the question and the answer.",
             cards: [
-              { img: TH(1, "dino-1"), q: "What is it?", a: "It's a dinosaur.", chunk: "It's a dinosaur." },
-              { img: TH(0, "alien-1"), q: "What is it?", a: "It's an alien.", chunk: "It's an alien." },
-              { img: TH(1, "robot-1"), q: "Is this a robot?", a: "Yes, it is.", chunk: "Yes, it is." },
-              { img: TH(0, "teddy-1"), q: "Is that a doll?", a: "No, it isn't.", chunk: "No, it isn't." }
+              { img: "hand-point-" + TH(1, "dino-1"), q: "What is it?", a: "It's a dinosaur.", chunk: "It's a dinosaur." },
+              { img: "hand-point-" + TH(0, "alien-1"), q: "What is it?", a: "It's an alien.", chunk: "It's an alien." },
+              { img: "hand-point-" + TH(1, "robot-1"), q: "Is this a robot?", a: "Yes, it is.", chunk: "Yes, it is." },
+              { img: "hand-point-" + TH(0, "teddy-1"), q: "Is that a doll?", a: "No, it isn't.", chunk: "No, it isn't." }
             ] },
 
           /* P1 · Reading — Write answers (HW Ex3): What / Is questions → the answer; traps: the toy, a / an, yes-no vs It's */

@@ -135,10 +135,10 @@
 
           { type: "chunks", id: "g-explore", title: "Tap and listen", instruction: "Tap a card and listen.",
             cards: [
-              { chunk: "This is", img: "this-doll-1", full: "This is a doll.", short: "This is a doll." },
-              { chunk: "That is", img: "that-doll-1", full: "That is a doll.", short: "That is a doll." },
-              { chunk: "This is", img: "this-alien-1", full: "This is an alien.", short: "This is an alien." },
-              { chunk: "That is", img: "that-alien-1", full: "That is an alien.", short: "That is an alien." }
+              { chunk: "This is", img: "hand-point-this-doll-1", full: "This is a doll.", short: "This is a doll." },
+              { chunk: "That is", img: "hand-point-that-doll-1", full: "That is a doll.", short: "That is a doll." },
+              { chunk: "This is", img: "hand-point-this-alien-1", full: "This is an alien.", short: "This is an alien." },
+              { chunk: "That is", img: "hand-point-that-alien-1", full: "That is an alien.", short: "That is an alien." }
             ] },
 
           /* P1 · Listening — Near or far? (Ex4 This / That): one sentence → 1 of 3 cards. Each wrong card changes ONE thing: near ↔ far, or the toy */
@@ -190,9 +190,9 @@
 
           { type: "qa", id: "f-explore", title: "Ask and answer", instruction: "Tap a card. Listen to the question and the answer.",
             cards: [
-              { img: "this-puppet-1", q: "What is this?", a: "This is a puppet.", chunk: "This is a puppet." },
-              { img: "that-figure-1", q: "What is that?", a: "That is an action figure.", chunk: "That is an action figure." },
-              { img: "that-teddy-1", q: "What is that?", a: "It's a teddy bear.", chunk: "It's a teddy bear." }
+              { img: "hand-point-this-puppet-1", q: "What is this?", a: "This is a puppet.", chunk: "This is a puppet." },
+              { img: "hand-point-that-figure-1", q: "What is that?", a: "That is an action figure.", chunk: "That is an action figure." },
+              { img: "hand-point-that-teddy-1", q: "What is that?", a: "It's a teddy bear.", chunk: "It's a teddy bear." }
             ] },
 
           /* P1 · Listening — Which picture? (Ex5 Choose the correct pictures and questions): question + answer → the card (near / far + toy) */
