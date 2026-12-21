@@ -1,467 +1,367 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! You know all the inside and outside toys!",
-  "id": "u146"
- },
- {
-  "voice": "narrator",
-  "text": "a balloon",
-  "id": "u147"
- },
- {
-  "voice": "narrator",
-  "text": "a kite",
-  "id": "u148"
- },
- {
-  "voice": "narrator",
-  "text": "a pinwheel",
-  "id": "u149"
- },
- {
-  "voice": "narrator",
-  "text": "a scooter",
-  "id": "u150"
- },
- {
-  "voice": "narrator",
-  "text": "a skateboard",
-  "id": "u151"
- },
- {
-  "voice": "narrator",
-  "text": "a puzzle",
-  "id": "u152"
- },
- {
-  "voice": "narrator",
-  "text": "a board game",
-  "id": "u153"
- },
- {
-  "voice": "narrator",
-  "text": "building blocks",
-  "id": "u154"
- },
- {
-  "voice": "narrator",
-  "text": "balloons",
-  "id": "u155"
- },
- {
-  "voice": "narrator",
-  "text": "kites",
-  "id": "u156"
- },
- {
-  "voice": "narrator",
-  "text": "pinwheels",
-  "id": "u157"
- },
- {
-  "voice": "narrator",
-  "text": "scooters",
-  "id": "u158"
- },
- {
-  "voice": "narrator",
-  "text": "skateboards",
-  "id": "u159"
- },
- {
-  "voice": "narrator",
-  "text": "puzzles",
-  "id": "u160"
- },
- {
-  "voice": "narrator",
-  "text": "board games",
-  "id": "u161"
+  "text": "Hooray! You can read and write about indoor and outdoor toys!",
+  "id": "u239"
  },
  {
   "voice": "kim",
-  "text": "Hello! Let's play! Some toys are for inside. Some toys are for outside.",
-  "id": "u162"
+  "text": "Let's read the toy words! Look at the tricky letters.",
+  "id": "u250"
  },
  {
   "voice": "narrator",
-  "text": "Look! Building blocks.",
-  "id": "u163"
+  "text": "Building blocks. U and I in building. O in blocks.",
+  "id": "u251"
  },
  {
   "voice": "narrator",
-  "text": "Here is a puzzle.",
-  "id": "u164"
+  "text": "Puzzle. Double Z in the middle.",
+  "id": "u252"
  },
  {
   "voice": "narrator",
-  "text": "Here is a board game.",
-  "id": "u165"
+  "text": "Board game. Two words. O and A in board.",
+  "id": "u253"
  },
  {
   "voice": "narrator",
-  "text": "Here is a kite.",
-  "id": "u166"
+  "text": "Kite. An I in the middle, an E at the end.",
+  "id": "u254"
  },
  {
   "voice": "narrator",
-  "text": "Here is a balloon.",
-  "id": "u167"
+  "text": "Balloon. Double L and double O.",
+  "id": "u255"
  },
  {
   "voice": "narrator",
-  "text": "Here is a scooter.",
-  "id": "u168"
+  "text": "Scooter. Double O, then E and R.",
+  "id": "u256"
  },
  {
   "voice": "narrator",
-  "text": "Here is a skateboard.",
-  "id": "u169"
+  "text": "Skateboard. Skate and board, one word!",
+  "id": "u257"
  },
  {
   "voice": "narrator",
-  "text": "Here is a pinwheel.",
-  "id": "u170"
+  "text": "Pinwheel. Pin and wheel. Double E in wheel.",
+  "id": "u258"
+ },
+ {
+  "voice": "narrator",
+  "text": "One kite, two kites. For two or more, add an S!",
+  "id": "u259"
  },
  {
   "voice": "kim",
-  "text": "Now it's your turn. Tap inside or outside!",
-  "id": "u171"
+  "text": "Now tap inside or outside. Read and listen!",
+  "id": "u260"
  },
  {
   "voice": "kim",
-  "text": "Tap inside or outside. Then tap the toys and listen.",
-  "id": "u172"
+  "text": "Tap inside or outside. Read the word, then tap and listen.",
+  "id": "u261"
  },
  {
   "voice": "kim",
-  "text": "Listen to the toy. Then pop the right balloon!",
-  "id": "u173"
+  "text": "Look at the puzzle. Read the words. Tap the right word!",
+  "id": "u262"
  },
  {
   "voice": "kim",
-  "text": "Listen. Pop the right balloon!",
-  "id": "u174"
- },
- {
-  "voice": "kim",
-  "text": "Let's play Pictionary! Look at the drawing. Say the toy! I'm listening!",
-  "id": "u175"
- },
- {
-  "voice": "kim",
-  "text": "Look at the drawing. What is it? Say it!",
-  "id": "u176"
- },
- {
-  "voice": "kim",
-  "text": "Well done! You guessed all the drawings!",
-  "id": "u177"
- },
- {
-  "voice": "kim",
-  "text": "What is it? Say it!",
-  "id": "u178"
- },
- {
-  "voice": "kim",
-  "text": "Listen! One toy or two toys? Kite or kites? Tap the right picture!",
-  "id": "u179"
- },
- {
-  "voice": "kim",
-  "text": "Listen. One or two? Tap the picture!",
-  "id": "u180"
+  "text": "Some letters are missing. Tap the letters to finish the word!",
+  "id": "u263"
  },
  {
   "voice": "narrator",
-  "text": "Look! Two skateboards. The girl is near them.",
-  "id": "u181"
- },
- {
-  "voice": "girl",
-  "text": "These are skateboards.",
-  "id": "u182"
- },
- {
-  "voice": "narrator",
-  "text": "Now look! The girl is far away from the skateboards.",
-  "id": "u183"
- },
- {
-  "voice": "girl",
-  "text": "Those are skateboards.",
-  "id": "u184"
- },
- {
-  "voice": "narrator",
-  "text": "The kites are near the hand. These are kites.",
-  "id": "u185"
- },
- {
-  "voice": "narrator",
-  "text": "The kites are far away. Those are kites.",
-  "id": "u186"
- },
- {
-  "voice": "narrator",
-  "text": "Near: these. Far away: those. One kite, two kites! Now tap and listen!",
-  "id": "u187"
- },
- {
-  "voice": "narrator",
-  "text": "These are balloons.",
-  "id": "u188"
- },
- {
-  "voice": "narrator",
-  "text": "Those are balloons.",
-  "id": "u189"
- },
- {
-  "voice": "narrator",
-  "text": "These are scooters.",
-  "id": "u190"
- },
- {
-  "voice": "narrator",
-  "text": "Those are scooters.",
-  "id": "u191"
- },
- {
-  "voice": "kim",
-  "text": "Listen to the sentence. Look at the hand. Is it right, or silly? Tap tick or cross!",
-  "id": "u192"
- },
- {
-  "voice": "narrator",
-  "text": "These are puzzles.",
-  "id": "u193"
- },
- {
-  "voice": "narrator",
-  "text": "These are kites.",
-  "id": "u194"
- },
- {
-  "voice": "narrator",
-  "text": "Those are kites.",
-  "id": "u195"
- },
- {
-  "voice": "narrator",
-  "text": "These are pinwheels.",
-  "id": "u196"
- },
- {
-  "voice": "narrator",
-  "text": "Those are board games.",
-  "id": "u197"
- },
- {
-  "voice": "narrator",
-  "text": "Those are building blocks.",
-  "id": "u198"
- },
- {
-  "voice": "narrator",
-  "text": "These are building blocks.",
-  "id": "u199"
- },
- {
-  "voice": "narrator",
-  "text": "Those are skateboards.",
-  "id": "u200"
- },
- {
-  "voice": "kim",
-  "text": "Look at the hand and the toys. Near or far? Say: These are… or Those are…",
-  "id": "u201"
- },
- {
-  "voice": "kim",
-  "text": "Look at the hand! Near: these. Far away: those.",
-  "id": "u202"
- },
- {
-  "voice": "kim",
-  "text": "Full sentence, please! These are… Those are… One kite, two kites!",
-  "id": "u203"
- },
- {
-  "voice": "narrator",
-  "text": "Those are puzzles.",
-  "id": "u204"
- },
- {
-  "voice": "narrator",
-  "text": "Those are pinwheels.",
-  "id": "u205"
- },
- {
-  "voice": "narrator",
-  "text": "These are skateboards.",
-  "id": "u206"
- },
- {
-  "voice": "narrator",
-  "text": "These are board games.",
-  "id": "u207"
- },
- {
-  "voice": "narrator",
-  "text": "Look! The girl points at the scooters. They are near.",
-  "id": "u208"
- },
- {
-  "voice": "girl",
-  "text": "What are these?",
-  "id": "u209"
+  "text": "Look! The building blocks are near. He asks: Are these…?",
+  "id": "u264"
  },
  {
   "voice": "boy",
+  "text": "Are these building blocks?",
+  "id": "u265"
+ },
+ {
+  "voice": "girl",
+  "text": "Yes, they are!",
+  "id": "u266"
+ },
+ {
+  "voice": "boy",
+  "text": "Are these puzzles?",
+  "id": "u267"
+ },
+ {
+  "voice": "girl",
+  "text": "No, they aren't.",
+  "id": "u268"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now look up! The balloons are far away. She asks: Are those…?",
+  "id": "u269"
+ },
+ {
+  "voice": "girl",
+  "text": "Are those kites?",
+  "id": "u270"
+ },
+ {
+  "voice": "boy",
+  "text": "No, they aren't.",
+  "id": "u271"
+ },
+ {
+  "voice": "girl",
+  "text": "Are those balloons?",
+  "id": "u272"
+ },
+ {
+  "voice": "boy",
+  "text": "Yes, they are!",
+  "id": "u273"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are these…? Are those…? Yes, they are. No, they aren't. Now tap a card and listen!",
+  "id": "u274"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are these kites? Yes, they are.",
+  "id": "u275"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are these kites?",
+  "id": "u276"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are these puzzles? No, they aren't.",
+  "id": "u277"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are these puzzles?",
+  "id": "u278"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are those skateboards? No, they aren't.",
+  "id": "u279"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are those skateboards?",
+  "id": "u280"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are those balloons? Yes, they are.",
+  "id": "u281"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are those balloons?",
+  "id": "u282"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the boy and the toys. Read the question. Tap the right answer!",
+  "id": "u283"
+ },
+ {
+  "voice": "girl",
+  "text": "Are these puzzles?",
+  "id": "u284"
+ },
+ {
+  "voice": "boy",
+  "text": "Yes, they are.",
+  "id": "u285"
+ },
+ {
+  "voice": "girl",
+  "text": "Are those pinwheels?",
+  "id": "u286"
+ },
+ {
+  "voice": "boy",
+  "text": "No, they aren't. They are kites.",
+  "id": "u287"
+ },
+ {
+  "voice": "girl",
+  "text": "Are these skateboards?",
+  "id": "u288"
+ },
+ {
+  "voice": "boy",
+  "text": "No, they aren't. They are scooters.",
+  "id": "u289"
+ },
+ {
+  "voice": "girl",
+  "text": "Are those board games?",
+  "id": "u290"
+ },
+ {
+  "voice": "girl",
+  "text": "Are these balloons?",
+  "id": "u291"
+ },
+ {
+  "voice": "girl",
+  "text": "Are those puzzles?",
+  "id": "u292"
+ },
+ {
+  "voice": "boy",
+  "text": "No, they aren't. They are building blocks.",
+  "id": "u293"
+ },
+ {
+  "voice": "girl",
+  "text": "Are these kites?",
+  "id": "u294"
+ },
+ {
+  "voice": "boy",
+  "text": "No, they aren't. They are pinwheels.",
+  "id": "u295"
+ },
+ {
+  "voice": "girl",
+  "text": "Are those skateboards?",
+  "id": "u296"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the boy and the toys. Read the answer. Build the question!",
+  "id": "u297"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! The pinwheels are far away. Those!",
+  "id": "u298"
+ },
+ {
+  "voice": "kim",
+  "text": "Pinwheels — two of them. Are!",
+  "id": "u299"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are those pinwheels?",
+  "id": "u300"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! The building blocks are near. These!",
+  "id": "u301"
+ },
+ {
+  "voice": "kim",
+  "text": "Building blocks — many blocks. Are!",
+  "id": "u302"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are these building blocks?",
+  "id": "u303"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! The skateboards are near. These!",
+  "id": "u304"
+ },
+ {
+  "voice": "kim",
+  "text": "Two skateboards — add an S!",
+  "id": "u305"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are these skateboards?",
+  "id": "u306"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! The board games are far away. Those!",
+  "id": "u307"
+ },
+ {
+  "voice": "kim",
+  "text": "The answer is: They are board games. So ask: What are those?",
+  "id": "u308"
+ },
+ {
+  "voice": "kim",
+  "text": "Kites — two of them. Are!",
+  "id": "u309"
+ },
+ {
+  "voice": "kim",
+  "text": "Two kites — add an S!",
+  "id": "u310"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are those kites?",
+  "id": "u311"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! The balloons are near. These!",
+  "id": "u312"
+ },
+ {
+  "voice": "kim",
+  "text": "The answer is: They are balloons. So ask: What are these?",
+  "id": "u313"
+ },
+ {
+  "voice": "kim",
+  "text": "No, they aren't. They are pinwheels.",
+  "id": "u314"
+ },
+ {
+  "voice": "kim",
   "text": "They are scooters.",
-  "id": "u210"
- },
- {
-  "voice": "narrator",
-  "text": "Now she points at the board games. They are far away, on the top shelf.",
-  "id": "u211"
- },
- {
-  "voice": "girl",
-  "text": "What are those?",
-  "id": "u212"
+  "id": "u315"
  },
  {
   "voice": "boy",
-  "text": "They are board games.",
-  "id": "u213"
- },
- {
-  "voice": "narrator",
-  "text": "In the park, the boy points at the kites. They are far away, in the sky.",
-  "id": "u214"
- },
- {
-  "voice": "boy",
-  "text": "What are those?",
-  "id": "u215"
- },
- {
-  "voice": "girl",
-  "text": "They are kites.",
-  "id": "u216"
- },
- {
-  "voice": "narrator",
-  "text": "You can say: They are… These are… Those are… Now tap and listen!",
-  "id": "u217"
- },
- {
-  "voice": "narrator",
-  "text": "What are these?",
-  "id": "u218"
- },
- {
-  "voice": "kim",
-  "text": "They are puzzles.",
-  "id": "u219"
- },
- {
-  "voice": "narrator",
-  "text": "What are those?",
-  "id": "u220"
- },
- {
-  "voice": "kim",
-  "text": "They are pinwheels.",
-  "id": "u221"
- },
- {
-  "voice": "kim",
-  "text": "These are building blocks.",
-  "id": "u222"
- },
- {
-  "voice": "kim",
-  "text": "Those are skateboards.",
-  "id": "u223"
- },
- {
-  "voice": "boy",
-  "text": "They are kites.",
-  "id": "u224"
- },
- {
-  "voice": "boy",
-  "text": "They are balloons.",
-  "id": "u225"
- },
- {
-  "voice": "boy",
-  "text": "They are building blocks.",
-  "id": "u226"
- },
- {
-  "voice": "boy",
-  "text": "They are pinwheels.",
-  "id": "u227"
- },
- {
-  "voice": "kim",
-  "text": "Look at the picture. I ask: What are these? What are those? You answer: They are…",
-  "id": "u228"
- },
- {
-  "voice": "kim",
-  "text": "Look again! Near: these. Far away: those.",
-  "id": "u229"
- },
- {
-  "voice": "kim",
-  "text": "What are these?",
-  "id": "u230"
- },
- {
-  "voice": "kim",
-  "text": "Full sentence, please! They are… One kite, two kites!",
-  "id": "u231"
- },
- {
-  "voice": "narrator",
-  "text": "They are pinwheels.",
-  "id": "u232"
- },
- {
-  "voice": "narrator",
-  "text": "They are puzzles.",
-  "id": "u233"
- },
- {
-  "voice": "narrator",
-  "text": "They are building blocks.",
-  "id": "u234"
- },
- {
-  "voice": "kim",
-  "text": "What are those?",
-  "id": "u235"
- },
- {
-  "voice": "narrator",
-  "text": "They are kites.",
-  "id": "u236"
- },
- {
-  "voice": "narrator",
   "text": "They are skateboards.",
-  "id": "u237"
+  "id": "u316"
+ },
+ {
+  "voice": "girl",
+  "text": "Are these pinwheels?",
+  "id": "u317"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Read the question and the answer. Tap the word that fits the gap!",
+  "id": "u318"
  },
  {
   "voice": "narrator",
-  "text": "They are balloons.",
-  "id": "u238"
+  "text": "Are those kites? No, they aren't. They are pinwheels.",
+  "id": "u319"
+ },
+ {
+  "voice": "narrator",
+  "text": "What are these? They are board games.",
+  "id": "u320"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are those scooters? Yes, they are!",
+  "id": "u321"
  }
 ]
