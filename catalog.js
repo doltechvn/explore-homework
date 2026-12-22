@@ -30,7 +30,7 @@
           { id: "C2", title: "Read and write: pets", skills: ["R", "W"], file: "lessons/c2.js", ready: true, cover: "assets/c2/img/shop.webp", bg: "assets/c1/img/bg-room2.webp" },
           { id: "C3", title: "Old MacDonald's farm", skills: ["L", "S"], file: "lessons/c3.js", ready: true, cover: "assets/c3/img/farm.webp", bg: "assets/c3/img/farm.webp" },
           { id: "C4", title: "Read and write: farm animals", skills: ["R", "W"], file: "lessons/c4.js", ready: true, cover: "assets/c4/img/st-pond.webp", bg: "assets/c3/img/farm.webp" },
-          { id: "C5", title: "From farm to home", skills: ["L", "S", "R", "W"], file: "lessons/c5.js", review: true }
+          { id: "C5", title: "From farm to home", skills: ["L", "S", "R", "W"], file: "lessons/c5.js", review: true, ready: true, cover: "assets/c5/img/title.webp", bg: "assets/c3/img/farm.webp" }
         ]
       },
       { id: "D", title: "Unit D", badge: "📦" },

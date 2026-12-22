@@ -1085,7 +1085,8 @@
     const total = all.length;
     /* bar: icons of the words heard (empty dots for the rest), ≤ 6 per row; tap → every word */
     const cols = total <= 6 ? total : Math.ceil(total / 2);
-    const slots = h("div", { class: "st-slots", style: `--cols:${Math.min(6, cols)};--all:${total}` });
+    /* landscape: every word in one row — more than 14 (C5: 20 animals) → two rows, or the bar runs into ✕ */
+    const slots = h("div", { class: "st-slots", style: `--cols:${Math.min(6, cols)};--all:${total > 14 ? Math.ceil(total / 2) : total}` });
     const slotOf = {};
     all.forEach((w) => { const s = h("span", { class: "st-slot", title: L.words[w].label }); slotOf[w] = s; slots.append(s); });
     const count = h("small", { class: "st-count" });
