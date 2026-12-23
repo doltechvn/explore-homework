@@ -15,6 +15,7 @@
   const cart = (id, name) => ({ id, img: "assets/unit-i/cart-" + id + ".webp", name });
   const pet = (id, name) => ({ id, img: "assets/unit-f/pet-" + id + ".webp", name });
   const costume = (id, name) => ({ id, img: "assets/unit-h/costume-" + id + ".webp", name });
+  const farm = (id, name) => ({ id, img: "assets/unit-c/farm-" + id + ".webp", name });   /* Unit C: farm things for My Farm (no animals) */
   const monster = (id, name) => ({ id, img: "assets/unit-g/monster-" + id + ".webp", name });   /* Unit G: friendly monster guests, each shows a look / body word (unit language: no "beautiful" for it, numbers only a / two) */
   window.CATALOG = {
     splash: { bg: "assets/unit-i/bg-unit.webp" },
@@ -22,15 +23,29 @@
       { id: "A", title: "At school", badge: "🎒" },
       { id: "B", title: "Unit B", badge: "📦" },
       {
-        /* Unit C (C1 built 2026-12-16 on branch unit-c; map explore-unit-c/MAP-UNIT-C.md). Rewards "My Farm" (farm things, not animals) come later. */
-        id: "C", title: "At the farm", nick: "The farm", badge: "🐄", ready: true,
-        cover: "assets/c1/img/scene-room-pets.webp", bg: "assets/c1/img/bg-room2.webp",
+        /* Unit C (C1–C5 built 2026-12-16…22 on branch unit-c; map explore-unit-c/MAP-UNIT-C.md). Rewards "My Farm": farm THINGS, not animals
+         * (Unit F Pet Park has lamb, duckling, chick, mouse) — Image Pipeline 12-22 (tools/image-jobs-c.json): street / logo / 20 farm things;
+         * bg-unit / bg-c2…c5 from the slides (people-free; bg-c1 = the C1 pet room). */
+        id: "C", title: "At the farm", nick: "My Farm", badge: "🐄", ready: true,
+        cover: "assets/c1/img/scene-room-pets.webp", bg: "assets/unit-c/bg-unit.webp",
+        logo: { img: "assets/unit-c/logo.webp", text: "MY FARM" },
+        street: { img: "assets/unit-c/street.webp", title: "My Farm",
+          spots: [[12, 81.6], [30.7, 81.6], [50, 81.6], [69, 81.6], [88.5, 81.6]], cart: { w: 17, base: 2 } },
+        rewardPrompt: "Pick a thing for your farm!",
+        rewardButton: "ADD TO MY FARM",
+        rewardGoal: "Fill all 5 spots to get the *My Farm logo*!",
+        logoSay: "Hooray! You finished At the farm!",
         lessons: [
-          { id: "C1", title: "The pet room", skills: ["L", "S"], file: "lessons/c1.js", ready: true, cover: "assets/c1/img/scene-room-pets.webp", bg: "assets/c1/img/bg-room2.webp" },
-          { id: "C2", title: "Read and write: pets", skills: ["R", "W"], file: "lessons/c2.js", ready: true, cover: "assets/c2/img/shop.webp", bg: "assets/c1/img/bg-room2.webp" },
-          { id: "C3", title: "Old MacDonald's farm", skills: ["L", "S"], file: "lessons/c3.js", ready: true, cover: "assets/c3/img/farm.webp", bg: "assets/c3/img/farm.webp" },
-          { id: "C4", title: "Read and write: farm animals", skills: ["R", "W"], file: "lessons/c4.js", ready: true, cover: "assets/c4/img/st-pond.webp", bg: "assets/c3/img/farm.webp" },
-          { id: "C5", title: "From farm to home", skills: ["L", "S", "R", "W"], file: "lessons/c5.js", review: true, ready: true, cover: "assets/c5/img/title.webp", bg: "assets/c3/img/farm.webp" }
+          { id: "C1", title: "The pet room", skills: ["L", "S"], file: "lessons/c1.js", ready: true, cover: "assets/c1/img/scene-room-pets.webp", bg: "assets/c1/img/bg-room2.webp",
+            rewards: [farm("barn", "Red barn"), farm("windmill", "Windmill"), farm("tractor", "Tractor"), farm("haystack", "Haystack")] },
+          { id: "C2", title: "Read and write: pets", skills: ["R", "W"], file: "lessons/c2.js", ready: true, cover: "assets/c2/img/shop.webp", bg: "assets/unit-c/bg-c2.webp",
+            rewards: [farm("scarecrow", "Scarecrow"), farm("pond", "Pond"), farm("beehive", "Beehive"), farm("appletree", "Apple tree")] },
+          { id: "C3", title: "Old MacDonald's farm", skills: ["L", "S"], file: "lessons/c3.js", ready: true, cover: "assets/c3/img/farm.webp", bg: "assets/unit-c/bg-c3.webp",
+            rewards: [farm("well", "Water well"), farm("wheelbarrow", "Wheelbarrow"), farm("truck", "Farm truck"), farm("pumpkins", "Pumpkins")] },
+          { id: "C4", title: "Read and write: farm animals", skills: ["R", "W"], file: "lessons/c4.js", ready: true, cover: "assets/c4/img/st-pond.webp", bg: "assets/unit-c/bg-c4.webp",
+            rewards: [farm("birdhouse", "Birdhouse"), farm("sunflowers", "Sunflowers"), farm("wateringcan", "Watering can"), farm("gate", "Farm gate")] },
+          { id: "C5", title: "From farm to home", skills: ["L", "S", "R", "W"], file: "lessons/c5.js", review: true, ready: true, cover: "assets/c5/img/title.webp", bg: "assets/unit-c/bg-c5.webp",
+            rewards: [farm("strawberries", "Strawberries"), farm("veggies", "Vegetable bed"), farm("picnic", "Picnic table"), farm("balloon", "Hot-air balloon")] }
         ]
       },
       { id: "D", title: "Unit D", badge: "📦" },
