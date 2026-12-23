@@ -5,7 +5,7 @@
  *   Ex10 Choose the correct question & answer · Ex11 Ask and answer.
  * Pictures (assets/b5/img):
  *   item-<w> the 16 toys of the L5 slides · item-wc-<w> the word on the class card · box-* the handout Ex6 boxes with their toys ·
- *   scene-mess (slide 24) / scene-tidy · g-this / g-these / g-that / g-those slides 26–29 (explore-unit-b/scripts/build_b5.py) ·
+ *   scene-mess (slide 24 blurred, 7 big toys: explore-unit-b/scripts/scene_mess_b1.py, Thanh 12-23) / scene-tidy · g-this / g-these / g-that / g-those slides 26–29 (explore-unit-b/scripts/build_b5.py) ·
  *   nf-<form>-<w> / nt-<form>-<w>: 36 whole drawn scenes (Image Pipeline, tools/image-jobs-b5.json, Thanh 12-22 "vẽ lại, vẽ kiểu scene"):
  *   the L5 boy points at the toy(s) right next to him = this / these, or far away at the back of the room / park = that / those.
  *   nf-* = Grammar (also the speaking board), nt-* = Let's Talk.
