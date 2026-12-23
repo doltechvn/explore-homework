@@ -1443,8 +1443,9 @@
     const yes = it.short.startsWith("Yes"), aux = auxOf(it);
     const norm = alts.map((t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z' ]/g, " ") + " ");
     const yn = (t) => (yes ? /\b(yes|yeah|yep)\b/ : /\b(no|nope)\b/).test(t);
-    const tail = (t) => yes ? new RegExp("\\b" + it.s + " " + aux + "\\b").test(t)   /* "Yes, she's" is the STS Insights error → not accepted */ && !new RegExp(aux + "n'?t|" + aux + " not").test(t)
-                            : new RegExp("\\b" + it.s + " (" + aux + "n'?t|" + aux + " not|" + aux + "nt)\\b|\\b" + aux + "n'?t\\b").test(t);
+    const sx = it.s === "they" ? "(they|there)" : it.s;   /* B5: speech recognition writes "they are" as "there are" (BE_RX takes it too) */
+    const tail = (t) => yes ? new RegExp("\\b" + sx + " " + aux + "\\b").test(t)   /* "Yes, she's" is the STS Insights error → not accepted */ && !new RegExp(aux + "n'?t|" + aux + " not").test(t)
+                            : new RegExp("\\b" + sx + " (" + aux + "n'?t|" + aux + " not|" + aux + "nt)\\b|\\b" + aux + "n'?t\\b").test(t);
     const notS = (t) => sNot && !yes && aux === "is" && new RegExp("\\b(" + it.s + " ?'?s|" + it.s + "s" + (it.s === "he" ? "|his" : "") + ") not\\b").test(t);
     if (norm.some((t) => yn(t) && (tail(t) || notS(t)))) return "ok";
     if (norm.some(yn)) return "short";

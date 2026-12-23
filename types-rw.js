@@ -44,7 +44,7 @@
    */
   TYPES.choose = function (step, run) {
     const LIS = step.skill === "L";
-    const P = X.practice(step, { cls: "px-choose" });
+    const P = X.practice(step, { cls: "px-choose" + (step.side ? " px-side" : "") });   /* side (B5, opt-in): wide screens put a picture prompt left, the word answers right */
     const items = step.keepOrder ? step.items.slice() : shuffle(step.items); const res = []; let r = 0, answered = false;
     P.aa(step.instruction || step.intro);
     const intro = P.intro(step.intro);

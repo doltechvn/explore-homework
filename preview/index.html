@@ -429,6 +429,14 @@ button.px-card:active{transform:translateY(2px)}
   .px-sheet .px-btn{max-width:520px;align-self:center}
   .px-sheet-in{max-width:560px}
 }
+/* choose + step.side (B5, opt-in): on wide screens (laptop 1280×720, 1366×640, Mac) a picture + word answers sit side by side,
+   so the picture gets the whole height instead of ~150 px above four stacked buttons (iPad landscape too) */
+@media (orientation:landscape) and (min-height:521px) and (min-aspect-ratio:13/10){
+  .px-side .px-main[data-lay="list"]:has(> .px-head.grow){flex-direction:row;align-items:center;justify-content:center;gap:calc(44 * var(--u));padding-top:0}
+  .px-side .px-main[data-lay="list"] > .px-head.grow{flex:0 1 auto;width:min(calc(58 * var(--vw)),calc(100 * var(--vh) * 1.05));height:100%;justify-content:center}
+  .px-side .px-main[data-lay="list"] .px-pic{--pmax:calc(62 * var(--vh));min-height:0}
+  .px-side .px-main[data-lay="list"] > .px-opts.list{flex:0 1 auto;width:min(calc(32 * var(--vw)),440px);align-self:center}
+}
 /* upright tablets: short exercises sit in the middle of the tall screen */
 @media (orientation:portrait) and (min-width:700px){
   body.v3{--u:clamp(.62px, min(calc(100 * var(--vw)) / 560, calc(100 * var(--vh)) / 760), 1.6px)}

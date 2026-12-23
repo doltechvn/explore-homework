@@ -30,7 +30,7 @@
           { id: "B2", title: "Read and write: toy friends", skills: ["R", "W"], file: "lessons/b2.js", ready: true, cover: "assets/b2/img/scene-isthis-2.webp", bg: "assets/b2/img/scene-isthat-2.webp" },
           { id: "B3", title: "These and those", skills: ["L", "S"], file: "lessons/b3.js", ready: true, cover: "assets/b3/img/scene-toys.webp", bg: "assets/b3/img/scene-these.webp" },
           { id: "B4", title: "Read and write: indoor & outdoor fun", skills: ["R", "W"], file: "lessons/b4.js", ready: true, cover: "assets/b4/img/g-room-yes.webp", bg: "assets/b4/img/g-park-yes.webp" },
-          { id: "B5", title: "Tidy-up time: revision", skills: ["L", "S", "R", "W"], file: "lessons/b5.js", review: true }
+          { id: "B5", title: "Tidy-up time: revision", skills: ["L", "S", "R", "W"], file: "lessons/b5.js", review: true, ready: true, cover: "assets/b5/img/scene-tidy.webp", bg: "assets/b5/img/scene-mess.webp" }
         ]
       },
       { id: "C", title: "At the farm", nick: "The farm", badge: "🐄" },
