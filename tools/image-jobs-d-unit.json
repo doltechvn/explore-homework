@@ -1,0 +1,324 @@
+{
+ "unit": "D",
+ "note": "Unit D unit background, 20 reward plants, the street (My Garden) and the logo — run with tools/image-pipeline.js (decision: Thanh 2026-12-07 'Duyệt, chạy', theme A My Garden). bg-d2…bg-d5 come from the slides (L2 s7 fridge, L4 s65 vegetable barn, L4 s43 field crop, L5 s7 stall crop); bg-d1 = d1 bg-shop. QA 12-07 (Thanh 'Duyệt, sửa luôn'): giant pumpkin → tulip; pomegranate redrawn with a split fruit (it read as an apple tree).",
+ "style": {
+  "obj": "Style: soft children's-book watercolour with fine brown ink outlines, gentle paper texture and warm soft light — the painting style of the reference pictures. ONE subject only, centred, the whole subject visible with a clear white margin on every side, filling about 80% of the picture height, on a pure flat white background (#FFFFFF). Apart from the subject's own small soil mound: no ground shadow, no floor, no grass, no scenery. No people, no human faces, no hands, no animals. No text, letters, numbers, logos or watermark anywhere.",
+  "bg": "Style: soft children's-book watercolour with fine brown ink outlines, warm morning light and gentle paper texture — the same painting style as the reference pictures. A wide scene at eye level, calm and tidy with soft details; keep the middle of the picture fairly open and uncluttered (buttons will sit on top of it). Absolutely NO people, NO children, NO animals, NO faces. NO text, letters, numbers or logos anywhere: every sign, banner, label and price tag is blank."
+ },
+ "check": {
+  "obj": [
+   "There is no person, human face, hand or animal anywhere.",
+   "There is no text, letter, number or logo anywhere.",
+   "It is a soft watercolour illustration with ink outlines, like a children's book.",
+   "The background is plain flat white with no scenery (a small soil mound under the subject is fine), and nothing touches the edges of the picture (the whole subject is inside the frame with a margin)."
+  ],
+  "bg": [
+   "There is no person, child, animal or face anywhere (look carefully at the edges, the stalls and the background).",
+   "There is no readable text, letter, number or logo anywhere (blank signs are fine).",
+   "It is a soft watercolour illustration with ink outlines, like a children's book.",
+   "The middle of the picture is fairly open, not crowded."
+  ]
+ },
+ "items": [
+  {
+   "id": "bg-unit",
+   "kind": "bg",
+   "aspect": "16:9",
+   "size": "2K",
+   "refs": [
+    "d-stall",
+    "d-market"
+   ],
+   "prompt": "A sunny little open-air market street in the morning, seen from the middle of the street. On both sides, wooden market stalls with striped awnings (red-and-white, green-and-white) and crates and baskets full of colourful fruit and vegetables. At the far end of the street, a small vegetable garden behind a low white picket fence with tall sunflowers. A wide, empty cobblestone path runs through the middle and across the front of the picture.",
+   "shows": "a market street with fruit and vegetable stalls and a little garden at the end, no people"
+  },
+  {
+   "id": "street",
+   "kind": "bg",
+   "aspect": "21:9",
+   "size": "2K",
+   "refs": [
+    "st-street",
+    "d-beds"
+   ],
+   "prompt": "A very wide, straight-on view of a sunny little vegetable garden: a low white picket fence and round green bushes along the back, a small wooden garden shed and a green watering can near one edge, two tall sunflowers at the back, soft blue sky. Soft green grass covers the lower part of the picture. On the grass, FIVE empty round patches of dark, freshly dug brown soil, each with a thin ring of small pale stones around it, in ONE straight row, evenly spaced across the whole width, all the same size, with nothing growing on them. Layout like the first reference (five evenly spaced round spots along the front); the soil looks like the second reference.",
+   "shows": "a wide garden lawn with five empty round soil patches in one row, no people and no animals",
+   "extraCheck": [
+    "There are exactly five round soil patches in one row, evenly spaced, and nothing grows on them."
+   ]
+  },
+  {
+   "id": "logo",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "st-logo",
+    "d-veg"
+   ],
+   "prompt": "A round badge emblem in the same design as the first reference: a thick leafy-green (#5FA05A) outer ring, a cream inner circle, and a BLANK cream ribbon banner across the lower part of the badge (the ribbon is empty — no words). In the centre above the ribbon: a little green sprout with two round leaves growing from a small mound of brown soil, a small red watering can tilted beside it with a few blue water drops, and a small smiling yellow sun above, painted in watercolour like the second reference.",
+   "shows": "a round green badge with a sprout and a watering can in the middle and an empty ribbon"
+  },
+  {
+   "id": "plant-strawberry",
+   "kind": "obj",
+   "refs": [
+    "d-fruit",
+    "st-item"
+   ],
+   "prompt": "A small strawberry plant with green toothed leaves, two little white flowers and four bright red ripe strawberries hanging down. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "strawberry plant with red strawberries, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: strawberry plant with red strawberries; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-cherry",
+   "kind": "obj",
+   "refs": [
+    "d-fruit",
+    "st-item"
+   ],
+   "prompt": "A small young cherry tree (a thin brown trunk, about as tall as a child) with green leaves and four pairs of shiny dark-red cherries on long stems. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "small cherry tree with red cherries, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: small cherry tree with red cherries; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-blueberry",
+   "kind": "obj",
+   "refs": [
+    "d-fruit",
+    "st-item"
+   ],
+   "prompt": "A small round blueberry bush with green leaves and many small clusters of round dusty-blue blueberries. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "blueberry bush with blue berries, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: blueberry bush with blue berries; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-peach",
+   "kind": "obj",
+   "refs": [
+    "d-fruit",
+    "st-item"
+   ],
+   "prompt": "A small young peach tree with a thin brown trunk, long narrow green leaves and four round fuzzy pink-and-orange peaches. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "small peach tree with peaches, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: small peach tree with peaches; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-plum",
+   "kind": "obj",
+   "refs": [
+    "d-fruit",
+    "st-item"
+   ],
+   "prompt": "A small young plum tree with a thin brown trunk, green leaves and five round shiny dark-purple plums. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "small plum tree with purple plums, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: small plum tree with purple plums; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-raspberry",
+   "kind": "obj",
+   "refs": [
+    "d-fruit",
+    "st-item"
+   ],
+   "prompt": "A small raspberry bush: thin green canes with toothed leaves and many small bumpy pinkish-red raspberries. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "raspberry bush with red raspberries, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: raspberry bush with red raspberries; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-avocado",
+   "kind": "obj",
+   "refs": [
+    "d-fruit",
+    "st-item"
+   ],
+   "prompt": "A small young avocado tree with a thin brown trunk, big glossy dark-green leaves and three pear-shaped dark-green avocados hanging down. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "small avocado tree with green avocados, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: small avocado tree with green avocados; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-papaya",
+   "kind": "obj",
+   "refs": [
+    "d-fruit",
+    "st-item"
+   ],
+   "prompt": "A small young papaya tree: one straight thin grey-green trunk with a crown of big hand-shaped leaves on top, and a cluster of four oval green-and-yellow papayas growing on the trunk just under the leaves. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "small papaya tree with papayas on the trunk, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: small papaya tree with papayas on the trunk; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-pumpkin",
+   "kind": "obj",
+   "refs": [
+    "d-veg",
+    "st-item"
+   ],
+   "prompt": "One big round orange pumpkin lying on the soil, with a short stem, a curly green vine, three big green leaves and one yellow flower. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "one orange pumpkin with its vine and leaves, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: one orange pumpkin with its vine and leaves; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-broccoli",
+   "kind": "obj",
+   "refs": [
+    "d-veg",
+    "st-item"
+   ],
+   "prompt": "A broccoli plant: big blue-green leaves around one big green broccoli head in the middle. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "broccoli plant with a green head, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: broccoli plant with a green head; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-cabbage",
+   "kind": "obj",
+   "refs": [
+    "d-veg",
+    "st-item"
+   ],
+   "prompt": "One big round green cabbage with wide curling outer leaves. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "one green cabbage, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: one green cabbage; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-cucumber",
+   "kind": "obj",
+   "refs": [
+    "d-veg",
+    "st-item"
+   ],
+   "prompt": "A small cucumber plant climbing a short wooden stick, with big green leaves, two small yellow flowers and three long green cucumbers hanging down. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "cucumber plant with long green cucumbers, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: cucumber plant with long green cucumbers; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-pepper",
+   "kind": "obj",
+   "refs": [
+    "d-veg",
+    "st-item"
+   ],
+   "prompt": "A small bell-pepper plant with green leaves and three shiny bell peppers hanging: one red, one yellow and one green. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "pepper plant with red, yellow and green bell peppers, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: pepper plant with red, yellow and green bell peppers; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-lettuce",
+   "kind": "obj",
+   "refs": [
+    "d-veg",
+    "st-item"
+   ],
+   "prompt": "One big frilly light-green lettuce head with ruffled leaves. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "one green lettuce, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: one green lettuce; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-aubergine",
+   "kind": "obj",
+   "refs": [
+    "d-veg",
+    "st-item"
+   ],
+   "prompt": "A small aubergine (eggplant) plant with green leaves, two small purple flowers and three long glossy dark-purple aubergines hanging down. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "aubergine plant with purple aubergines, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: aubergine plant with purple aubergines; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-radish",
+   "kind": "obj",
+   "refs": [
+    "d-veg",
+    "st-item"
+   ],
+   "prompt": "Three round red radishes growing side by side: their round red tops show above the soil and leafy green tops stand up from each one. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "three red radishes with green leaves, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: three red radishes with green leaves; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-sunflower",
+   "kind": "obj",
+   "refs": [
+    "d-veg",
+    "st-item"
+   ],
+   "prompt": "One tall sunflower: a big bright-yellow flower head with a brown seed centre, a strong green stem and big green leaves. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "one tall sunflower, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: one tall sunflower; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-dragonfruit",
+   "kind": "obj",
+   "refs": [
+    "d-fruit",
+    "st-item"
+   ],
+   "prompt": "A dragon fruit cactus plant: long green three-sided cactus stems climbing a short wooden post, with two bright pink dragon fruits with green-tipped scales. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "dragon fruit cactus with pink dragon fruits, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same vegetable) and it is clearly: dragon fruit cactus with pink dragon fruits; the whole plant and its soil mound are visible."
+   ]
+  },
+  {
+   "id": "plant-pomegranate",
+   "kind": "obj",
+   "refs": [
+    "d-fruit",
+    "st-item"
+   ],
+   "prompt": "A small young pomegranate tree with a thin brown trunk and small narrow green leaves. Two big round red pomegranates hang from it, each with a BIG, clear, pointed star-shaped crown on top. A third pomegranate lies on the soil, split open in half, showing many shiny ruby-red seeds packed inside — so it can never be mistaken for an apple. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "small pomegranate tree with red pomegranates with crowns, one split open showing red seeds, the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same plant) and it is clearly: small pomegranate tree with red pomegranates with crowns, one split open showing red seeds; the whole plant and its soil mound are visible.",
+    "It does not look like an apple tree: the crowns on the fruit are big and clear and one fruit is open showing red seeds."
+   ]
+  },
+  {
+   "id": "plant-tulip",
+   "kind": "obj",
+   "refs": [
+    "d-veg",
+    "st-item"
+   ],
+   "prompt": "A small clump of three tulips: tall straight green stems, long smooth pointed leaves and three cup-shaped tulip flowers — one red, one pink and one yellow. It grows out of a small round mound of brown soil (only the little mound, no other ground), front three-quarter view.",
+   "shows": "three tulips (red, pink and yellow), the whole plant with its small soil mound",
+   "extraCheck": [
+    "There is exactly one plant (or one group of the same plant) and it is clearly: three tulips (red, pink and yellow); the whole plant and its soil mound are visible."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "unit": "D",
+ "note": "Unit D · D2 'Peek in the lunch box' (Is there…? / Are there any…?): 8 NEW lunch boxes in the watercolour style of the class Ex6 pictures (ref: Ex6 lunch box with an orange) + 1 empty wicker basket for the 'a or an?' trays (D1 basket sticker style). Thanh approved 2026-12-04 ('Duyệt cả').",
+ "style": {
+  "box": "Style: EXACTLY the same illustration style as reference picture 1 (the open lunch box with an orange): soft warm watercolour wash with sketchy brown pencil hatching and ink outlines, a golden-yellow watercolour glow behind the box fading to a pure white background at the edges, children's picture-book look. The lunch box is the SAME light-brown box as in reference picture 1: same shape, open hinged lid standing up at the back, same three-quarter view from above, centred. ",
+  "basket": "Style: EXACTLY the same sticker illustration style as the reference basket pictures: soft watercolour with fine brown ink outlines, the same light-brown woven wicker basket with a twisted rope rim, one tall twisted rope handle and a pale peach ribbon bow tied on the upper left of the handle, front view, centred, filling about 85% of the picture height, on a pure flat white background (#FFFFFF), no ground shadow, no table. ",
+  "obj": "The whole object is visible with a white margin on every side. No people, no faces, no hands, no animals. No text, letters, numbers, labels or logos anywhere.",
+  "bg": ""
+ },
+ "check": {
+  "obj": [
+   "There is no person, face, hand or animal.",
+   "There is no text, letter, number or logo anywhere.",
+   "The whole object is inside the frame with a white margin."
+  ],
+  "bg": [],
+  "box": [
+   "It is a soft watercolour and pencil illustration like a children's picture book, in the style of reference picture 1.",
+   "The lunch box looks like the one in reference picture 1 (light brown, open hinged lid)."
+  ],
+  "basket": [
+   "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow.",
+   "The background is plain flat white."
+  ]
+ },
+ "items": [
+  {
+   "id": "lb-apple-banana",
+   "kind": "box",
+   "aspect": "16:9",
+   "size": "1K",
+   "refs": [
+    "ex-box-orange",
+    "f-apple",
+    "f-banana",
+    "ex-monkey"
+   ],
+   "prompt": "The open lunch box from reference picture 1 with ONE red apple and ONE yellow banana inside it, side by side, both easy to see. Nothing else in the box.",
+   "shows": "an open lunch box with one red apple and one yellow banana",
+   "extraCheck": [
+    "There is EXACTLY ONE apple and EXACTLY ONE banana in the box — count carefully.",
+    "There is no other fruit or food.",
+    "The apple is clearly red and round with a stem; the banana is clearly yellow and curved."
+   ]
+  },
+  {
+   "id": "lb-grapes",
+   "kind": "box",
+   "aspect": "16:9",
+   "size": "1K",
+   "refs": [
+    "ex-box-orange",
+    "ex-grapes-table"
+   ],
+   "prompt": "The open lunch box from reference picture 1, full of purple grapes: three big bunches of purple grapes filling the box, lots of grapes. Painted like the grapes in reference picture 2. Nothing else in the box.",
+   "shows": "an open lunch box full of purple grapes",
+   "extraCheck": [
+    "The box is full of purple grapes (lots of grapes).",
+    "There is no other fruit or food."
+   ]
+  },
+  {
+   "id": "lb-kiwis",
+   "kind": "box",
+   "aspect": "16:9",
+   "size": "1K",
+   "refs": [
+    "ex-box-orange",
+    "ex-kiwis-basket"
+   ],
+   "prompt": "The open lunch box from reference picture 1 with EXACTLY THREE whole brown fuzzy kiwis inside, lying next to each other, painted like the kiwis in reference picture 2. Whole kiwis only, not cut. Nothing else in the box.",
+   "shows": "an open lunch box with three whole brown kiwis",
+   "extraCheck": [
+    "There are EXACTLY THREE kiwis — count carefully.",
+    "The kiwis are whole, brown and fuzzy (not cut, not green inside).",
+    "There is no other fruit or food."
+   ]
+  },
+  {
+   "id": "lb-pear",
+   "kind": "box",
+   "aspect": "16:9",
+   "size": "1K",
+   "refs": [
+    "ex-box-orange",
+    "ex-pears-chair"
+   ],
+   "prompt": "The open lunch box from reference picture 1 with ONE green pear inside, lying on its side, painted like the pears in reference picture 2. Only one pear, nothing else in the box.",
+   "shows": "an open lunch box with one green pear",
+   "extraCheck": [
+    "There is EXACTLY ONE pear — count carefully.",
+    "It is clearly a green pear (pear shape, not an apple).",
+    "There is no other fruit or food."
+   ]
+  },
+  {
+   "id": "lb-orange-bananas",
+   "kind": "box",
+   "aspect": "16:9",
+   "size": "1K",
+   "refs": [
+    "ex-box-orange",
+    "f-banana"
+   ],
+   "prompt": "The open lunch box from reference picture 1 with ONE orange (painted like the orange in reference picture 1) and THREE separate yellow bananas lying next to it. Nothing else in the box.",
+   "shows": "an open lunch box with one orange and three bananas",
+   "extraCheck": [
+    "There is EXACTLY ONE orange and EXACTLY THREE bananas — count carefully.",
+    "There is no other fruit or food."
+   ]
+  },
+  {
+   "id": "lb-sandwich",
+   "kind": "box",
+   "aspect": "16:9",
+   "size": "1K",
+   "refs": [
+    "ex-box-orange"
+   ],
+   "prompt": "The open lunch box from reference picture 1 with ONE sandwich inside (two triangles of white bread with lettuce, cheese and tomato). There is NO fruit at all.",
+   "shows": "an open lunch box with a sandwich and no fruit",
+   "extraCheck": [
+    "There is a sandwich in the box.",
+    "There is NO fruit at all (no apple, banana, orange, grapes or other fruit)."
+   ]
+  },
+  {
+   "id": "lb-mangoes",
+   "kind": "box",
+   "aspect": "16:9",
+   "size": "1K",
+   "refs": [
+    "ex-box-orange",
+    "ex-mangoes-bag"
+   ],
+   "prompt": "The open lunch box from reference picture 1 with EXACTLY THREE whole yellow mangoes inside, lying next to each other, painted like the mangoes in reference picture 2. Nothing else in the box.",
+   "shows": "an open lunch box with three yellow mangoes",
+   "extraCheck": [
+    "There are EXACTLY THREE mangoes — count carefully.",
+    "They look like mangoes (yellow, oval, slightly curved), not lemons or oranges.",
+    "There is no other fruit or food."
+   ]
+  },
+  {
+   "id": "lb-watermelon-apple",
+   "kind": "box",
+   "aspect": "16:9",
+   "size": "1K",
+   "refs": [
+    "ex-box-orange",
+    "ex-watermelon-table",
+    "f-apple"
+   ],
+   "prompt": "The open lunch box from reference picture 1 with ONE red triangle slice of watermelon (green rind, red flesh, black seeds) and ONE red apple next to it. Nothing else in the box.",
+   "shows": "an open lunch box with one watermelon slice and one red apple",
+   "extraCheck": [
+    "There is EXACTLY ONE watermelon slice and EXACTLY ONE apple — count carefully.",
+    "There is no other fruit or food."
+   ]
+  },
+  {
+   "id": "tray-basket",
+   "kind": "basket",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-orange-lots"
+   ],
+   "prompt": "The basket is EMPTY: nothing inside, no fruit at all.",
+   "shows": "an empty wicker basket",
+   "extraCheck": [
+    "The basket is EMPTY — no fruit or anything inside."
+   ]
+  }
+ ]
+}

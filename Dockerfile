@@ -1,5 +1,5 @@
 # EXPLORE Homework — static site served by nginx. Dokploy: Build type = Dockerfile, port 80.
-FROM nginx:1.27-alpine
+FROM nginx:1.30-alpine
 COPY deploy/nginx.conf /etc/nginx/conf.d/default.conf
 WORKDIR /usr/share/nginx/html
 RUN rm -f index.html 50x.html

@@ -332,7 +332,8 @@
   };
 
   /* ======================= SORT (P8: three trays, one item at a time) =======================
-   * step: { trays: [{ id, label, start: wordId, say }], items: [wordIds], showWords, nameAfter: true → tray names appear only at the end }
+   * step: { trays: [{ id, label, start: wordId, say }], items: [wordIds], showWords, nameAfter: true → tray names appear only at the end,
+   *         wordOnly: true (D5) → a reading sort: the card shows the word, the picture only after the right tray }
    * The item is big in the middle; tap the tray it belongs to (word.group). The trays show their first item and "?" until named.
    */
   TYPES.sort = function (step, run) {
@@ -342,7 +343,8 @@
     const pic = h("img", { alt: "" });
     const wordEl = h("span", { class: "px-read" });
     const spk = P.speaker("xs", () => (step.skill === "L" || answered ? Audio_.word(items[r]) : instr(step)()), "Listen");
-    const card = h("div", { class: "px-obj sortpic" }, pic);
+    const big = h("span", { class: "px-bigword" });
+    const card = h("div", { class: "px-obj sortpic" + (step.wordOnly ? " wordonly" : "") }, step.wordOnly ? big : pic);
     const left = h("div", { class: "px-left" });
     const trayEls = {};
     const traysEl = h("div", { class: "px-trays" + (step.trays.length === 4 ? " n4" : "") });   /* 4 trays (F2 man / woman / boy / girl): one row, 2 × 2 on a narrow phone */
@@ -363,7 +365,9 @@
       if (r >= items.length) return end();
       P.progress(r, items.length); answered = false; wrong = 0;
       const w = items[r];
-      pic.src = img(word(w).img); wordEl.textContent = step.bare ? word(w).label.replace(/^an? /, "") : word(w).label;   /* step.bare: the word without a / an (B2 "A or an?") */
+      const lbl = step.bare ? word(w).label.replace(/^an? /, "") : word(w).label;   /* step.bare: the word without a / an (B2 "A or an?") */
+      pic.src = img(word(w).img); wordEl.textContent = lbl;
+      if (step.wordOnly) { big.textContent = lbl; card.replaceChildren(big); }
       card.animate([{ transform: "scale(.85)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260 });
       const more = items.length - r - 1;
       left.textContent = more ? more + " more" : "Last one!";
@@ -378,6 +382,7 @@
         if (word(w).group === id) {
           locked = true; res[r] = wrong === 0; answered = true;
           t.count++; t.n.textContent = "+" + t.count; Audio_.sfx("sticker-place");
+          if (step.wordOnly) card.replaceChildren(pic);   /* right tray: now the picture */
           t.el.classList.add("ok"); setTimeout(() => t.el.classList.remove("ok"), 900);
           await P.sheet({ ok: true, text: word(w).label, play: () => Audio_.word(w), auto: async (still) => { await sleep(200); if (still()) await Audio_.word(w); } });
           if (!X.alive(run)) return; r++; show();
@@ -428,13 +433,18 @@
       const spk = P.speaker("xs", () => (answered ? X.playSafe(() => say(cur.line)) : instr(step)()), "Listen");
       const textEl = h("div", { class: "px-ptext" });
       const gaps = [];
+      let glue = null;   /* the punctuation right after a gap stays on the gap's line (a lone "." used to wrap) */
       cur.text.split(/(\{[a-z\-|,]+\})/).forEach((part) => {
         const m = part.match(/^\{([a-z\-]+)(?:\|([a-z\-,]+))?\}$/);
         if (m) {
           const g = h("button", { class: "px-gapslot", type: "button", "aria-label": "Gap " + (gaps.length + 1) }, "");
           g.dataset.want = m[1]; g.dataset.opts = [m[1], ...(m[2] ? m[2].split(",") : [])].join(",");
-          gaps.push(g); textEl.append(g);
-        } else textEl.append(part);
+          gaps.push(g); glue = h("span", { class: "px-nowrap" }, g); textEl.append(glue);
+        } else {
+          const p = glue && part.match(/^[.,!?;:]+/);
+          if (p) { glue.append(p[0]); part = part.slice(p[0].length); }
+          glue = null; if (part) textEl.append(part);
+        }
       });
       const chips = h("div", { class: "px-bank" });
       const dots = h("div", { class: "px-dots", "aria-label": `Page ${pg + 1} of ${pages.length}` }, pages.map((x, k) => h("i", { class: k === pg ? "on" : k < pg ? "done" : "" })));

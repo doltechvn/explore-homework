@@ -1,0 +1,228 @@
+{
+ "unit": "D",
+ "note": "Unit D · D1 'Count and tell' baskets (bananas / pears / mangoes × a / some / lots) in the sticker style of the class Ex5 baskets — Thanh approved 2026-12-03 ('Duyệt cả 3'). Refs: explore-unit-d/scripts/build_unit_d_refs.py. + 2026-12-03: n-apple-1 / n-orange-1 (Count and tell 'an', Thanh 'Duyệt theo đề xuất').",
+ "style": {
+  "obj": "Style: EXACTLY the same sticker illustration style as the reference basket pictures: soft watercolour with fine brown ink outlines, the same light-brown woven wicker basket with a twisted rope rim, one tall twisted rope handle and a pale peach ribbon bow tied on the upper left of the handle. The basket is the SAME size, shape and position as in the references: front view, centred, the whole basket visible with a clear white margin on every side, filling about 85% of the picture height, on a pure flat white background (#FFFFFF). No ground shadow, no table, no scenery. No people, no faces, no hands, no animals. No text, letters, numbers, labels or logos anywhere.",
+  "bg": ""
+ },
+ "check": {
+  "obj": [
+   "There is no person, face, hand or animal.",
+   "There is no text, letter, number or logo anywhere.",
+   "It is a soft watercolour illustration with ink outlines, like a children's book sticker.",
+   "The background is plain flat white, and nothing touches the edges of the picture (the whole basket is inside the frame with a margin)."
+  ],
+  "bg": []
+ },
+ "items": [
+  {
+   "id": "b-banana-1",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "f-banana"
+   ],
+   "prompt": "A wicker fruit basket with ONE single yellow banana (not a bunch) lying on top inside the basket, the rest of the basket opening is empty. The fruit: yellow bananas, painted like the banana in the reference banana picture. Every fruit in the basket is the same kind — only bananas, nothing else.",
+   "shows": "a wicker basket with exactly one banana",
+   "extraCheck": [
+    "There is EXACTLY ONE banana in the basket — count carefully.",
+    "Only bananas are in the basket, no other fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-banana-some",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "f-banana"
+   ],
+   "prompt": "A wicker fruit basket with EXACTLY THREE separate single yellow bananas side by side inside the basket (not a bunch), easy to count. The fruit: yellow bananas, painted like the banana in the reference banana picture. Every fruit in the basket is the same kind — only bananas, nothing else.",
+   "shows": "a wicker basket with exactly three bananas",
+   "extraCheck": [
+    "There are EXACTLY THREE bananas in the basket — count carefully.",
+    "Only bananas are in the basket, no other fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-banana-lots",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "f-banana"
+   ],
+   "prompt": "A wicker fruit basket with LOTS of yellow bananas — about ten or more single bananas heaped high inside the basket, overflowing a little above the rim. The fruit: yellow bananas, painted like the banana in the reference banana picture. Every fruit in the basket is the same kind — only bananas, nothing else.",
+   "shows": "a wicker basket full of bananas",
+   "extraCheck": [
+    "There are many bananas (at least eight) in the basket.",
+    "Only bananas are in the basket, no other fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-pear-1",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "f-pear"
+   ],
+   "prompt": "A wicker fruit basket with ONE single pear sitting inside the basket, like the single apple in the first reference basket; the rest of the basket opening is empty. The fruit: green-yellow pears, painted like the pear in the reference pear picture. Every fruit in the basket is the same kind — only pears, nothing else.",
+   "shows": "a wicker basket with exactly one pear",
+   "extraCheck": [
+    "There is EXACTLY ONE pear in the basket — count carefully.",
+    "Only pears are in the basket, no other fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-pear-some",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "f-pear"
+   ],
+   "prompt": "A wicker fruit basket with EXACTLY THREE pears side by side inside the basket, like the three apples in the second reference basket, easy to count. The fruit: green-yellow pears, painted like the pear in the reference pear picture. Every fruit in the basket is the same kind — only pears, nothing else.",
+   "shows": "a wicker basket with exactly three pears",
+   "extraCheck": [
+    "There are EXACTLY THREE pears in the basket — count carefully.",
+    "Only pears are in the basket, no other fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-pear-lots",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "f-pear"
+   ],
+   "prompt": "A wicker fruit basket with LOTS of pears — about ten pears heaped inside the basket, like the many apples in the third reference basket. The fruit: green-yellow pears, painted like the pear in the reference pear picture. Every fruit in the basket is the same kind — only pears, nothing else.",
+   "shows": "a wicker basket full of pears",
+   "extraCheck": [
+    "There are many pears (at least eight) in the basket.",
+    "Only pears are in the basket, no other fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-mango-1",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "f-mango"
+   ],
+   "prompt": "A wicker fruit basket with ONE single mango sitting inside the basket, like the single apple in the first reference basket; the rest of the basket opening is empty. The fruit: ripe yellow-orange mangoes with a little red blush, painted like the mango in the reference mango picture. Every fruit in the basket is the same kind — only mangoes, nothing else.",
+   "shows": "a wicker basket with exactly one mango",
+   "extraCheck": [
+    "There is EXACTLY ONE mango in the basket — count carefully.",
+    "Only mangoes are in the basket, no other fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-mango-some",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "f-mango"
+   ],
+   "prompt": "A wicker fruit basket with EXACTLY THREE mangoes side by side inside the basket, like the three apples in the second reference basket, easy to count. The fruit: ripe yellow-orange mangoes with a little red blush, painted like the mango in the reference mango picture. Every fruit in the basket is the same kind — only mangoes, nothing else.",
+   "shows": "a wicker basket with exactly three mangoes",
+   "extraCheck": [
+    "There are EXACTLY THREE mangoes in the basket — count carefully.",
+    "Only mangoes are in the basket, no other fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "b-mango-lots",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "f-mango"
+   ],
+   "prompt": "A wicker fruit basket with LOTS of mangoes — about ten mangoes heaped inside the basket, like the many apples in the third reference basket. The fruit: ripe yellow-orange mangoes with a little red blush, painted like the mango in the reference mango picture. Every fruit in the basket is the same kind — only mangoes, nothing else.",
+   "shows": "a wicker basket full of mangoes",
+   "extraCheck": [
+    "There are many mangoes (at least eight) in the basket.",
+    "Only mangoes are in the basket, no other fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "n-apple-1",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "f-apple"
+   ],
+   "prompt": "A wicker fruit basket with ONE single apple sitting inside the basket, like the single apple in the first reference basket; the rest of the basket opening is empty. The fruit: a red apple, painted like the apple in the reference apple picture. Only one apple, nothing else.",
+   "shows": "a wicker basket with exactly one apple",
+   "extraCheck": [
+    "There is EXACTLY ONE apple in the basket — count carefully.",
+    "Only one apple is in the basket, no other fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  },
+  {
+   "id": "n-orange-1",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-apple-1",
+    "b-apple-some",
+    "b-apple-lots",
+    "f-orange"
+   ],
+   "prompt": "A wicker fruit basket with ONE single orange sitting inside the basket, like the single apple in the first reference basket; the rest of the basket opening is empty. The fruit: a round orange orange, painted like the orange in the reference orange picture. Only one orange, nothing else.",
+   "shows": "a wicker basket with exactly one orange",
+   "extraCheck": [
+    "There is EXACTLY ONE orange in the basket — count carefully.",
+    "Only one orange is in the basket, no other fruit.",
+    "The basket looks like the reference baskets: light-brown wicker, twisted rope handle, peach ribbon bow."
+   ]
+  }
+ ]
+}
