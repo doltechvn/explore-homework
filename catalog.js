@@ -16,6 +16,7 @@
   const pet = (id, name) => ({ id, img: "assets/unit-f/pet-" + id + ".webp", name });
   const costume = (id, name) => ({ id, img: "assets/unit-h/costume-" + id + ".webp", name });
   const farm = (id, name) => ({ id, img: "assets/unit-c/farm-" + id + ".webp", name });   /* Unit C: farm things for My Farm (no animals) */
+  const plant = (id, name) => ({ id, img: "assets/unit-d/plant-" + id + ".webp", name });   /* Unit D: My Garden (not unit words) */
   const monster = (id, name) => ({ id, img: "assets/unit-g/monster-" + id + ".webp", name });   /* Unit G: friendly monster guests, each shows a look / body word (unit language: no "beautiful" for it, numbers only a / two) */
   window.CATALOG = {
     splash: { bg: "assets/unit-i/bg-unit.webp" },
@@ -48,7 +49,32 @@
             rewards: [farm("strawberries", "Strawberries"), farm("veggies", "Vegetable bed"), farm("picnic", "Picnic table"), farm("balloon", "Hot-air balloon")] }
         ]
       },
-      { id: "D", title: "Unit D", badge: "📦" },
+      {
+        /* Unit D — D1 built 2026-12-03, D2 + D3 2026-12-04, D4 + D5 2026-12-06 on branch unit-d. Rewards: plants → "My Garden"
+         * (theme A, Thanh 2026-12-03; Image Pipeline 2026-12-07: bg-unit / street / logo / 20 plants drawn (QA 12-07: giant pumpkin → tulip, pomegranate redrawn, cut-out pockets removed); bg-d2…d5 from the slides, bg-d1 = d1 bg-shop).
+         * The plants are NOT unit words (lemon / lime / corn and the 18 fruit + vegetable words stay out). */
+        id: "D", title: "At the market", nick: "Garden", badge: "🌻", ready: true,
+        cover: "assets/d1/img/scene-market.webp", bg: "assets/unit-d/bg-unit.webp",
+        logo: { img: "assets/unit-d/logo.webp", text: "MY GARDEN" },
+        street: { img: "assets/unit-d/street.webp", title: "My Garden",
+          spots: [[11.7, 81.6], [31, 81.6], [50, 81.6], [69.2, 81.6], [88.5, 81.6]], cart: { w: 17, base: 2 } },
+        rewardPrompt: "Pick a plant for your garden!",
+        rewardButton: "ADD TO MY GARDEN",
+        rewardGoal: "Fill all 5 spots to get the *Garden logo*!",
+        logoSay: "Hooray! You got the Garden logo!",   /* like G: "You finished At the market!" read badly and came right after D5's "You finished Market day!" (QA 12-07) */
+        lessons: [
+          { id: "D1", title: "Fruits", skills: ["L", "S"], file: "lessons/d1.js", ready: true, cover: "assets/d1/img/scene-table.webp", bg: "assets/d1/img/bg-shop.webp",
+            rewards: [plant("strawberry", "Strawberry"), plant("cherry", "Cherry"), plant("blueberry", "Blueberry"), plant("peach", "Peach")] },
+          { id: "D2", title: "Read and write: fruits", skills: ["R", "W"], file: "lessons/d2.js", ready: true, cover: "assets/d2/img/scene-read.webp", bg: "assets/unit-d/bg-d2.webp",
+            rewards: [plant("plum", "Plum"), plant("raspberry", "Raspberry"), plant("avocado", "Avocado"), plant("papaya", "Papaya")] },
+          { id: "D3", title: "Vegetables", skills: ["L", "S"], file: "lessons/d3.js", ready: true, cover: "assets/d3/img/scene-table.webp", bg: "assets/unit-d/bg-d3.webp",
+            rewards: [plant("pumpkin", "Pumpkin"), plant("broccoli", "Broccoli"), plant("cabbage", "Cabbage"), plant("cucumber", "Cucumber")] },
+          { id: "D4", title: "Read and write: vegetables", skills: ["R", "W"], file: "lessons/d4.js", ready: true, cover: "assets/d4/img/scene-garden.webp", bg: "assets/unit-d/bg-d4.webp",
+            rewards: [plant("pepper", "Pepper"), plant("lettuce", "Lettuce"), plant("aubergine", "Aubergine"), plant("radish", "Radish")] },
+          { id: "D5", title: "Market day", skills: ["L", "S", "R", "W"], file: "lessons/d5.js", review: true, ready: true, cover: "assets/d5/img/scene-racks.webp", bg: "assets/unit-d/bg-d5.webp",
+            rewards: [plant("sunflower", "Sunflower"), plant("dragonfruit", "Dragon fruit"), plant("pomegranate", "Pomegranate"), plant("tulip", "Tulip")] }
+        ]
+      },
       { id: "E", title: "Transportation", nick: "Transport", badge: "🚌" },
       {
         /* Unit F (F1 built 2026-11-26, F2 + F3 2026-11-30, F4 + F5 2026-12-01 on branch unit-f). Rewards: pets → "My Pet Park"
