@@ -7,8 +7,9 @@
 
 | Mục | Trạng thái |
 |---|---|
-| Site chính `explore-homework.dol.vn` | (deploy 2026-12-16, `main` 40dbfd5; tự deploy khi push `main`) Unit D (D1–D5, My Garden) + Unit F (F1–F5, My Pet Park) + Unit G (G1–G5, quái vật) + Unit H (H1–H5) + Unit I (I1–I5), giao diện v4+v5 + phần thưởng (dấu chặng, chọn món, con phố / cửa hàng, hộ chiếu) |
+| Site chính `explore-homework.dol.vn` | (deploy 2026-12-23, `main` bbd035d; tự deploy khi push `main`) Unit C (C1–C5, My Farm) + Unit D (D1–D5, My Garden) + Unit F (F1–F5, My Pet Park) + Unit G (G1–G5, quái vật) + Unit H (H1–H5) + Unit I (I1–I5), giao diện v4+v5 + phần thưởng (dấu chặng, chọn món, con phố / cửa hàng, hộ chiếu) |
 | `/preview/` | Bản sao để thử giao diện kế tiếp (hiện = trang chính) |
+| Unit C | C1–C5 + nền + phần thưởng "My Farm" + logo — đã lên site chính 2026-12-23 (`main` bbd035d) — xem SOURCE_OF_TRUTH Changelog 12-16…12-23 |
 | Unit D | D1–D5 + nền + phần thưởng "My Garden" + logo — đã lên site chính 2026-12-16 (`main` 40dbfd5) — xem SOURCE_OF_TRUTH mục Mốc #12 |
 | Unit H | Map đã chốt (mục 3), slide đã tải về máy, **chưa viết code** |
 
