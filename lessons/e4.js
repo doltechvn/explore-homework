@@ -61,7 +61,7 @@
     id: "E4",
     unit: "Unit E · At the town",
     title: "Big, Small, Fast, Slow",
-    subtitle: "Lesson 4 · It's red and big!",
+    subtitle: "Lesson 4 · Big, small, fast, slow",
     skills: ["R", "W"],
     img: "assets/e4/img/",
         finishLine: "Hooray! You can read and write about big, small, fast and slow vehicles!",

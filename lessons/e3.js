@@ -23,7 +23,7 @@
     id: "E3",
     unit: "Unit E · At the town",
     title: "Town Helpers",
-    subtitle: "Lesson 3 · Is it red or blue?",
+    subtitle: "Lesson 3 · Town helpers",
     skills: ["L", "S"],
     img: "assets/e3/img/",
     aud: "assets/e3/audio/",
