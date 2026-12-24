@@ -1,0 +1,703 @@
+{
+ "unit": "B5",
+ "note": "Unit B Lesson 5: near/far scenes (this / these / that / those), drawn whole (no cut-and-paste), Thanh 2026-12-22. nf-* = the boy alone (grammar), nt-* = Let's Talk scenes (the boy alone too: Thanh 12-22 dropped the girl). Made by explore-unit-b/scripts/b5_jobs.py.",
+ "style": {
+  "obj": "",
+  "bg": "Style: bright, cute children's-book cartoon illustration like reference pictures 1–3: clean dark outlines, soft flat colours with gentle shading, warm light, simple rounded shapes, natural depth (things far away are smaller). Landscape picture, the whole scene in the frame. No text, letters, numbers, logos or watermark anywhere (blank boxes and covers are fine). No arrows, no speech bubbles."
+ },
+ "check": {
+  "obj": [],
+  "bg": [
+   "There is no readable text, letter, number or logo anywhere.",
+   "It is a bright cartoon children's-book illustration with outlines.",
+   "There are no arrows and no speech bubbles.",
+   "Every face looks friendly; nothing is scary."
+  ]
+ },
+ "items": [
+  {
+   "id": "nf-this-robot",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-robot"
+   ],
+   "prompt": "A natural, lively children's-book scene in a bright, tidy playroom with a light wooden floor, a rug and a window. In the FRONT of the picture, on the left half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing. He points with his finger, smiling, at exactly ONE toy robot on the floor RIGHT NEXT TO HIM, within reach of his hand. It is big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold it. The toy robot should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the toy robot, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one toy robot right next to him",
+   "extraCheck": [
+    "There is exactly ONE toy robot in the picture (count them), and no other toy robots anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the toy robot.",
+    "The toy robot is right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nf-these-puzzle",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-puzzle"
+   ],
+   "prompt": "A natural, lively children's-book scene in a cosy bedroom with a light wooden floor, a bed at the side and a window. In the FRONT of the picture, on the right half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, kneeling on one knee. He points with his finger, smiling, at exactly TWO finished square jigsaw puzzles (pictures with the piece lines visible), side by side with a clear gap between them lying flat on the floor right next to him, tilted towards us so the picture is visible. They are big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold them. The jigsaw puzzles should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the jigsaw puzzles, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two jigsaw puzzles right next to him",
+   "extraCheck": [
+    "There are exactly TWO jigsaw puzzles in the picture (count them), and no other jigsaw puzzles anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the jigsaw puzzles.",
+    "The jigsaw puzzles are right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nf-that-alien",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-alien"
+   ],
+   "prompt": "A natural, lively children's-book scene in a sunny living room with a sofa at the side, a soft rug and a window. In the FRONT of the picture, on the left, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, leaning forward, his arm stretched out straight, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the right side of the picture, there is exactly ONE toy alien on a low table by the back wall, standing up and facing us. Between the boy and the toy is a long stretch of empty floor. It is small because it is far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The toy alien should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the toy alien, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one toy alien far away",
+   "extraCheck": [
+    "There is exactly ONE toy alien in the picture (count them), and no other toy aliens anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the toy alien.",
+    "The toy alien is far away in the back part of the scene, much smaller than the boy's head, with empty ground between it and the boy."
+   ]
+  },
+  {
+   "id": "nf-those-balloon",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "park",
+    "t-balloon"
+   ],
+   "prompt": "A natural, lively children's-book scene in a park path with grass on both sides, trees and blue sky. In the FRONT of the picture, on the right, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing, his arm stretched out straight, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the left side of the picture, there are exactly TWO balloons (the same kind), side by side with a clear gap between them, the strings tied to a bench at the far back of the park, floating just above it. Between the boy and the toys is a long stretch of empty grass. They are small because they are far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The balloons should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the balloons, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture and nature; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two balloons far away",
+   "extraCheck": [
+    "There are exactly TWO balloons in the picture (count them), and no other balloons anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the balloons.",
+    "The balloons are far away in the back part of the scene, much smaller than the boy's head, with empty ground between them and the boy."
+   ]
+  },
+  {
+   "id": "nf-this-dino",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-dino"
+   ],
+   "prompt": "A natural, lively children's-book scene in a bright, tidy playroom with a light wooden floor, a rug and a window. In the FRONT of the picture, on the left half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing. He points with his finger, smiling, at exactly ONE toy dinosaur on the floor RIGHT NEXT TO HIM, within reach of his hand. It is big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold it. The toy dinosaur should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the toy dinosaur, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one toy dinosaur right next to him",
+   "extraCheck": [
+    "There is exactly ONE toy dinosaur in the picture (count them), and no other toy dinosaurs anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the toy dinosaur.",
+    "The toy dinosaur is right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nf-those-kite",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "park",
+    "t-kite"
+   ],
+   "prompt": "A natural, lively children's-book scene in a garden with green grass, flowers along a fence and a tree. In the FRONT of the picture, on the right, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, leaning forward, his arm stretched out straight, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the left side of the picture, there are exactly TWO kites (the same kind), side by side with a clear gap between them flying low just above the far hill. Between the boy and the toys is a long stretch of empty grass. They are small because they are far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The kites should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the kites, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture and nature; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two kites far away",
+   "extraCheck": [
+    "There are exactly TWO kites in the picture (count them), and no other kites anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the kites.",
+    "The kites are far away in the back part of the scene, much smaller than the boy's head, with empty ground between them and the boy."
+   ]
+  },
+  {
+   "id": "nf-that-figure",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-figure"
+   ],
+   "prompt": "A natural, lively children's-book scene in a sunny living room with a sofa at the side, a soft rug and a window. In the FRONT of the picture, on the left, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing, his arm stretched out straight, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the right side of the picture, there is exactly ONE action figure (a small superhero toy with a bright red cape) on a low table by the back wall, standing up and facing us. Between the boy and the toy is a long stretch of empty floor. It is small because it is far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The action figure should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the action figure, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one action figure far away",
+   "extraCheck": [
+    "There is exactly ONE action figure in the picture (count them), and no other action figures anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the action figure.",
+    "The action figure is far away in the back part of the scene, much smaller than the boy's head, with empty ground between it and the boy."
+   ]
+  },
+  {
+   "id": "nf-these-doll",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-doll"
+   ],
+   "prompt": "A natural, lively children's-book scene in a bright classroom corner with a reading rug and a window. In the FRONT of the picture, on the right half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, crouching down. He points with his finger, smiling, at exactly TWO dolls (the same kind), side by side with a clear gap between them on the floor RIGHT NEXT TO HIM, within reach of his hand. They are big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold them. The dolls should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the dolls, there are NO toys anywhere in the picture — no teddy bear, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two dolls right next to him",
+   "extraCheck": [
+    "There are exactly TWO dolls in the picture (count them), and no other dolls anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the dolls.",
+    "The dolls are right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nf-that-skate",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "park",
+    "t-skate"
+   ],
+   "prompt": "A natural, lively children's-book scene in a sunny park with soft green grass, trees and a small hill far at the back. In the FRONT of the picture, on the left, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, leaning forward, his arm stretched out straight, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the right side of the picture, there is exactly ONE skateboard leaning against the far fence at the back, side view so the wheels show. Between the boy and the toy is a long stretch of empty grass. It is small because it is far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The skateboard should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the skateboard, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, jigsaw puzzle, board game, building blocks — only plain furniture and nature; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one skateboard far away",
+   "extraCheck": [
+    "There is exactly ONE skateboard in the picture (count them), and no other skateboards anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the skateboard.",
+    "The skateboard is far away in the back part of the scene, much smaller than the boy's head, with empty ground between it and the boy."
+   ]
+  },
+  {
+   "id": "nf-these-puppet",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-puppet"
+   ],
+   "prompt": "A natural, lively children's-book scene in a cosy bedroom with a light wooden floor, a bed at the side and a window. In the FRONT of the picture, on the right half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, kneeling on one knee. He points with his finger, smiling, at exactly TWO puppets (the same kind), side by side with a clear gap between them on the floor RIGHT NEXT TO HIM, within reach of his hand. They are big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold them. The puppets should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the puppets, there are NO toys anywhere in the picture — no teddy bear, doll, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two puppets right next to him",
+   "extraCheck": [
+    "There are exactly TWO puppets in the picture (count them), and no other puppets anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the puppets.",
+    "The puppets are right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nf-those-scooter",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "park",
+    "t-scooter"
+   ],
+   "prompt": "A natural, lively children's-book scene in a quiet playground lawn with grass, a tree and a low fence far at the back. In the FRONT of the picture, on the left, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing, one hand shading his eyes and the other arm stretched out, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the right side of the picture, there are exactly TWO kick scooters (the same kind), side by side with a clear gap between them standing at the far back of the grass, side view. Between the boy and the toys is a long stretch of empty grass. They are small because they are far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The kick scooters should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the kick scooters, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture and nature; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two kick scooters far away",
+   "extraCheck": [
+    "There are exactly TWO kick scooters in the picture (count them), and no other kick scooters anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the kick scooters.",
+    "The kick scooters are far away in the back part of the scene, much smaller than the boy's head, with empty ground between them and the boy."
+   ]
+  },
+  {
+   "id": "nf-this-balloon",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "park",
+    "t-balloon"
+   ],
+   "prompt": "A natural, lively children's-book scene in a park path with grass on both sides, trees and blue sky. In the FRONT of the picture, on the right half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, crouching down. He points with his finger, smiling, at exactly ONE balloon, each string tied to a small bench right next to him, floating at his shoulder height, within reach. It is big in the front of the picture too, not moving. He does not touch or hold it. The balloon should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the balloon, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture and nature; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one balloon right next to him",
+   "extraCheck": [
+    "There is exactly ONE balloon in the picture (count them), and no other balloons anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the balloon.",
+    "The balloon is right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nf-these-teddy",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-teddy"
+   ],
+   "prompt": "A natural, lively children's-book scene in a bright, tidy playroom with a light wooden floor, a rug and a window. In the FRONT of the picture, on the left half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing. He points with his finger, smiling, at exactly TWO teddy bears (the same kind), side by side with a clear gap between them on the floor RIGHT NEXT TO HIM, within reach of his hand. They are big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold them. The teddy bears should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the teddy bears, there are NO toys anywhere in the picture — no doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two teddy bears right next to him",
+   "extraCheck": [
+    "There are exactly TWO teddy bears in the picture (count them), and no other teddy bears anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the teddy bears.",
+    "The teddy bears are right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nf-that-monster",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-monster"
+   ],
+   "prompt": "A natural, lively children's-book scene in a cosy bedroom with a light wooden floor, a bed at the side and a window. In the FRONT of the picture, on the right, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing, one hand shading his eyes and the other arm stretched out, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the left side of the picture, there is exactly ONE toy monster on a low table by the back wall, standing up and facing us. Between the boy and the toy is a long stretch of empty floor. It is small because it is far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The toy monster should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the toy monster, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one toy monster far away",
+   "extraCheck": [
+    "There is exactly ONE toy monster in the picture (count them), and no other toy monsters anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the toy monster.",
+    "The toy monster is far away in the back part of the scene, much smaller than the boy's head, with empty ground between it and the boy."
+   ]
+  },
+  {
+   "id": "nf-those-skate",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "park",
+    "t-skate"
+   ],
+   "prompt": "A natural, lively children's-book scene in a quiet playground lawn with grass, a tree and a low fence far at the back. In the FRONT of the picture, on the left, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, leaning forward, his arm stretched out straight, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the right side of the picture, there are exactly TWO skateboards (the same kind), side by side with a clear gap between them leaning against the far fence at the back, side view so the wheels show. Between the boy and the toys is a long stretch of empty grass. They are small because they are far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The skateboards should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the skateboards, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, jigsaw puzzle, board game, building blocks — only plain furniture and nature; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two skateboards far away",
+   "extraCheck": [
+    "There are exactly TWO skateboards in the picture (count them), and no other skateboards anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the skateboards.",
+    "The skateboards are far away in the back part of the scene, much smaller than the boy's head, with empty ground between them and the boy."
+   ]
+  },
+  {
+   "id": "nf-this-puzzle",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-puzzle"
+   ],
+   "prompt": "A natural, lively children's-book scene in a bright classroom corner with a reading rug and a window. In the FRONT of the picture, on the right half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, crouching down. He points with his finger, smiling, at exactly ONE finished square jigsaw puzzle (a picture with the piece lines visible) lying flat on the floor right next to him, tilted towards us so the picture is visible. It is big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold it. The jigsaw puzzle should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the jigsaw puzzle, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one jigsaw puzzle right next to him",
+   "extraCheck": [
+    "There is exactly ONE jigsaw puzzle in the picture (count them), and no other jigsaw puzzles anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the jigsaw puzzle.",
+    "The jigsaw puzzle is right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nf-these-dino",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-dino"
+   ],
+   "prompt": "A natural, lively children's-book scene in a bright, tidy playroom with a light wooden floor, a rug and a window. In the FRONT of the picture, on the left half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing. He points with his finger, smiling, at exactly TWO toy dinosaurs (the same kind), side by side with a clear gap between them on the floor RIGHT NEXT TO HIM, within reach of his hand. They are big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold them. The toy dinosaurs should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the toy dinosaurs, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two toy dinosaurs right next to him",
+   "extraCheck": [
+    "There are exactly TWO toy dinosaurs in the picture (count them), and no other toy dinosaurs anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the toy dinosaurs.",
+    "The toy dinosaurs are right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nf-those-game",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-game"
+   ],
+   "prompt": "A natural, lively children's-book scene in a cosy bedroom with a light wooden floor, a bed at the side and a window. In the FRONT of the picture, on the right, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, leaning forward, his arm stretched out straight, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the left side of the picture, there are exactly TWO open board games (colourful game boards with a path of squares), side by side with a clear gap between them propped up on a low table by the back wall so we can see the picture. Between the boy and the toys is a long stretch of empty floor. They are small because they are far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The board games should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the board games, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two board games far away",
+   "extraCheck": [
+    "There are exactly TWO board games in the picture (count them), and no other board games anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the board games.",
+    "The board games are far away in the back part of the scene, much smaller than the boy's head, with empty ground between them and the boy."
+   ]
+  },
+  {
+   "id": "nf-this-doll",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-doll"
+   ],
+   "prompt": "A natural, lively children's-book scene in a sunny living room with a sofa at the side, a soft rug and a window. In the FRONT of the picture, on the left half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, sitting cross-legged. He points with his finger, smiling, at exactly ONE doll on the floor RIGHT NEXT TO HIM, within reach of his hand. It is big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold it. The doll should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the doll, there are NO toys anywhere in the picture — no teddy bear, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one doll right next to him",
+   "extraCheck": [
+    "There is exactly ONE doll in the picture (count them), and no other dolls anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the doll.",
+    "The doll is right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nf-that-kite",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "park",
+    "t-kite"
+   ],
+   "prompt": "A natural, lively children's-book scene in a park path with grass on both sides, trees and blue sky. In the FRONT of the picture, on the right, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing, one hand shading his eyes and the other arm stretched out, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the left side of the picture, there is exactly ONE kite flying low just above the far hill. Between the boy and the toy is a long stretch of empty grass. It is small because it is far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The kite should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the kite, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture and nature; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one kite far away",
+   "extraCheck": [
+    "There is exactly ONE kite in the picture (count them), and no other kites anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the kite.",
+    "The kite is far away in the back part of the scene, much smaller than the boy's head, with empty ground between it and the boy."
+   ]
+  },
+  {
+   "id": "nt-this-puppet",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-puppet"
+   ],
+   "prompt": "A natural, lively children's-book scene in a cosy bedroom with a light wooden floor, a bed at the side and a window. In the FRONT of the picture, on the right half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, kneeling on one knee. He points with his finger, smiling, at exactly ONE puppet on the floor RIGHT NEXT TO HIM, within reach of his hand. It is big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold it. The puppet should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the puppet, there are NO toys anywhere in the picture — no teddy bear, doll, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one puppet right next to him",
+   "extraCheck": [
+    "There is exactly ONE puppet in the picture (count them), and no other puppets anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the puppet.",
+    "The puppet is right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nt-those-puzzle",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-puzzle"
+   ],
+   "prompt": "A natural, lively children's-book scene in a sunny living room with a sofa at the side, a soft rug and a window. In the FRONT of the picture, on the left, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, leaning forward, his arm stretched out straight, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the right side of the picture, there are exactly TWO finished square jigsaw puzzles (pictures with the piece lines visible), side by side with a clear gap between them propped up on a low table by the back wall so we can see the picture. Between the boy and the toys is a long stretch of empty floor. They are small because they are far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The jigsaw puzzles should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the jigsaw puzzles, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two jigsaw puzzles far away",
+   "extraCheck": [
+    "There are exactly TWO jigsaw puzzles in the picture (count them), and no other jigsaw puzzles anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the jigsaw puzzles.",
+    "The jigsaw puzzles are far away in the back part of the scene, much smaller than the boy's head, with empty ground between them and the boy."
+   ]
+  },
+  {
+   "id": "nt-this-alien",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-alien"
+   ],
+   "prompt": "A natural, lively children's-book scene in a bright classroom corner with a reading rug and a window. In the FRONT of the picture, on the right half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, crouching down. He points with his finger, smiling, at exactly ONE toy alien on the floor RIGHT NEXT TO HIM, within reach of his hand. It is big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold it. The toy alien should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the toy alien, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one toy alien right next to him",
+   "extraCheck": [
+    "There is exactly ONE toy alien in the picture (count them), and no other toy aliens anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the toy alien.",
+    "The toy alien is right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nt-those-pinwheel",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "park",
+    "t-pinwheel"
+   ],
+   "prompt": "A natural, lively children's-book scene in a sunny park with soft green grass, trees and a small hill far at the back. In the FRONT of the picture, on the left, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing, one hand shading his eyes and the other arm stretched out, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the right side of the picture, there are exactly TWO pinwheels (the same kind), side by side with a clear gap between them stuck upright in the grass at the far back, next to a low fence. Between the boy and the toys is a long stretch of empty grass. They are small because they are far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The pinwheels should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the pinwheels, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture and nature; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two pinwheels far away",
+   "extraCheck": [
+    "There are exactly TWO pinwheels in the picture (count them), and no other pinwheels anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the pinwheels.",
+    "The pinwheels are far away in the back part of the scene, much smaller than the boy's head, with empty ground between them and the boy."
+   ]
+  },
+  {
+   "id": "nt-these-blocks",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-blocks"
+   ],
+   "prompt": "A natural, lively children's-book scene in a cosy bedroom with a light wooden floor, a bed at the side and a window. In the FRONT of the picture, on the right half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, kneeling on one knee. He points with his finger, smiling, at exactly TWO small towers of 4 coloured building blocks (the same kind), side by side with a clear gap between them on the floor RIGHT NEXT TO HIM, within reach of his hand. They are big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold them. The block towers should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the block towers, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two block towers right next to him",
+   "extraCheck": [
+    "There are exactly TWO block towers in the picture (count them), and no other block towers anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the block towers.",
+    "The block towers are right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nt-this-skate",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "park",
+    "t-skate"
+   ],
+   "prompt": "A natural, lively children's-book scene in a quiet playground lawn with grass, a tree and a low fence far at the back. In the FRONT of the picture, on the left half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, sitting cross-legged. He points with his finger, smiling, at exactly ONE skateboard on the grass RIGHT NEXT TO HIM, within reach of his hand. It is big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold it. The skateboard should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the skateboard, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, jigsaw puzzle, board game, building blocks — only plain furniture and nature; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one skateboard right next to him",
+   "extraCheck": [
+    "There is exactly ONE skateboard in the picture (count them), and no other skateboards anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the skateboard.",
+    "The skateboard is right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nt-these-robot",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-robot"
+   ],
+   "prompt": "A natural, lively children's-book scene in a bright classroom corner with a reading rug and a window. In the FRONT of the picture, on the right half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, crouching down. He points with his finger, smiling, at exactly TWO toy robots (the same kind), side by side with a clear gap between them on the floor RIGHT NEXT TO HIM, within reach of his hand. They are big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold them. The toy robots should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the toy robots, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two toy robots right next to him",
+   "extraCheck": [
+    "There are exactly TWO toy robots in the picture (count them), and no other toy robots anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the toy robots.",
+    "The toy robots are right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nt-that-dino",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-dino"
+   ],
+   "prompt": "A natural, lively children's-book scene in a bright, tidy playroom with a light wooden floor, a rug and a window. In the FRONT of the picture, on the left, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, leaning forward, his arm stretched out straight, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the right side of the picture, there is exactly ONE toy dinosaur on a low table by the back wall, standing up and facing us. Between the boy and the toy is a long stretch of empty floor. It is small because it is far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The toy dinosaur should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the toy dinosaur, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one toy dinosaur far away",
+   "extraCheck": [
+    "There is exactly ONE toy dinosaur in the picture (count them), and no other toy dinosaurs anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the toy dinosaur.",
+    "The toy dinosaur is far away in the back part of the scene, much smaller than the boy's head, with empty ground between it and the boy."
+   ]
+  },
+  {
+   "id": "nt-this-scooter",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "park",
+    "t-scooter"
+   ],
+   "prompt": "A natural, lively children's-book scene in a garden with green grass, flowers along a fence and a tree. In the FRONT of the picture, on the right half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, kneeling on one knee. He points with his finger, smiling, at exactly ONE kick scooter on the grass RIGHT NEXT TO HIM, within reach of his hand. It is big in the front of the picture too, not moving. He does not touch or hold it. The kick scooter should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the kick scooter, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture and nature; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one kick scooter right next to him",
+   "extraCheck": [
+    "There is exactly ONE kick scooter in the picture (count them), and no other kick scooters anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the kick scooter.",
+    "The kick scooter is right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nt-this-figure",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-figure"
+   ],
+   "prompt": "A natural, lively children's-book scene in a sunny living room with a sofa at the side, a soft rug and a window. In the FRONT of the picture, on the left half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, sitting cross-legged. He points with his finger, smiling, at exactly ONE action figure (a small superhero toy with a bright red cape) on the floor RIGHT NEXT TO HIM, within reach of his hand. It is big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold it. The action figure should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the action figure, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one action figure right next to him",
+   "extraCheck": [
+    "There is exactly ONE action figure in the picture (count them), and no other action figures anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the action figure.",
+    "The action figure is right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nt-these-monster",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-monster"
+   ],
+   "prompt": "A natural, lively children's-book scene in a bright classroom corner with a reading rug and a window. In the FRONT of the picture, on the right half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, crouching down. He points with his finger, smiling, at exactly TWO toy monsters (the same kind), side by side with a clear gap between them on the floor RIGHT NEXT TO HIM, within reach of his hand. They are big in the front of the picture too, but toy-sized (no taller than his knee) and not moving. He does not touch or hold them. The toy monsters should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the toy monsters, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two toy monsters right next to him",
+   "extraCheck": [
+    "There are exactly TWO toy monsters in the picture (count them), and no other toy monsters anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the toy monsters.",
+    "The toy monsters are right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nt-those-teddy",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-teddy"
+   ],
+   "prompt": "A natural, lively children's-book scene in a bright, tidy playroom with a light wooden floor, a rug and a window. In the FRONT of the picture, on the left, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing, his arm stretched out straight, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the right side of the picture, there are exactly TWO teddy bears (the same kind), side by side with a clear gap between them on a low table by the back wall, standing up and facing us. Between the boy and the toys is a long stretch of empty floor. They are small because they are far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The teddy bears should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the teddy bears, there are NO toys anywhere in the picture — no doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two teddy bears far away",
+   "extraCheck": [
+    "There are exactly TWO teddy bears in the picture (count them), and no other teddy bears anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the teddy bears.",
+    "The teddy bears are far away in the back part of the scene, much smaller than the boy's head, with empty ground between them and the boy."
+   ]
+  },
+  {
+   "id": "nt-these-kite",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "park",
+    "t-kite"
+   ],
+   "prompt": "A natural, lively children's-book scene in a garden with green grass, flowers along a fence and a tree. In the FRONT of the picture, on the right half, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, kneeling on one knee. He points with his finger, smiling, at exactly TWO kites (the same kind), side by side with a clear gap between them lying on the grass by his feet. They are big in the front of the picture too, not moving. He does not touch or hold them. The kites should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the kites, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture and nature; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two kites right next to him",
+   "extraCheck": [
+    "There are exactly TWO kites in the picture (count them), and no other kites anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the kites.",
+    "The kites are right next to the boy in the front, toy-sized (smaller than the boy)."
+   ]
+  },
+  {
+   "id": "nt-that-doll",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-doll"
+   ],
+   "prompt": "A natural, lively children's-book scene in a sunny living room with a sofa at the side, a soft rug and a window. In the FRONT of the picture, on the left, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, leaning forward, his arm stretched out straight, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the right side of the picture, there is exactly ONE doll on a low table by the back wall, standing up and facing us. Between the boy and the toy is a long stretch of empty floor. It is small because it is far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The doll should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the doll, there are NO toys anywhere in the picture — no teddy bear, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one doll far away",
+   "extraCheck": [
+    "There is exactly ONE doll in the picture (count them), and no other dolls anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the doll.",
+    "The doll is far away in the back part of the scene, much smaller than the boy's head, with empty ground between it and the boy."
+   ]
+  },
+  {
+   "id": "nt-that-game",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "room",
+    "t-game"
+   ],
+   "prompt": "A natural, lively children's-book scene in a bright classroom corner with a reading rug and a window. In the FRONT of the picture, on the right, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing, his arm stretched out straight, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the left side of the picture, there is exactly ONE open board game (a colourful game board with a path of squares) propped up on a low table by the back wall so we can see the picture. Between the boy and the toy is a long stretch of empty floor. It is small because it is far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The board game should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the board game, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, balloon, kite, pinwheel, scooter, skateboard, jigsaw puzzle, building blocks — only plain furniture; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at one board game far away",
+   "extraCheck": [
+    "There is exactly ONE board game in the picture (count them), and no other board games anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the board game.",
+    "The board game is far away in the back part of the scene, much smaller than the boy's head, with empty ground between it and the boy."
+   ]
+  },
+  {
+   "id": "nt-those-balloon",
+   "kind": "bg",
+   "aspect": "3:2",
+   "size": "2K",
+   "refs": [
+    "boy",
+    "park",
+    "t-balloon"
+   ],
+   "prompt": "A natural, lively children's-book scene in a sunny park with soft green grass, trees and a small hill far at the back. In the FRONT of the picture, on the left, the boy from reference picture 1 (short brown hair, yellow T-shirt with one blue stripe, blue shorts, white socks, red sneakers) — same face, hair and clothes, is close to us and big, standing, one hand shading his eyes and the other arm stretched out, pointing far away and looking into the distance. FAR AWAY at the back of the scene, on the right side of the picture, there are exactly TWO balloons (the same kind), side by side with a clear gap between them, the strings tied to a bench at the far back of the park, floating just above it. Between the boy and the toys is a long stretch of empty grass. They are small because they are far away — about 15% of the picture height — but clearly visible, bright against a plain background, and well away from any other things. The balloons should look like the toy in reference picture 3. Reference picture 2 shows ONLY the drawing style and the kind of place: do NOT copy its children, toys, kites or blocks. Apart from the balloons, there are NO toys anywhere in the picture — no teddy bear, doll, puppet, robot, alien, monster, dinosaur, action figure, ball, kite, pinwheel, scooter, skateboard, jigsaw puzzle, board game, building blocks — only plain furniture and nature; any shelf is empty or has only books. The boy is the only person, and he has a happy face.",
+   "shows": "the boy pointing at two balloons far away",
+   "extraCheck": [
+    "There are exactly TWO balloons in the picture (count them), and no other balloons anywhere.",
+    "There is no other toy in the picture (cushions, books, plants and furniture are fine), and no person other than the boy.",
+    "The boy in the yellow T-shirt with a blue stripe is big in the front of the picture and is pointing, and his finger is aimed toward the balloons.",
+    "The balloons are far away in the back part of the scene, much smaller than the boy's head, with empty ground between them and the boy."
+   ]
+  }
+ ]
+}

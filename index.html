@@ -281,6 +281,8 @@ button.px-card:active{transform:translateY(2px)}
 .px-sort .px-head.grow{flex:0 1 auto}
 .px-sort .px-pic{--pmax:calc(320 * var(--u));min-height:90px}
 .px-sort .px-pic > .px-obj{width:min(100cqw,100cqh,calc(320 * var(--u)))}
+.px-obj.wordonly{display:grid;place-items:center;padding:6%}
+.px-obj.wordonly > .px-bigword{font-weight:800;font-size:clamp(24px,calc(52 * var(--u)),56px);line-height:1.1;text-align:center;overflow-wrap:anywhere;color:var(--ink,#1f2937)}
 .px-trays{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(12 * var(--u));width:100%;max-width:560px}
 .px-tray{position:relative;height:max(96px,calc(140 * var(--u)));border:3px dashed #D8CDB8;border-radius:24px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
   font-weight:800;font-size:max(15px,calc(16 * var(--u)));color:#9aa3ad;transition:background .2s,border-color .2s}
@@ -454,6 +456,14 @@ button.px-card:active{transform:translateY(2px)}
   .px-sheet .px-btn{max-width:520px;align-self:center}
   .px-sheet-in{max-width:560px}
 }
+/* choose + step.side (B5, opt-in): on wide screens (laptop 1280×720, 1366×640, Mac) a picture + word answers sit side by side,
+   so the picture gets the whole height instead of ~150 px above four stacked buttons (iPad landscape too) */
+@media (orientation:landscape) and (min-height:521px) and (min-aspect-ratio:13/10){
+  .px-side .px-main[data-lay="list"]:has(> .px-head.grow){flex-direction:row;align-items:center;justify-content:center;gap:calc(44 * var(--u));padding-top:0}
+  .px-side .px-main[data-lay="list"] > .px-head.grow{flex:0 1 auto;width:min(calc(58 * var(--vw)),calc(100 * var(--vh) * 1.05));height:100%;justify-content:center}
+  .px-side .px-main[data-lay="list"] .px-pic{--pmax:calc(62 * var(--vh));min-height:0}
+  .px-side .px-main[data-lay="list"] > .px-opts.list{flex:0 1 auto;width:min(calc(32 * var(--vw)),440px);align-self:center}
+}
 /* upright tablets: short exercises sit in the middle of the tall screen */
 @media (orientation:portrait) and (min-width:700px){
   body.v3{--u:clamp(.62px, min(calc(100 * var(--vw)) / 560, calc(100 * var(--vh)) / 760), 1.6px)}
@@ -486,10 +496,12 @@ button.px-card:active{transform:translateY(2px)}
   .px-spell .px-main > :not(.px-head),.px-build .px-main > :not(.px-head),.px-gap .px-main > :not(.px-head),.px-sort .px-main > :not(.px-head){grid-column:2}
   .px-gap .px-ptext{font-size:18px;line-height:1.9}
   .px-spell .px-main > .px-spellhead{width:100%;justify-content:center}
-  /* gaptext: passage left; the picture (it holds the answer) small and right, above the word chips */
-  .px-gap .px-main > .px-head{display:contents}
-  .px-gap .px-head > .px-passage{grid-column:1;grid-row:1 / span 4;align-self:start}
-  .px-gap .px-head > .px-pic{grid-column:2;grid-row:1;aspect-ratio:auto;height:calc(36 * var(--vh));max-height:none;min-height:0}   /* leaves room for a 2nd row of word chips */
+  .px-gap:not(.keep-pic) .px-head .px-pic{display:none}
+  /* showPic (F4 Compare the pictures): picture left of the text, the word chips in a narrow right column */
+  .px-gap.keep-pic .px-main{grid-template-columns:minmax(0,1.6fr) minmax(0,.4fr)}
+  .px-gap.keep-pic .px-head{flex-direction:row;align-items:center;gap:12px}
+  .px-gap.keep-pic .px-head .px-pic{flex:0 0 40%;max-width:40%}
+  .px-gap.keep-pic .px-head .px-passage{flex:1;min-width:0}
   .px-gap .px-main{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}
   .px-tray{height:88px}
   .px-build .px-main{row-gap:6px}
@@ -651,6 +663,25 @@ button.px-card:active{transform:translateY(2px)}
 .st-tray .st-counter[data-fit] .st-cfood img{object-position:center}
 .st-tray .st-cfood.sel{border-color:var(--blue);box-shadow:0 0 0 4px rgba(74,111,214,.35)}
 .st-tray .st-cfood.sel::before{display:none}
+/* lesson wordCards:"below" (Unit G) — the word pictures are the people already in the scene, so the cards never sit on it.
+   Explore, landscape: the tray under the picture, all the cart's cards in one row */
+.st-tray.wide{max-width:min(720px,94vw)}
+.st-tray.wide .st-counter{--cols:var(--n);--C:min(calc((100cqw - (var(--cols) - 1) * 12px) / var(--cols)),calc(122 * var(--u) + 6px),calc(24 * var(--vh)))}
+/* Watch: a row of white word cards between the picture and Kim's line; the word being said = blue frame, words still to come = faint */
+.st-counter.row{position:static;left:auto;right:auto;bottom:auto;width:100%;--C:clamp(60px,min(calc(11 * var(--vw)),calc(15 * var(--vh))),118px);
+  display:flex;flex-wrap:wrap;justify-content:center;gap:10px;container-type:normal}
+/* a phone held upright: bigger cards (easy to read), a 5-word row wraps 4 + 1 */
+@media (orientation: portrait) { .st-counter.row{--C:clamp(72px,calc(19 * var(--vw)),112px)} }
+.st-counter.row .st-cfood{flex:0 0 var(--C);width:var(--C);aspect-ratio:1;justify-content:flex-end;gap:2px;padding:calc(var(--C) * .07);border-radius:18px;background:#fff;border:1.5px solid var(--line);
+  box-shadow:0 3px 12px rgba(36,41,56,.14);container-type:inline-size;animation:none}
+.st-counter.row .st-cfood img{flex:1 1 0;min-height:0;height:0;width:auto;max-width:100%;aspect-ratio:1;object-fit:contain;object-position:center;filter:none}
+.st-counter.row .st-cfood .lbl{flex:none;height:auto;background:none;box-shadow:none;padding:0;line-height:1.15;font-size:clamp(11px,calc(17cqw * var(--lf,1)),20px)}
+.st-counter.row .st-cfood.wait{visibility:visible}
+.st-counter.row .st-cfood.wait img,.st-counter.row .st-cfood.wait .lbl{opacity:.3}
+.st-counter.row .st-cfood.sel{border-color:var(--blue);box-shadow:0 0 0 4px rgba(74,111,214,.35)}
+.st-counter.row .st-cfood.sel .lbl{background:none;color:var(--blue-d)}
+/* a phone held sideways (short screen): low, wider cards, so the picture keeps its height */
+@media (orientation: landscape) and (max-height: 500px) { .st-counter.row{--C:70px;gap:8px} .st-counter.row .st-cfood{aspect-ratio:7/5;padding:4px 5px} }
 /* rule G: upright street = the scene fills the height, swiped sideways, snapping cart by cart */
 .st-cam[data-mode="pan"]{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
 .st-cam[data-mode="pan"]::-webkit-scrollbar{display:none}

@@ -38,6 +38,7 @@
     img: "assets/g2/img/",
     aud: "assets/g2/audio/",
     finishLine: "Hooray! You can read and write about the party guests!",
+    wordCards: "below",   /* the word cards sit in a row under the picture, never on it (engine: TYPES.watch / explore) */
 
     plan: [
       { id: "vocab",   label: "Vocabulary", img: G1("pair-short-tall"), awning: "#e5534b" },

@@ -17,9 +17,9 @@ const SUF = UNIT && UNIT !== "i" ? "-" + UNIT : "";
 const out = new Map();   // key "voice|text"
 const add = (voice, text) => { if (!text) return; text = String(text).replace(/\s+/g, " ").trim(); if (text) out.set(voice + "|" + text, { voice, text }); };
 const sayLine = (l, def = "narrator") => { if (!l) return; if (typeof l === "string") add(def, l); else if (l.text) add(l.who || def, l.text); };
-const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're" }, PR = { he: "He", she: "She", it: "It", i: "I" };
+const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're", this: "This is", that: "That is", these: "These are", those: "Those are" }, PR = { he: "He", she: "She", it: "It", i: "I" };
 /* Unit G (engine answer): adjective words → "He is big." · got words → "He's got two hands." / "I've got…" */
-const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are" }, PRON_GOT = { he: "He's", she: "She's", it: "It's", i: "I've" };
+const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are", this: "This is", that: "That is", these: "These are", those: "Those are" }, PRON_GOT = { he: "He's", she: "She's", it: "It's", i: "I've" };
 
 /* engine + add-on types: fixed lines Kim says */
 ["Great!", "Well done!", "Super!", "Yes!", "Listen!", "Good job!", "Super listening!", "Super reading!", "Super spelling!", "Great sentences!", "Great answer!",
@@ -46,7 +46,7 @@ for (const id of lessons) {
   Object.values(L.words).forEach((w) => { if (!w.audio && !w.phrase) add("narrator", w.label); });   /* phrase: answer-only words (H5 "a red T-shirt") */
   for (const b of L.blocks) for (const s of b.steps) {
     add("kim", s.intro); add("kim", s.instruction); add("kim", s.doneLine);
-    add("kim", s.ask); add("kim", s.verbLine); add("kim", s.moreLine); add("kim", s.foodLine); add("kim", s.whoLine); add("kim", s.ynLine); add("kim", s.doorLine);   /* answer style "garage" (E1 Garage doors): "Tap the door!" */   /* say: Kim's question · answer: hints (ynLine: E3 "Is it A or B?" answered Yes / No) */
+    add("kim", s.ask); add("kim", s.verbLine); add("kim", s.moreLine); add("kim", s.foodLine); add("kim", s.whoLine); add("kim", s.ynLine); add("kim", s.negLine); add("kim", s.posLine); add("kim", s.doorLine);   /* say: Kim's question · answer: hints (G whoLine, F5 polarity, ynLine: E3 "Is it A or B?" answered Yes / No, doorLine: E1 Garage doors "Tap the door!") */
     (s.rounds || []).forEach((r) => { add("narrator", r.q); add("kim", r.a); });   /* names: question, then Kim's answer */
     if (s.type === "done") add("kim", s.title);
     (s.cues || []).forEach((c) => sayLine(c.line));
@@ -74,7 +74,9 @@ for (const id of lessons) {
         const pv = parts.length ? parts[0].verb : "";
         if (!it.short && !(it.beLine || s.beLine)) add("kim", pv === "got" ? `Full sentence, please! ${PRON_GOT[it.s]} got…` : pv ? `Full sentence, please! ${PRON[it.s]} ${pv}…` : `Full sentence, please! ${FULL[it.s]}…`);
         /* short answers: the hint "Say: Yes, it has!" / "Say: No, he isn't!" (engine: judgeShort — is or has from the model answer) */
-        if (it.short) { const aux = /\bhas(n'?t)?\b/i.test(it.short) ? "has" : /\bare(n'?t)?\b/i.test(it.short) ? "are" : "is"; add("kim", it.short.startsWith("Yes") ? `Say: Yes, ${it.s} ${aux}!` : `Say: No, ${it.s} ${aux}n't!`); }
+        if (it.short && it.shortLine) add("kim", it.shortLine);   /* D5: the item's own short-answer hint ("Say: Yes, I do! Or: No, I don't!") */
+        else if (it.short) { const aux = /\bhas(n'?t)?\b/i.test(it.short) ? "has" : /\bare(n'?t)?\b/i.test(it.short) ? "are" : "is"; add("kim", it.short.startsWith("Yes") ? `Say: Yes, ${it.s} ${aux}!` : `Say: No, ${it.s} ${aux}n't!`); }
+        add("kim", it.ynLine); add("kim", it.foodLine);   /* D5: item hints (engine answer judge: it.ynLine / it.foodLine first) */
       }
     });
     if (s.type === "lid") for (const sub of new Set(s.subjects)) for (const f of s.foods)

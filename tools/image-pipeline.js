@@ -8,7 +8,8 @@
  */
 (() => {
   const J = window.__IPJOBS, REFS = window.__IPREFS || {}, ITEMS = J.items;
-  const IMG_MODELS = ["gemini-3-pro-image-preview", "gemini-2.5-flash-image"];
+  const IMG_MODELS = ["gemini-nano-banana-3", "gemini-3-pro-image-preview", "gemini-2.5-flash-image"]; /* Nano Banana 3 first (Thanh 12-11); Pro, then Nano Banana as fallback */
+  const SIZED = (m) => m !== "gemini-2.5-flash-image"; /* models that take imageConfig.imageSize (1K/2K/4K) */
   const CHECK_MODELS = ["gemini-flash-latest", "gemini-pro-latest"];
   const MAX_TAKES = 3;
 
@@ -58,21 +59,22 @@ button{padding:10px 22px;border-radius:10px;border:0;background:#2f7f5c;color:#f
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const S = J.style;
   function promptOf(it) {
-    if (it.kind === "costume") return S.costume.replace("{what}", it.what) + it.prompt + "\n\n" + S.obj;
+    /* a kind with its own style line (H: costume, G: monster) = that line + the prompt + the object style */
+    if (it.kind !== "bg" && it.kind !== "obj" && S[it.kind]) return S[it.kind].replace("{what}", it.what || "") + it.prompt + "\n\n" + S.obj;
     if (it.kind === "obj") return it.prompt + "\n\n" + S.obj;
     return it.prompt + "\n\n" + S.bg;
   }
-  const checksOf = (it) => (it.kind === "bg" ? J.check.bg : J.check.obj).concat([`It shows: ${it.shows}.`], it.extraCheck || []);
+  const checksOf = (it) => (it.kind === "bg" ? J.check.bg : J.check.obj.concat((it.kind !== "obj" && J.check[it.kind]) || [])).concat([`It shows: ${it.shows}.`], it.extraCheck || []);
   const aspectOf = (it) => it.aspect || "1:1", sizeOf = (it) => it.size || "1K";
 
   async function gem(models, idx, body) {
     for (let a = 0; a < 8; a++) {
       const model = models[idx.i];
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-        method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": key() }, body: JSON.stringify(body) });
+        method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": key() }, body: JSON.stringify(typeof body === "function" ? body(model) : body) });
       if (r.status === 429 || r.status >= 500) { await sleep(5000 * (a + 1)); continue; }
       const j = await r.json().catch(() => ({}));
-      if ((r.status === 404 || r.status === 400) && idx.i < models.length - 1 && /model|not found|support/i.test(JSON.stringify(j))) { idx.i++; continue; }
+      if ((r.status === 404 || r.status === 400 || r.status === 403) && idx.i < models.length - 1 && /model|not found|support|permission/i.test(JSON.stringify(j))) { idx.i++; continue; }
       if (!r.ok) throw new Error(`Gemini ${r.status}: ${(j.error && j.error.message) || ""}`.slice(0, 200));
       return { j, model };
     }
@@ -84,9 +86,9 @@ button{padding:10px 22px;border-radius:10px;border:0;background:#2f7f5c;color:#f
     const parts = [];
     (it.refs || []).forEach((k, n) => { if (REFS[k]) parts.push({ text: `Reference picture ${n + 1}:` }, { inline_data: { mime_type: "image/jpeg", data: REFS[k] } }); });
     parts.push({ text: promptOf(it) + (extra ? "\n\nIMPORTANT, fix this from the last try: " + extra : "") });
-    const cfg = { responseModalities: ["IMAGE"], imageConfig: { aspectRatio: aspectOf(it) } };
-    if (IMG_MODELS[imgIdx.i].includes("pro")) cfg.imageConfig.imageSize = sizeOf(it);
-    const { j, model } = await gem(IMG_MODELS, imgIdx, { contents: [{ role: "user", parts }], generationConfig: cfg });
+    const body = (m) => ({ contents: [{ role: "user", parts }], generationConfig: { responseModalities: ["IMAGE"],
+      imageConfig: Object.assign({ aspectRatio: aspectOf(it) }, SIZED(m) ? { imageSize: sizeOf(it) } : {}) } });
+    const { j, model } = await gem(IMG_MODELS, imgIdx, body);
     const p = ((j.candidates || [])[0] || {}).content;
     const im = p && (p.parts || []).map((x) => x.inlineData || x.inline_data).find(Boolean);
     if (!im) throw new Error("Không nhận được hình (" + (((j.candidates || [])[0] || {}).finishReason || "?") + ")");

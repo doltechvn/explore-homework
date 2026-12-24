@@ -1,0 +1,422 @@
+[
+ {
+  "voice": "kim",
+  "text": "Hooray! The toys are tidy, and you know them all!",
+  "id": "u332"
+ },
+ {
+  "voice": "narrator",
+  "text": "My toy friends",
+  "id": "u333"
+ },
+ {
+  "voice": "narrator",
+  "text": "Indoor games",
+  "id": "u334"
+ },
+ {
+  "voice": "narrator",
+  "text": "Outdoor fun",
+  "id": "u335"
+ },
+ {
+  "voice": "kim",
+  "text": "Oh no! The toys are everywhere! Let's put the toys away.",
+  "id": "u337"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! Three boxes: My toy friends, Indoor games and Outdoor fun.",
+  "id": "u338"
+ },
+ {
+  "voice": "narrator",
+  "text": "My toy friends: a teddy bear, a doll, a robot, a dinosaur, an alien, a monster, a puppet and an action figure.",
+  "id": "u339"
+ },
+ {
+  "voice": "narrator",
+  "text": "Indoor games: building blocks, a puzzle and a board game.",
+  "id": "u340"
+ },
+ {
+  "voice": "narrator",
+  "text": "Outdoor fun: a kite, a balloon, a pinwheel, a scooter and a skateboard.",
+  "id": "u341"
+ },
+ {
+  "voice": "kim",
+  "text": "Now read the words and put the toys away!",
+  "id": "u342"
+ },
+ {
+  "voice": "kim",
+  "text": "Read the word. Which box is it in? Tap the right box!",
+  "id": "u343"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! The toys are in the boxes!",
+  "id": "u344"
+ },
+ {
+  "voice": "narrator",
+  "text": "My toy friends!",
+  "id": "u345"
+ },
+ {
+  "voice": "narrator",
+  "text": "Indoor games!",
+  "id": "u346"
+ },
+ {
+  "voice": "narrator",
+  "text": "Outdoor fun!",
+  "id": "u347"
+ },
+ {
+  "voice": "kim",
+  "text": "Read the four words. Which one is from a different box? Tap it!",
+  "id": "u348"
+ },
+ {
+  "voice": "kim",
+  "text": "A kite goes in the Outdoor fun box. The others go in the My toy friends box!",
+  "id": "u349"
+ },
+ {
+  "voice": "kim",
+  "text": "A scooter goes in the Outdoor fun box. The others go in the Indoor games box!",
+  "id": "u350"
+ },
+ {
+  "voice": "kim",
+  "text": "A doll goes in the My toy friends box. The others go in the Outdoor fun box!",
+  "id": "u351"
+ },
+ {
+  "voice": "kim",
+  "text": "A board game goes in the Indoor games box. The others go in the My toy friends box!",
+  "id": "u352"
+ },
+ {
+  "voice": "kim",
+  "text": "A puzzle goes in the Indoor games box. The others go in the Outdoor fun box!",
+  "id": "u353"
+ },
+ {
+  "voice": "kim",
+  "text": "Building blocks go in the Indoor games box. The others go in the My toy friends box!",
+  "id": "u354"
+ },
+ {
+  "voice": "kim",
+  "text": "Let's play Toy Bingo! Listen to the toy. Tap the right picture!",
+  "id": "u355"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen. Tap the right toy!",
+  "id": "u356"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look! One pinwheel, near the boy.",
+  "id": "u357"
+ },
+ {
+  "voice": "boy",
+  "text": "This is a pinwheel.",
+  "id": "u358"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now three pinwheels, near the boy.",
+  "id": "u359"
+ },
+ {
+  "voice": "boy",
+  "text": "These are pinwheels.",
+  "id": "u360"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look up! One kite, far away.",
+  "id": "u361"
+ },
+ {
+  "voice": "boy",
+  "text": "That is a kite.",
+  "id": "u362"
+ },
+ {
+  "voice": "narrator",
+  "text": "Two kites, far away.",
+  "id": "u363"
+ },
+ {
+  "voice": "boy",
+  "text": "Those are kites.",
+  "id": "u364"
+ },
+ {
+  "voice": "narrator",
+  "text": "Near: this and these. Far away: that and those. Now tap a card and listen!",
+  "id": "u365"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the boy and the toys. Near or far? One or two? Tap the word for the gap!",
+  "id": "u366"
+ },
+ {
+  "voice": "narrator",
+  "text": "These are dolls.",
+  "id": "u367"
+ },
+ {
+  "voice": "narrator",
+  "text": "That is a skateboard.",
+  "id": "u368"
+ },
+ {
+  "voice": "narrator",
+  "text": "These are puppets.",
+  "id": "u369"
+ },
+ {
+  "voice": "narrator",
+  "text": "This is a balloon.",
+  "id": "u370"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Read the sentence. Is it right? Tap tick or cross!",
+  "id": "u371"
+ },
+ {
+  "voice": "narrator",
+  "text": "These are teddy bears.",
+  "id": "u372"
+ },
+ {
+  "voice": "narrator",
+  "text": "That is a monster.",
+  "id": "u373"
+ },
+ {
+  "voice": "narrator",
+  "text": "This is a puzzle.",
+  "id": "u374"
+ },
+ {
+  "voice": "narrator",
+  "text": "These are dinosaurs.",
+  "id": "u375"
+ },
+ {
+  "voice": "narrator",
+  "text": "That is a kite.",
+  "id": "u376"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look! The boy points at a toy. It is near. Listen to the boy. His friend answers.",
+  "id": "u377"
+ },
+ {
+  "voice": "boy",
+  "text": "What is this?",
+  "id": "u378"
+ },
+ {
+  "voice": "girl",
+  "text": "It's a puppet.",
+  "id": "u379"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now he points far away. Two puzzles!",
+  "id": "u380"
+ },
+ {
+  "voice": "girl",
+  "text": "They are puzzles.",
+  "id": "u381"
+ },
+ {
+  "voice": "boy",
+  "text": "Is this a robot?",
+  "id": "u382"
+ },
+ {
+  "voice": "girl",
+  "text": "No, it isn't. It's an alien.",
+  "id": "u383"
+ },
+ {
+  "voice": "boy",
+  "text": "Are those pinwheels?",
+  "id": "u384"
+ },
+ {
+  "voice": "narrator",
+  "text": "What questions: say the toy. It's a puppet! Is and Are questions: say yes or no. Yes, they are! Now tap a card and listen!",
+  "id": "u385"
+ },
+ {
+  "voice": "kim",
+  "text": "They are building blocks.",
+  "id": "u386"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is this a skateboard?",
+  "id": "u387"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are these robots?",
+  "id": "u388"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Listen to the boy's question: What, or Is and Are? Tap his friend's answer!",
+  "id": "u389"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen to the question. Tap the right answer!",
+  "id": "u390"
+ },
+ {
+  "voice": "girl",
+  "text": "It's a scooter.",
+  "id": "u391"
+ },
+ {
+  "voice": "girl",
+  "text": "No, it isn't. It's an action figure.",
+  "id": "u392"
+ },
+ {
+  "voice": "boy",
+  "text": "What are these?",
+  "id": "u393"
+ },
+ {
+  "voice": "girl",
+  "text": "They are monsters.",
+  "id": "u394"
+ },
+ {
+  "voice": "boy",
+  "text": "Are those teddy bears?",
+  "id": "u395"
+ },
+ {
+  "voice": "girl",
+  "text": "Yes, they are.",
+  "id": "u396"
+ },
+ {
+  "voice": "boy",
+  "text": "Are these balloons?",
+  "id": "u397"
+ },
+ {
+  "voice": "girl",
+  "text": "No, they aren't. They are kites.",
+  "id": "u398"
+ },
+ {
+  "voice": "boy",
+  "text": "What is that?",
+  "id": "u399"
+ },
+ {
+  "voice": "girl",
+  "text": "It's a doll.",
+  "id": "u400"
+ },
+ {
+  "voice": "boy",
+  "text": "Is that a board game?",
+  "id": "u401"
+ },
+ {
+  "voice": "girl",
+  "text": "Yes, it is.",
+  "id": "u402"
+ },
+ {
+  "voice": "girl",
+  "text": "They are balloons.",
+  "id": "u403"
+ },
+ {
+  "voice": "kim",
+  "text": "Kim asks about the boy and the toys. Is it near or far? One or two? Answer with It's, They are, or Yes and No, and get to the teddy!",
+  "id": "u404"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the boy! Near him: this is, these are. Far away: that is, those are.",
+  "id": "u405"
+ },
+ {
+  "voice": "kim",
+  "text": "One action figure. It's an action figure!",
+  "id": "u406"
+ },
+ {
+  "voice": "kim",
+  "text": "Are these dinosaurs?",
+  "id": "u407"
+ },
+ {
+  "voice": "kim",
+  "text": "Two scooters. They are scooters!",
+  "id": "u408"
+ },
+ {
+  "voice": "narrator",
+  "text": "They are scooters.",
+  "id": "u409"
+ },
+ {
+  "voice": "kim",
+  "text": "Is that a skateboard?",
+  "id": "u410"
+ },
+ {
+  "voice": "kim",
+  "text": "One balloon. It's a balloon!",
+  "id": "u411"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a balloon.",
+  "id": "u412"
+ },
+ {
+  "voice": "kim",
+  "text": "Are those kites?",
+  "id": "u413"
+ },
+ {
+  "voice": "kim",
+  "text": "Two puppets. They are puppets!",
+  "id": "u414"
+ },
+ {
+  "voice": "narrator",
+  "text": "They are puppets.",
+  "id": "u415"
+ },
+ {
+  "voice": "kim",
+  "text": "Is this a board game?",
+  "id": "u416"
+ }
+]

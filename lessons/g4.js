@@ -43,6 +43,7 @@
     img: "assets/g4/img/",
     aud: "assets/g4/audio/",
     finishLine: "Hooray! You can read and write about big and small!",
+    wordCards: "below",   /* the word cards sit in a row under the picture, never on it (engine: TYPES.watch / explore) */
 
     plan: [
       { id: "vocab",   label: "Vocabulary", img: G3("scene-body"), awning: "#e5534b" },
@@ -51,8 +52,8 @@
     ],
     focus: {
       [G3("scene-body")]: { x: 30, y: 1, w: 40, h: 98 },
-      [G3("cart-head")]: { x: 20, y: 2, w: 60, h: 64 }, [G3("cart-face")]: { x: 20, y: 2, w: 60, h: 66 },
-      [G3("cart-arms")]: { x: 4, y: 2, w: 92, h: 66 }, [G3("cart-legs")]: { x: 20, y: 2, w: 60, h: 64 },
+      [G3("cart-head")]: { x: 20, y: 2, w: 60, h: 80 }, [G3("cart-face")]: { x: 20, y: 2, w: 60, h: 86 },   /* cards under the picture (wordCards): each view frames the whole part, chin / hands / feet included */
+      [G3("cart-arms")]: { x: 4, y: 2, w: 92, h: 82 }, [G3("cart-legs")]: { x: 20, y: 2, w: 60, h: 66 },
       "ph-robot-big": { x: 27, y: 3, w: 46, h: 95 }, "ph-robot-small": { x: 27, y: 3, w: 46, h: 95 },
       "ph-an-small": { x: 27, y: 10, w: 46, h: 88 }, "ph-boy-big": { x: 27, y: 14, w: 46, h: 72 }, "ph-greenmon": { x: 30, y: 5, w: 40, h: 93 }
     },

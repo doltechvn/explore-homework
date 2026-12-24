@@ -22,6 +22,7 @@
     img: "assets/g3/img/",
     aud: "assets/g3/audio/",
     finishLine: "Hooray! You know your body words!",
+    wordCards: "below",   /* the word cards sit in a row under the picture, never on it (engine: TYPES.watch / explore) */
 
     plan: [
       { id: "vocab",   label: "Vocabulary", img: "scene-body", awning: "#e5534b" },
@@ -29,8 +30,8 @@
     ],
     focus: {
       "scene-body": { x: 30, y: 1, w: 40, h: 98 },
-      "cart-head": { x: 20, y: 2, w: 60, h: 64 }, "cart-face": { x: 20, y: 2, w: 60, h: 66 },
-      "cart-arms": { x: 4, y: 2, w: 92, h: 66 }, "cart-legs": { x: 20, y: 2, w: 60, h: 64 },
+      "cart-head": { x: 20, y: 2, w: 60, h: 80 }, "cart-face": { x: 20, y: 2, w: 60, h: 86 },   /* cards under the picture (wordCards): each view frames the whole part, chin / hands / feet included */
+      "cart-arms": { x: 4, y: 2, w: 92, h: 82 }, "cart-legs": { x: 20, y: 2, w: 60, h: 66 },
       "ph-an": { x: 30, y: 3, w: 40, h: 95 }, "ph-bao": { x: 30, y: 3, w: 40, h: 95 }, "ph-hana": { x: 30, y: 3, w: 40, h: 95 }, "ph-teddy": { x: 28, y: 3, w: 44, h: 95 }
     },
     mapDeco: [

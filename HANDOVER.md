@@ -1,16 +1,18 @@
 # HANDOVER — EXPLORE Homework Web (bàn giao sang Claude Code, 2026-11-24)
 
-> Đọc file này trước, rồi `SOURCE_OF_TRUTH.md` (quyết định #1–57, mốc, changelog).
+> Đọc file này trước, rồi `SOURCE_OF_TRUTH.md` (quyết định #1–61 — #60 đang ở nhánh `unit-g`; mốc, changelog).
 > Repo này là **nguồn duy nhất**. Thư mục `explore-hw` trên máy cloud cũ không còn dùng.
 
 ## 1. Đang ở đâu
 
 | Mục | Trạng thái |
 |---|---|
-| Site chính `explore-homework.dol.vn` | (2026-11-25) Unit H (H1–H5) + Unit I (I1–I5), giao diện v4+v5 + phần thưởng (dấu chặng, chọn món, con phố / cửa hàng, hộ chiếu) |
+| Site chính `explore-homework.dol.vn` | (deploy 2026-12-23, `main` bbd035d; tự deploy khi push `main`) Unit C (C1–C5, My Farm) + Unit D (D1–D5, My Garden) + Unit F (F1–F5, My Pet Park) + Unit G (G1–G5, quái vật) + Unit H (H1–H5) + Unit I (I1–I5), giao diện v4+v5 + phần thưởng (dấu chặng, chọn món, con phố / cửa hàng, hộ chiếu) |
 | `/preview/` | Bản sao để thử giao diện kế tiếp (hiện = trang chính) |
+| Unit C | C1–C5 + nền + phần thưởng "My Farm" + logo — đã lên site chính 2026-12-23 (`main` bbd035d) — xem SOURCE_OF_TRUTH Changelog 12-16…12-23 |
+| Unit D | D1–D5 + nền + phần thưởng "My Garden" + logo — đã lên site chính 2026-12-16 (`main` 40dbfd5) — xem SOURCE_OF_TRUTH mục Mốc #12 |
+| Unit E | E1–E5 + nền + phần thưởng "My Toy Garage" + logo — gộp `origin/main` 2026-12-24 (Thanh duyệt cách gỡ xung đột) và đưa lên `main` cùng ngày — xem SOURCE_OF_TRUTH mục Mốc #13 + Changelog 12-24. Tài liệu `explore-unit-e/` (ngoài git) |
 | Unit H | Map đã chốt (mục 3), slide đã tải về máy, **chưa viết code** |
-| Unit E (nhánh `unit-e`, 2026-12-03) | Chứa cả `unit-f` + `unit-g` (commit 18582eb). ✅ E1, E2, E3 (2026-12-03), E4 (2026-12-06), E5 (2026-12-13) có giọng ElevenLabs, đã QA + sửa; nền / thưởng "My Toy Garage" + logo xong 2026-12-16 (`assets/unit-e/`, có giọng câu logo, đã QA + sửa); E1 "Garage doors" làm lại xong 2026-12-15 (answer `style: "garage"`). Map: SOT mục 13 · tài liệu `explore-unit-e/` (ngoài git) · audit: bản sao `tools/audit/{serve.py,run5.js}` trong scratchpad đổi cổng 8766 → 8783 (để chạy song song với H/G/F). Chưa gộp lên `main` (Thanh quyết) |
 
 ## 2. Việc kế tiếp (theo thứ tự)
 
@@ -52,9 +54,13 @@ Chi tiết sư phạm Unit H: Project doc `claude/unit-H-handover.md` (trong Pro
 
 ## 4. Deploy
 
-- Push: `git push origin main` (remote GitHub `thanhtran-commits/explore-hw`). Dokploy **chưa** có webhook → phải bấm Deploy tay.
-- Dokploy: admin.dol.vn → project EXPLORE homework → app → **Deploy** → Confirm, chờ ~70 s. Nếu ra trang đăng nhập: **Thanh tự đăng nhập** (Claude không nhập mật khẩu).
-- Kiểm tra: mở site, console `window.EXPLORE_BUILD` = build mới.
+*(Đổi 2026-12-15, quyết định #61.)*
+
+- Repo: **`doltechvn/explore-homework`** (remote `origin`). Repo cũ `thanhtran-commits/explore-hw` chỉ còn để lưu (remote `personal`), không push nữa.
+- Hosting: **DOL Platform** (admin.dol.vn, đăng nhập Google DOL) → project *EXPLORE Homework* → app `web`. Nguồn: GitHub `doltechvn/explore-homework`, nhánh `main`, **Auto deploy bật** → **push `main` là lên web thật sau ~1 phút**, không cần bấm Deploy. (Dokploy cũ đã được chuyển sang DOL Platform ngày 12-11.)
+- Vì vậy: làm trên nhánh `unit-<u>`, push thoải mái; chỉ gộp / push `main` khi unit đã audit + QA và người phụ trách unit đó đã đồng ý (Thanh: A–H, Huy: I–O).
+- Build lỗi hoặc cần deploy lại: admin.dol.vn → app `web` → Deployments (xem log) / **Deploy** → Confirm. Mỗi người tự đăng nhập (Claude không nhập mật khẩu).
+- Kiểm tra: mở site, console `window.EXPLORE_BUILD` = build mới. (Push chỉ sửa `*.md` / `tools/` thì Docker dùng lại bản build cũ, số build giữ nguyên — bình thường.)
 - Cloudflare cache cả URL `.js` trần (kể cả 404) → trang luôn gọi `?v=<build>` (Dockerfile tự gắn).
 
 ## 5. Kiểm tra bố cục
@@ -70,7 +76,7 @@ node tools/audit/run5.js i1 phone,mac # chỉ 1 lesson, vài cỡ màn
 ## 6. Pipeline giọng & hình (chạy trong Chrome của Thanh)
 
 - **Key API** (Gemini, ElevenLabs): Thanh tự gõ vào trang của chính Thanh; chỉ dùng trong JS của trang, **không bao giờ in ra hay hỏi trong chat**. Không mở `~/Downloads/ELEVENLABS.env`.
-- Image: `gemini-3-pro-image-preview`, ảnh mẫu lấy từ raw.githubusercontent của repo; chấm bằng `gemini-flash-latest` (2.5-flash đã ngừng). File tự tải về `~/Downloads/` → gom vào `~/Downloads/explore-pipeline/` → đổi webp vào `assets/…`.
+- Image: `gemini-nano-banana-3` (Nano Banana 3, cần key Gemini trả phí; tự lùi về `gemini-3-pro-image-preview` → `gemini-2.5-flash-image`), ảnh mẫu lấy từ raw.githubusercontent của repo; chấm bằng `gemini-flash-latest` (2.5-flash đã ngừng). File tự tải về `~/Downloads/` → gom vào `~/Downloads/explore-pipeline/` → đổi webp vào `assets/…`.
 - Voice: tạo + chỉnh tốc độ ~3.45 âm tiết/s + model kiểm tra phát âm, tạo lại câu lỗi.
 
 ## 7. Câu hỏi còn treo (hỏi Thanh)
@@ -79,4 +85,4 @@ node tools/audit/run5.js i1 phone,mac # chỉ 1 lesson, vài cỡ màn
 2. Giữ hay bỏ icon bữa ăn trên trời ở I5?
 3. Lỗi nhỏ còn lại của v5: hình Tom's day chỉ cao ~20% trên laptop; Lift the lid có khoảng trống cạnh loa trên laptop.
 4. Race home: câu mở "Read the question" + thu lại câu đó.
-5. Tranh cảnh dọc cho điện thoại; 4 game cốt truyện cho Unit I; webhook GitHub → Dokploy (cần Thanh cho phép).
+5. Tranh cảnh dọc cho điện thoại; 4 game cốt truyện cho Unit I; ~~webhook GitHub → Dokploy~~ (xong 12-15: DOL Platform tự deploy khi push `main`).

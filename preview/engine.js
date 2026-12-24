@@ -409,6 +409,7 @@
   function showUnit(uid) {
     const u = CAT.units.find((x) => x.id === uid);
     if (!u || !u.ready) return showUnits();
+    lastUnit = uid;
     screen("unit");
     try { history.replaceState(null, "", "#unit-" + uid.toLowerCase()); } catch (e) {}
     const scroller = h("div", { class: "nv-scroll" });
@@ -919,15 +920,24 @@
     /* an open cart: its foods stand on the counter as Kim names them (same row as Explore vocab) */
     const cartOf = (scene) => (L.street && L.street.carts ? L.street.carts.find((x) => x.scene === scene) : null) || null;
     const upright = () => cam.cam.clientWidth < cam.cam.clientHeight * 0.9;
+    /* lesson wordCards:"below" (Unit G): the word pictures ARE the people / body parts already in the scene, so the cards
+       never sit on the picture: a row of word cards between the picture and Kim's line, on every screen */
+    const below = L.wordCards === "below";
+    if (below) root.classList.add("below");
+    /* below: the row holds only the words THIS step says at that scene (G4 says some of a cart's words; G1's grammar
+       steps say none → no row at all), so a faint card always means "coming next", never "never comes" */
+    const saidAt = {};
+    cues.forEach((c) => { if (c.food) (saidAt[c.scene] = saidAt[c.scene] || new Set()).add(c.food); });
     let wc = null;   /* { cart, counter, items } of the cart on screen */
     /* landscape: the whole counter row (as Explore); upright: the cart itself, the row narrowed to it */
     function cartFrame(ct) {
       if (ct.focus) return ct.focus;
+      if (below) return focusOf(ct.scene);
       if (!upright()) return CART_WIDE;
       const f = focusOf(ct.scene); return union(f, { x: f.x, y: 84, w: f.w, h: 14 });
     }
     function placeRow() {
-      if (!wc) return;
+      if (!wc || below) return;
       const up = upright() && !wc.cart.focus, f = focusOf(wc.cart.scene);
       wc.counter.classList.toggle("tight", up);
       const m = f.w * 0.05;   /* a little in from the cart's edges, so the ring never touches the screen edge */
@@ -937,9 +947,16 @@
       const ct = cartOf(c.scene);
       if (wc && (!ct || wc.cart !== ct)) { wc.counter.remove(); wc = null; }
       if (!ct) return false;
-      if (!wc) { wc = { cart: ct, ...cartCounter(ct, "span") }; wc.counter.classList.add("watch"); cam.canvas.append(wc.counter); placeRow(); }
+      if (!wc) {
+        const foods = below ? ct.foods.filter((f) => saidAt[ct.scene] && saidAt[ct.scene].has(f)) : ct.foods;
+        if (!foods.length) return true;   /* below, no word said here: no row (and no solo card either) */
+        wc = { cart: ct, ...cartCounter({ ...ct, foods }, "span") }; wc.counter.classList.add("watch");
+        if (below) { wc.counter.classList.add("row"); bottom.insertBefore(wc.counter, cap); } else cam.canvas.append(wc.counter);
+        placeRow();
+      }
       ct.foods.forEach((f) => {
         const el = wc.items[f], on = list.includes(f);
+        if (!el) return;
         el.style.animationDelay = "0ms";
         el.classList.toggle("wait", !on);
         el.classList.toggle("sel", f === now); el.classList.toggle("heard", f === now);
@@ -981,12 +998,18 @@
       return list;
     }
     /* foods heard at this cart: on the cart's counter (drawCart); a scene without a cart (I5's sky) shows the word's
-       picture + label on the scene itself, at the bottom of the part the cue looks at — never a card row */
+       picture + label on the scene itself, at the bottom of the part the cue looks at — never a card row
+       (wordCards:"below", G5: the words heard so far as a row under the picture instead) */
     let solo = null;
     function drawFoods(c, list, popLast) {
       if (solo) { solo.remove(); solo = null; }
       if (drawCart(c, list, popLast ? list[list.length - 1] : null)) return;
-      if (list.length) {
+      if (list.length && below) {
+        solo = cartCounter({ foods: list }, "span").counter;
+        solo.classList.add("watch", "row");
+        const last = solo.lastChild; last.style.animationDelay = "0ms"; if (popLast) last.classList.add("sel", "heard");
+        bottom.insertBefore(solo, cap);
+      } else if (list.length) {
         const f = focusOf(c.scene), m = f.w * 0.05;
         solo = cartCounter({ foods: list }, "span").counter;
         solo.classList.add("watch", "tight", "solo");
@@ -1025,23 +1048,30 @@
       }
       txt.innerHTML = html;
     }
-    async function runFrom(k) {
-      const tk = ++token;
-      for (i = k; i < cues.length; i++) {
+    /* again = Kim's head tapped: cue k is already on screen, so only its sound plays again, then the sequence goes on */
+    let started = false;
+    async function runFrom(k, again) {
+      const tk = ++token; started = true;
+      /* own index j: a run cut off by a tap wakes from its sleep and must not move the shared i on (it would skip a cue) */
+      for (let j = k; j < cues.length; j++) {
         if (!alive(run) || tk !== token) return;
+        i = j;
         const c = cues[i];
-        drawLayer(c); drawText(c);
-        drawFoods(c, foodsBefore(i).concat(c.food ? [c.food] : []), !!c.food);
-        cam.show(c.scene, focusCue(c));
+        if (!(again && i === k)) {
+          drawLayer(c); drawText(c);
+          drawFoods(c, foodsBefore(i).concat(c.food ? [c.food] : []), !!c.food);
+          cam.show(c.scene, focusCue(c));
+        }
         head.classList.add("talk"); head.firstChild.style.backgroundImage = `url("${kimArt("head-point")}")`;
         await cueSound(c, tk);
+        if (!alive(run) || tk !== token) return;   /* a newer run (a tap) owns Kim's head now */
         head.classList.remove("talk");
-        if (!alive(run) || tk !== token) return;
         await sleep(c.after != null ? c.after : (c.food ? 550 : 450));
       }
-      if (alive(run) && tk === token) { goBtn.classList.add("pulse"); head.firstChild.style.backgroundImage = `url("${kimArt("head-wave")}")`; }
+      if (alive(run) && tk === token) { i = cues.length; goBtn.classList.add("pulse"); head.firstChild.style.backgroundImage = `url("${kimArt("head-wave")}")`; }
     }
-    head.onclick = () => { token++; head.classList.add("talk"); const c = cues[Math.min(i, cues.length - 1)]; playSafe(() => cueSound(c, token)).then(() => head.classList.remove("talk")); };
+    /* replay the cue on screen, then carry on from the next one (after the last cue: just that cue again) */
+    head.onclick = () => { if (started && alive(run)) runFrom(Math.min(i, cues.length - 1), true); };
     /* actors' picture ratios first, so the first framing is already right */
     Promise.all(cues.flatMap((c) => (c.actors || []).map((a) => aspectOf(a.img))).concat(cues.map((c) => aspectOf(c.scene)))).then(() => alive(run) && runFrom(0));
     return () => { token++; cam.stop(); };
@@ -1058,7 +1088,8 @@
     const total = all.length;
     /* bar: icons of the words heard (empty dots for the rest), ≤ 6 per row; tap → every word */
     const cols = total <= 6 ? total : Math.ceil(total / 2);
-    const slots = h("div", { class: "st-slots", style: `--cols:${Math.min(6, cols)};--all:${total}` });
+    /* landscape: every word in one row — more than 14 (C5: 20 animals) → two rows, or the bar runs into ✕ */
+    const slots = h("div", { class: "st-slots", style: `--cols:${Math.min(6, cols)};--all:${total > 14 ? Math.ceil(total / 2) : total}` });
     const slotOf = {};
     all.forEach((w) => { const s = h("span", { class: "st-slot", title: L.words[w].label }); slotOf[w] = s; slots.append(s); });
     const count = h("small", { class: "st-count" });
@@ -1079,12 +1110,18 @@
     cam.onFrame = (f) => frameColumn(root, f, 0);
     let counter = null, cart = null;
     const upright = () => cam.cam.clientWidth < cam.cam.clientHeight * 0.9;
-    const cartFocus = () => cart.focus || (upright() ? focusOf(cart.scene) : CART_WIDE);
+    /* lesson wordCards:"below" (Unit G): the cards sit in the tray under the picture on landscape screens too (one row) */
+    const below = L.wordCards === "below";
+    if (below) root.classList.add("below");
+    const inTray = () => below || upright();
+    const cartFocus = () => cart.focus || (inTray() ? focusOf(cart.scene) : CART_WIDE);
     function placeCounter() {
-      const up = !!counter && upright();
+      const up = !!counter && inTray();
       if (counter && up && counter.parentNode !== tray) tray.append(counter);
       if (counter && !up && counter.parentNode !== cam.layer) cam.layer.append(counter);
       tray.hidden = !up;
+      /* below only: one row of cards when there is room — landscape, or an upright tablet (an upright phone keeps 2 per row) */
+      tray.classList.toggle("wide", below && up && (!upright() || cam.cam.clientWidth >= 600));
     }
     cam.onResize = () => { const was = tray.hidden; placeCounter(); if (cart && was !== tray.hidden) cam.show(cart.scene, cartFocus()); };
     const done = () => heard.size >= total;
@@ -1282,15 +1319,16 @@
       h("span", { class: "t px-read", html: wlabel(L.words[w]), style: `--lf:${lfit(L.words[w].label)}` }), h("i", { class: "spk", html: ICON3.speaker }));
   }
   /* a grid of word cards: equal cards on a grid, the group centred (columns / rows from the number of words) */
-  function tileGrid(n) {
-    const land = Math.min(6, n <= 6 ? n : Math.ceil(n / 2)), port = n <= 4 ? 2 : n <= 12 ? 3 : 4;
+  /* landCols (D5, opt-in by the recap step): more columns side by side on a wide screen (18 words: 9 × 2 instead of 6 × 3 — the tiles stay readable on a phone turned sideways) */
+  function tileGrid(n, landCols) {
+    const land = landCols ? Math.min(landCols, n) : Math.min(6, n <= 6 ? n : Math.ceil(n / 2)), port = n <= 4 ? 2 : n <= 12 ? 3 : 4;
     return h("div", { class: "st-grid", style: `--cl:${land};--rl:${Math.ceil(n / land)};--cp:${port};--rp:${Math.ceil(n / port)}` });
   }
   /* ---------- RECAP (F3): every word of the part; PLAY AGAIN · CONTINUE ---------- */
   TYPES.recap = function (step) {
     const root = h("div", { class: "st st-recap" });
     const words = step.words || Object.keys(L.words);
-    const grid = tileGrid(words.length);
+    const grid = tileGrid(words.length, step.landCols);
     /* mid-part (E1 "Tap the colours": more steps of the part follow) — no PLAY AGAIN (it would restart the part), no "complete" jingle,
        Kim says step.instruction, a heard card turns blue and the bar fills; CONTINUE shows once every word was heard (like the Explore
        panel; its place is kept, so nothing jumps) and the teacher's record gets the words heard. A recap that ends its part is unchanged. */
@@ -1370,21 +1408,44 @@
   }
 
   /* ---------- speaking checks used by ANSWER: BE + every food (+ verb), or the short answer ---------- */
+  /* one spoken answer → lower case, letters / apostrophes only. D1: speech recognition writes numbers as digits ("There is 1 banana",
+     "2 hands") and drops the apostrophe ("theres") → words first, so "one" / "two" / "there's" are checked like the spoken words */
+  const NUM_W = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
+  const normSay = (t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/\b\d+\b/g, (d) => NUM_W[+d] || d).replace(/\btheres\b/g, "there's").replace(/[^a-z' ]/g, " ") + " ";
   /* they / we / you + are (F1+): speech recognition often writes "they're" as "there're" / "there are" and "we're" as "were" */
   const BE_RX = { he: /\bhe ?'?s\b|\bhe is\b|\bhis\b|\bhes\b/, she: /\bshe ?'?s\b|\bshe is\b|\bshes\b/, it: /\bit ?'?s\b|\bit is\b|\bits\b/, i: /\bi ?'?m\b|\bi am\b|\bim\b|\bam\b/,
     they: /\bthey ?'?re\b|\bthey are\b|\btheyre\b|\bthere are\b|\bthere ?'?re\b|\btheir\b|\bthere\b(?!'s| is\b| isn| was)/,   /* their / there: how speech recognition often writes "they're" (E1 QA) */ we: /\bwe ?'?re\b|\bwe are\b|\bwere\b/, you: /\byou ?'?re\b|\byou are\b|\byoure\b|\byour\b/,
     /* E1+ (opt-in by item s:"sg" / "pl"): a noun subject — "The bus is yellow." / "The cars are pink." The noun is one of the item's foods; the item gives its model + the step a beLine */
-    sg: /\bis\b|\w's\b/, pl: /\bare\b|\w ?'re\b/ };
-  const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're" };
+    sg: /\bis\b|\w's\b/, pl: /\bare\b|\w ?'re\b/,
+    /* D3+ (opt-in by item s:"like" + step.polarity): "I like peas." / "I don't like onions." (item.neg = the sad face) ·
+     * s:"likeany" = a question about the child: like or don't like, both right */
+    like: /\bi (?:really )?like\b/, likeany: /\bi (?:(?:don'?t|do not|dont) )?(?:really )?like\b/,
+    /* D5+ (opt-in by item s:"favf" / "favv"): "My favourite fruit is an apple." / "My favorite vegetable's a carrot." (a / an is not checked: speech recognition) */
+    favf: /\bmy fav\w* fruit(?: is|'s|s)\b/, favv: /\bmy fav\w* vegetable(?: is|'s|s)\b/,
+    /* C3+ (opt-in by item s:"favany"): What's your favourite animal? → "My favourite animal is a pig." OR "I like pigs." (both taught, sheet C3) */
+    favany: /\bmy fav\w* animal(?: is|'s|s)\b|\bi (?:really )?like\b/,
+    /* B (this / that / these / those as the subject — only lessons whose items say s: "this" … use them) */
+    this: /\bthis ?'?s\b|\bthis is\b|\bthisis\b/, that: /\bthat ?'?s\b|\bthat is\b|\bthats\b/, these: /\bthese ?'?re\b|\bthese are\b/, those: /\bthose ?'?re\b|\bthose are\b/ };   /* fruit / vegetable question (QA 12-06) · "fruits a banana" = how speech recognition often writes "fruit's a banana" */
+  const PRON = { he: "He's", she: "She's", it: "It's", i: "I'm", they: "They're", we: "We're", you: "You're", this: "This is", that: "That is", these: "These are", those: "Those are" };
   /* adjective words (G1: big, tall…) have no -ing verb: the model sentence uses the full form "He is big." (as the G1 slides) */
-  const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are" };
+  const FULL = { he: "He is", she: "She is", it: "It is", i: "I am", they: "They are", we: "We are", you: "You are", this: "This is", that: "That is", these: "These are", those: "Those are" };
+  /* B: the "who" hint for this ↔ that / these ↔ those mix-ups (near / far: the B1 / B3 STS error) */
+  const OTHER_SUBJ = { this: ["that", "these", "those", "it"], that: ["this", "these", "those", "it"], these: ["those", "this", "that"], those: ["these", "this", "that"] };
   /* "got" words (G3 body parts): has / have instead of BE — "He's got two hands." · "I've got two eyes." */
   const HAS_RX = { he: /\bhe ?'?s\b|\bhe has\b|\bhes\b|\bhis\b/, she: /\bshe ?'?s\b|\bshe has\b|\bshes\b/, it: /\bit ?'?s\b|\bit has\b|\bits\b/, i: /\bi ?'?ve\b|\bi have\b|\bive\b/ };
   const PRON_GOT = { he: "He's", she: "She's", it: "It's", i: "I've" };
   /* pool: the verbs this step tells apart (default eating / drinking; H3: wearing / holding via step.verbSet) */
   /* who (G, opt-in by step.whoLine): the right word but another he/she/it → "who", not "Full sentence, please!" (he/she/it mix-ups are the G1/G3 STS error) */
-  function judgeSentence(alts, subj, foods, verbs, pool = ["eating", "drinking"], who = false) {
-    const norm = alts.map((t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z' ]/g, " ") + " ");
+  /* F5 Look and tell (step.polarity): a ticked word → "He is tired." · a crossed word → "He isn't happy." (item.neg).
+   * Only steps with polarity check it: a positive answer must have no not / isn't / aren't, a negative one needs pronoun + isn't / aren't / is not / 's not */
+  const NEG_RX = { he: /\bhe (isn'?t|is not|isnt)\b|\bhe ?'?s not\b|\bhes not\b|\bhis not\b/, she: /\bshe (isn'?t|is not|isnt)\b|\bshe ?'?s not\b|\bshes not\b/,
+    it: /\bit (isn'?t|is not|isnt)\b|\bit ?'?s not\b|\bits not\b/, i: /\bi ?'?m not\b|\bi am not\b|\bim not\b/,
+    they: /\b(they|there) (aren'?t|are not|arent)\b|\b(they|there) ?'?re not\b|\btheyre not\b/, we: /\bwe (aren'?t|are not|arent)\b|\bwe ?'?re not\b/, you: /\byou (aren'?t|are not|arent)\b|\byou ?'?re not\b/,
+    like: /\bi (?:don'?t|do not|dont) (?:really )?like\b/, likeany: /\bi (?:don'?t|do not|dont) (?:really )?like\b/ };   /* D3: "I don't like onions." */
+  const NOT_RX = /\b(not|isn'?t|aren'?t|isnt|arent)\b/;
+  /* neg: undefined = no polarity check (every lesson before F5) · true / false = the answer must be negative / positive (else "polar") */
+  function judgeSentence(alts, subj, foods, verbs, pool = ["eating", "drinking"], who = false, neg) {
+    const norm = alts.map(normSay);
     /* sayRx (G5): regexes the word must match instead of say — "is big" counts, "two big hands" does not.
      * nearRx: a looser match for the hints only ("big" / "he big" → "Full sentence, please!", not "Look at the picture again") */
     const has = (t, f) => { const w = L.words[f]; return !(w.reject && w.reject.some((x) => t.includes(x))) && (w.sayRx ? w.sayRx.some((r) => new RegExp(r).test(t)) : w.say.some((k) => t.includes(k))); };
@@ -1392,11 +1453,12 @@
     const vx = (v) => new RegExp("\\b" + v.slice(0, -3));   /* word start, so "meat" doesn't count as "eat" */
     const verbOk = (t) => !verbs || (verbs.every((v) => vx(v).test(t)) && pool.filter((v) => !verbs.includes(v)).every((v) => !vx(v).test(t)));
     const got = foods.length && foods.every((f) => L.words[f].verb === "got");
-    const subjOk = (t) => (got ? HAS_RX[subj].test(t) && /\bgot\b/.test(t) : BE_RX[subj].test(t));
+    const subjOk = (t) => (got ? HAS_RX[subj].test(t) && /\bgot\b/.test(t) : neg ? NEG_RX[subj].test(t) : BE_RX[subj].test(t) && (neg === undefined || subj === "likeany" || !NOT_RX.test(t)));
     if (norm.some((t) => subjOk(t) && foods.every((f) => has(t, f)) && (got || verbOk(t)))) return "ok";
+    if (neg !== undefined && norm.some((t) => (BE_RX[subj].test(t) || NEG_RX[subj].test(t)) && foods.every((f) => has(t, f)))) return "polar";
     if (verbs && norm.some((t) => foods.every((f) => has(t, f)) && !verbOk(t))) return "verb";
     const near = (t, f) => (L.words[f].nearRx ? L.words[f].nearRx.some((r) => new RegExp(r).test(t)) : has(t, f));
-    const other = (t) => ["he", "she", "it"].filter((p) => p !== subj).some((p) => (got ? HAS_RX[p].test(t) && /\bgot\b/.test(t) : BE_RX[p].test(t)));
+    const other = (t) => (OTHER_SUBJ[subj] || ["he", "she", "it"].filter((p) => p !== subj)).some((p) => (got ? HAS_RX[p].test(t) && /\bgot\b/.test(t) : BE_RX[p].test(t)));
     if (who && subj !== "i" && norm.some((t) => !subjOk(t) && other(t) && foods.every((f) => has(t, f)))) return "who";
     if (norm.some((t) => foods.every((f) => near(t, f)))) return "be";
     if (norm.some((t) => foods.some((f) => has(t, f)))) return "more";
@@ -1404,14 +1466,19 @@
   }
   /* short answers: "Yes, she is." / "No, he isn't." — Yes/No must match, and the pronoun + is/isn't must be there.
    * G5: the verb comes from the model short answer — "Yes, it has." / "No, he hasn't." (Has … got?) check has / hasn't the same way */
-  const auxOf = (it) => (/\bhas(n'?t)?\b/i.test(it.short) ? "has" : /\bare(n'?t)?\b/i.test(it.short) ? "are" : "is");   /* F5: "Yes, they are." / "No, they aren't." */
+  const auxOf = (it) => (/\bdo(n'?t)?\b/i.test(it.short) ? "do" : /\bhas(n'?t)?\b/i.test(it.short) ? "has" : /\bare(n'?t)?\b/i.test(it.short) ? "are" : "is");   /* F5: "Yes, they are." / "No, they aren't." · D5: "Yes, I do." / "No, I don't." */
   /* sNot (G, opt-in by step.sNot): "No, she's not." is right too (is only — "No, he's not" is no answer to "Has he got…?") */
+  /* any (D5, opt-in by item): a question about the child — "Do you like peas?" → "Yes, I do." and "No, I don't." are both right */
   function judgeShort(alts, it, sNot = false) {
+    if (it.any) { const y = judgeShort(alts, Object.assign({}, it, { any: false, short: "Yes, " + it.s + " " + auxOf(it) + "." }), sNot);
+      const n = judgeShort(alts, Object.assign({}, it, { any: false, short: "No, " + it.s + " " + auxOf(it) + "n't." }), sNot);
+      return y === "ok" || n === "ok" ? "ok" : y === "short" || n === "short" ? "short" : "yn"; }   /* "Yes, I like." → the short-answer hint, not "Yes or no?" (QA 12-06) */
     const yes = it.short.startsWith("Yes"), aux = auxOf(it);
-    const norm = alts.map((t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z' ]/g, " ") + " ");
+    const norm = alts.map(normSay);
     const yn = (t) => (yes ? /\b(yes|yeah|yep)\b/ : /\b(no|nope)\b/).test(t);
-    const tail = (t) => yes ? new RegExp("\\b" + it.s + " " + aux + "\\b").test(t)   /* "Yes, she's" is the STS Insights error → not accepted */ && !new RegExp(aux + "n'?t|" + aux + " not").test(t)
-                            : new RegExp("\\b" + it.s + " (" + aux + "n'?t|" + aux + " not|" + aux + "nt)\\b|\\b" + aux + "n'?t\\b").test(t);
+    const sx = it.s === "they" ? "(they|there)" : it.s;   /* B5: speech recognition writes "they are" as "there are" (BE_RX takes it too) */
+    const tail = (t) => yes ? new RegExp("\\b" + sx + " " + aux + "\\b").test(t)   /* "Yes, she's" is the STS Insights error → not accepted */ && !new RegExp(aux + "n'?t|" + aux + " not").test(t)
+                            : new RegExp("\\b" + sx + " (" + aux + "n'?t|" + aux + " not|" + aux + "nt)\\b|\\b" + aux + "n'?t\\b").test(t);
     const notS = (t) => sNot && !yes && aux === "is" && new RegExp("\\b(" + it.s + " ?'?s|" + it.s + "s" + (it.s === "he" ? "|his" : "") + ") not\\b").test(t);
     if (norm.some((t) => yn(t) && (tail(t) || notS(t)))) return "ok";
     if (norm.some(yn)) return "short";
@@ -1428,7 +1495,7 @@
     P.aa(step.instruction || step.intro);
     function optionsFor(t) {
       const set = [t, L.confusable[t]];
-      const rest = shuffle((step.pool || Object.keys(L.words)).filter((w) => !set.includes(w)));   /* pool (E3, opt-in): the words a 3rd bubble may be — not the colour words */
+      const rest = shuffle((step.pool || Object.keys(L.words)).filter((w) => !set.includes(w)));   /* pool (opt-in): the words a 3rd bubble may be — F3: only the 9 feelings, not the family words · E3: not the colour words */
       while (set.length < step.options) set.push(rest.pop());
       return shuffle(set);
     }
@@ -1770,7 +1837,7 @@
     const verbOf = (f) => L.words[f].verb || "eating";
     const model = (it) => `${pron[it.s]}${it.s === "i" ? "'m" : "'s"} ${verbOf(it.f)} ${L.words[it.f].label}.`;
     function judge(alts, it) {
-      const norm = alts.map((t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z' ]/g, " ") + " ");
+      const norm = alts.map(normSay);
       const w = L.words[it.f];
       const hasFood = (t) => !(w.reject && w.reject.some((x) => t.includes(x))) && w.say.some((k) => t.includes(k));
       const vb = verbOf(it.f), other = vb === "eating" ? "drinking" : "eating";
@@ -1892,7 +1959,7 @@
     });
     return speaking(step, run, P, {
       items, speaker: spk, intro: step.intro, maxMs: 9000,
-      doneLine: "Well done! You can ask and answer!", praise: ["Great answer!", "Well done!", "Super!"],
+      doneLine: step.doneLine || "Well done! You can ask and answer!", praise: ["Great answer!", "Well done!", "Super!"],
       aa: (it) => it.q,
       paint: async (it, tk, live) => {
         paintPic(it); if (live) pic.animate([{ opacity: 0, transform: "scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 300 });
@@ -1906,18 +1973,23 @@
         /* not (E3 "Is it red or purple?", opt-in per item): the other colour said too ("It's red or purple") is no answer → foodLine */
         const notSaid = (t) => it.not.some((f) => L.words[f].say.some((k) => (" " + t.toLowerCase().replace(/[^a-z' ]/g, " ") + " ").includes(k)));
         const use = it.not && !it.short ? alts.filter((t) => !notSaid(t)) : alts;
-        let v = it.short ? judgeShort(alts, it, step.sNot) : judgeSentence(use, it.s, it.foods, verbs, step.verbSet, !!whoLine);
+        let v = it.short ? judgeShort(alts, it, step.sNot) : judgeSentence(use, it.s, it.foods, verbs, step.verbSet, !!whoLine, step.polarity ? !!it.neg : undefined);
+        /* pool (D5, opt-in by item): a question about the child — any ONE word of the pool is right ("What fruit do you like?" → "I like mangoes.") */
+        if (it.pool && !it.short) { const vs = it.pool.map((f) => judgeSentence(alts, it.s, [f], null, step.verbSet)); v = vs.includes("ok") ? "ok" : vs.includes("be") ? "be" : "food"; }
         if (v === "ok") return true;
-        if (use !== alts && judgeSentence(alts, it.s, it.foods, verbs, step.verbSet) === "ok") return step.foodLine || "Look at the picture again. Try again!";
+        /* sAlt (B): another subject is right too — "What is this?" → "This is a robot." or "It's a robot." */
+        if (!it.short && it.sAlt && it.sAlt.some((s2) => judgeSentence(alts, s2, it.foods, verbs, step.verbSet) === "ok")) return true;
+        if (use !== alts && judgeSentence(alts, it.s, it.foods, verbs, step.verbSet) === "ok") return it.foodLine || step.foodLine || "Look at the picture again. Try again!";
         /* alsoOk: other things in the picture that are right too (H1: "He's wearing a T-shirt" when the model says trousers) */
         if (!it.short && it.alsoOk && it.alsoOk.some((f) => judgeSentence(alts, it.s, [f], verbs, step.verbSet) === "ok")) return true;
         if (whoLine && v !== "who" && !it.short && it.alsoOk && it.alsoOk.some((f) => judgeSentence(alts, it.s, [f], verbs, step.verbSet, true) === "who")) v = "who";   /* "She is young" for Kai (young = alsoOk) */
         /* ynLine (E3 "Is it red or blue?", opt-in): "Yes" / "No" and no colour → its own hint, not "Look at the picture" */
         if (step.ynLine && !it.short && v === "food" && alts.some((t) => /\b(yes|yeah|yep|no|nope)\b/i.test(t))) return step.ynLine;
         const pv = it.short ? "" : partsOf(it)[0].verb;   /* got (G3+) · an -ing verb (I, H) · none = an adjective (G1) */
-        return v === "who" ? whoLine : v === "verb" ? (step.verbLine || "Eating or drinking? Try again!") : v === "yn" ? "Yes or no? Look again!" : v === "short" ? (it.short.startsWith("Yes") ? `Say: Yes, ${it.s} ${auxOf(it)}!` : `Say: No, ${it.s} ${auxOf(it)}n't!`)
+        if (v === "polar") return it.neg ? step.negLine : step.posLine;   /* F5: the tick / the red line tells which */
+        return v === "who" ? whoLine : v === "verb" ? (step.verbLine || "Eating or drinking? Try again!") : v === "yn" ? (it.ynLine || "Yes or no? Look again!") : v === "short" ? it.shortLine ? it.shortLine : (it.short.startsWith("Yes") ? `Say: Yes, ${it.s} ${auxOf(it)}!` : `Say: No, ${it.s} ${auxOf(it)}n't!`)
           : v === "be" ? (step.beLine || it.beLine) ? (it.beLine || step.beLine) : (pv === "got" ? `Full sentence, please! ${PRON_GOT[it.s]} got…` : pv ? `Full sentence, please! ${PRON[it.s]} ${pv}…` : `Full sentence, please! ${FULL[it.s]}…`)
-          : v === "more" ? (step.moreLine || "Good! Say all the food on the plate!") : (step.foodLine || "Look at the picture again. Try again!");
+          : v === "more" ? (step.moreLine || "Good! Say all the food on the plate!") : (it.foodLine || step.foodLine || "Look at the picture again. Try again!");
       },
       model, playModel: (it) => Audio_.speak(model(it), "narrator"),
       onReveal: (it, good) => { if (good) movePawn(); if (garage && good && gscene) gscene.classList.add("win"); }
@@ -2055,6 +2127,7 @@
   async function showUnitPage(uid, o = {}) {
     const u = CAT.units.find((x) => x.id === uid);
     if (!u || !u.street) return showPassport();
+    lastUnit = uid;
     screen("street");
     try { history.replaceState(null, "", "#passport-" + uid.toLowerCase()); } catch (e) {}
     const run = runId, S = u.street, ls = u.lessons || [];
@@ -2207,9 +2280,13 @@
   }
 
   /* ---- teachers / testers: fill fake progress (☰ menu; #reward-test). mode: "almost" = L1–L4 done, L5 one step short · "all" · "clear" ---- */
-  async function demoProgress(mode) {
-    const u = CAT.units.find((x) => x.street && x.ready);
+  let lastUnit = null;   /* the unit the learner / teacher was last in (unit path, its passport page or one of its lessons) */
+  const demoUnit = (uid) => { const ok = (x) => x && x.street && x.ready; const by = (id) => CAT.units.find((x) => x.id === id);
+    return [by(uid), by(lastUnit)].find(ok) || CAT.units.find(ok); };
+  async function demoProgress(mode, uid) {
+    const u = demoUnit(uid);
     if (!u) return;
+    lastUnit = u.id;   /* the menu after #reward-test-<u> names the unit just filled */
     try { localStorage.removeItem(Rewards.key); } catch (e) {}
     Rewards.d = null; Rewards.load();
     const PCT = [[95, 80, 60], [92, 96, 75], [65, 90, 93], [85, 72, 98], [94, 88, 91]];
@@ -2242,6 +2319,7 @@
   async function openLesson(lid, stepId) {
     const meta = lessonMeta(lid);
     if (!meta || !meta.ready) return showUnits();
+    lastUnit = meta.unit.id;
     pickLater.delete(lid);   /* a skipped reward pick is offered again on this visit */
     if (L.id !== lid) {
       const p = await packOf(lid);
@@ -2280,7 +2358,7 @@
     for (const u of CAT.units) for (const l of (u.lessons || [])) if (l.ready) {
       const keep = window.LESSON; window.LESSON = null; await loadScript(l.file); const pack = window.LESSON; window.LESSON = keep;
       if (!pack) continue;
-      const ws = Object.values(pack.words || {});
+      const ws = Object.values(pack.words || {}).filter((w) => w.audio);   /* words with no DOL recording (B1, B2: label through the Voice Pipeline) are not listed */
       box.append(h("h3", {}, `Từ vựng ${pack.id} (audio DOL) · ${ws.length}`));
       ws.forEach((w) => { const src = (w.audio.startsWith("@") ? "assets/" + w.audio.slice(1) : pack.aud + w.audio) + ".mp3"; const row = h("button", { class: "nv-vrow", type: "button" }, h("span", { class: "p" }, "▶"), h("span", {}, w.label)); row.onclick = () => playRow(row, src); all.push([row, src]); box.append(row); });
     }
@@ -2297,7 +2375,8 @@
     if (hsh === "passport") return showPassport();
     const pp = hsh.match(/^passport-([a-j])$/);
     if (pp) return showUnitPage(pp[1].toUpperCase(), { back: showPassport });
-    if (hsh === "reward-test") return demoProgress("almost").then(showPassport);
+    const rt = hsh.match(/^reward-test(?:-([a-j]))?$/);
+    if (rt) return demoProgress("almost", rt[1] && rt[1].toUpperCase()).then(showPassport);
     showUnits();
   }
 
@@ -2318,7 +2397,8 @@
       m.append(h("button", { type: "button", onclick: () => { try { localStorage.removeItem(Store.key); } catch (e) {} Results.data = {}; close(); showMap(); } }, "↺ Xoá kết quả & làm lại từ đầu"));
       m.append(h("button", { type: "button", onclick: () => { close(); showVoices(); } }, "🎧 Nghe audio (GV)"));
     }
-    m.append(h("small", {}, "Thử phần thưởng (GV): điền tiến độ giả cho Unit I."),
+    const du = demoUnit();
+    if (du) m.append(h("small", {}, `Thử phần thưởng (GV): điền tiến độ giả cho Unit ${du.id} · ${du.title}. Muốn unit khác: mở unit đó trước.`),
       h("button", { type: "button", onclick: demo("almost") }, "🧪 Demo: L1–L4 xong, L5 còn bước cuối"),
       h("button", { type: "button", onclick: demo("all") }, "🧪 Demo: xong cả 5 lesson (có logo)"),
       h("button", { type: "button", onclick: demo("clear") }, "🧪 Demo: xoá hết tiến độ & phần thưởng"));

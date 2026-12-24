@@ -13,15 +13,81 @@
  */
 (function () {
   const cart = (id, name) => ({ id, img: "assets/unit-i/cart-" + id + ".webp", name });
+  const pet = (id, name) => ({ id, img: "assets/unit-f/pet-" + id + ".webp", name });
   const costume = (id, name) => ({ id, img: "assets/unit-h/costume-" + id + ".webp", name });
   const toy = (id, name) => ({ id, img: "assets/unit-e/toy-" + id + ".webp", name });
+  const farm = (id, name) => ({ id, img: "assets/unit-c/farm-" + id + ".webp", name });   /* Unit C: farm things for My Farm (no animals) */
+  const plant = (id, name) => ({ id, img: "assets/unit-d/plant-" + id + ".webp", name });   /* Unit D: My Garden (not unit words) */
+  const monster = (id, name) => ({ id, img: "assets/unit-g/monster-" + id + ".webp", name });   /* Unit G: friendly monster guests, each shows a look / body word (unit language: no "beautiful" for it, numbers only a / two) */
   window.CATALOG = {
     splash: { bg: "assets/unit-i/bg-unit.webp" },
     units: [
       { id: "A", title: "At school", badge: "🎒" },
-      { id: "B", title: "Unit B", badge: "📦" },
-      { id: "C", title: "At the farm", nick: "The farm", badge: "🐄" },
-      { id: "D", title: "Unit D", badge: "📦" },
+      {
+        /* Unit B — Toys (syllabus "Unit 2 - At home"; this / that / these / those). B1 built 2026-12-16 on branch unit-b.
+         * Rewards: theme A "My Toy Shelf" (approved with the map 2026-12-16) — pictures not drawn yet, so no rewards / street / logo here yet. */
+        id: "B", title: "Toys", nick: "Toy Box", badge: "🧸", ready: true,
+        cover: "assets/b1/img/scene-shelf.webp",
+        lessons: [
+          { id: "B1", title: "This and that", skills: ["L", "S"], file: "lessons/b1.js", ready: true, cover: "assets/b1/img/scene-shelf.webp", bg: "assets/b1/img/scene-this.webp" },
+          { id: "B2", title: "Read and write: toy friends", skills: ["R", "W"], file: "lessons/b2.js", ready: true, cover: "assets/b2/img/scene-isthis-2.webp", bg: "assets/b2/img/scene-isthat-2.webp" },
+          { id: "B3", title: "These and those", skills: ["L", "S"], file: "lessons/b3.js", ready: true, cover: "assets/b3/img/scene-toys.webp", bg: "assets/b3/img/scene-these.webp" },
+          { id: "B4", title: "Read and write: indoor & outdoor fun", skills: ["R", "W"], file: "lessons/b4.js", ready: true, cover: "assets/b4/img/g-room-yes.webp", bg: "assets/b4/img/g-park-yes.webp" },
+          { id: "B5", title: "Tidy-up time: revision", skills: ["L", "S", "R", "W"], file: "lessons/b5.js", review: true, ready: true, cover: "assets/b5/img/scene-tidy.webp", bg: "assets/b5/img/scene-mess.webp" }
+        ]
+      },
+      {
+        /* Unit C (C1–C5 built 2026-12-16…22 on branch unit-c; map explore-unit-c/MAP-UNIT-C.md). Rewards "My Farm": farm THINGS, not animals
+         * (Unit F Pet Park has lamb, duckling, chick, mouse) — Image Pipeline 12-22 (tools/image-jobs-c.json): street / logo / 20 farm things;
+         * bg-unit / bg-c2…c5 from the slides (people-free; bg-c1 = the C1 pet room). */
+        id: "C", title: "At the farm", nick: "My Farm", badge: "🐄", ready: true,
+        cover: "assets/c1/img/scene-room-pets.webp", bg: "assets/unit-c/bg-unit.webp",
+        logo: { img: "assets/unit-c/logo.webp", text: "MY FARM" },
+        street: { img: "assets/unit-c/street.webp", title: "My Farm",
+          spots: [[12, 81.6], [30.7, 81.6], [50, 81.6], [69, 81.6], [88.5, 81.6]], cart: { w: 17, base: 2 } },
+        rewardPrompt: "Pick a thing for your farm!",
+        rewardButton: "ADD TO MY FARM",
+        rewardGoal: "Fill all 5 spots to get the *My Farm logo*!",
+        logoSay: "Hooray! You finished At the farm!",
+        lessons: [
+          { id: "C1", title: "The pet room", skills: ["L", "S"], file: "lessons/c1.js", ready: true, cover: "assets/c1/img/scene-room-pets.webp", bg: "assets/c1/img/bg-room2.webp",
+            rewards: [farm("barn", "Red barn"), farm("windmill", "Windmill"), farm("tractor", "Tractor"), farm("haystack", "Haystack")] },
+          { id: "C2", title: "Read and write: pets", skills: ["R", "W"], file: "lessons/c2.js", ready: true, cover: "assets/c2/img/shop.webp", bg: "assets/unit-c/bg-c2.webp",
+            rewards: [farm("scarecrow", "Scarecrow"), farm("pond", "Pond"), farm("beehive", "Beehive"), farm("appletree", "Apple tree")] },
+          { id: "C3", title: "Old MacDonald's farm", skills: ["L", "S"], file: "lessons/c3.js", ready: true, cover: "assets/c3/img/farm.webp", bg: "assets/unit-c/bg-c3.webp",
+            rewards: [farm("well", "Water well"), farm("wheelbarrow", "Wheelbarrow"), farm("truck", "Farm truck"), farm("pumpkins", "Pumpkins")] },
+          { id: "C4", title: "Read and write: farm animals", skills: ["R", "W"], file: "lessons/c4.js", ready: true, cover: "assets/c4/img/st-pond.webp", bg: "assets/unit-c/bg-c4.webp",
+            rewards: [farm("birdhouse", "Birdhouse"), farm("sunflowers", "Sunflowers"), farm("wateringcan", "Watering can"), farm("gate", "Farm gate")] },
+          { id: "C5", title: "From farm to home", skills: ["L", "S", "R", "W"], file: "lessons/c5.js", review: true, ready: true, cover: "assets/c5/img/title.webp", bg: "assets/unit-c/bg-c5.webp",
+            rewards: [farm("strawberries", "Strawberries"), farm("veggies", "Vegetable bed"), farm("picnic", "Picnic table"), farm("balloon", "Hot-air balloon")] }
+        ]
+      },
+      {
+        /* Unit D — D1 built 2026-12-03, D2 + D3 2026-12-04, D4 + D5 2026-12-06 on branch unit-d. Rewards: plants → "My Garden"
+         * (theme A, Thanh 2026-12-03; Image Pipeline 2026-12-07: bg-unit / street / logo / 20 plants drawn (QA 12-07: giant pumpkin → tulip, pomegranate redrawn, cut-out pockets removed); bg-d2…d5 from the slides, bg-d1 = d1 bg-shop).
+         * The plants are NOT unit words (lemon / lime / corn and the 18 fruit + vegetable words stay out). */
+        id: "D", title: "At the market", nick: "Garden", badge: "🌻", ready: true,
+        cover: "assets/d1/img/scene-market.webp", bg: "assets/unit-d/bg-unit.webp",
+        logo: { img: "assets/unit-d/logo.webp", text: "MY GARDEN" },
+        street: { img: "assets/unit-d/street.webp", title: "My Garden",
+          spots: [[11.7, 81.6], [31, 81.6], [50, 81.6], [69.2, 81.6], [88.5, 81.6]], cart: { w: 17, base: 2 } },
+        rewardPrompt: "Pick a plant for your garden!",
+        rewardButton: "ADD TO MY GARDEN",
+        rewardGoal: "Fill all 5 spots to get the *Garden logo*!",
+        logoSay: "Hooray! You got the Garden logo!",   /* like G: "You finished At the market!" read badly and came right after D5's "You finished Market day!" (QA 12-07) */
+        lessons: [
+          { id: "D1", title: "Fruits", skills: ["L", "S"], file: "lessons/d1.js", ready: true, cover: "assets/d1/img/scene-table.webp", bg: "assets/d1/img/bg-shop.webp",
+            rewards: [plant("strawberry", "Strawberry"), plant("cherry", "Cherry"), plant("blueberry", "Blueberry"), plant("peach", "Peach")] },
+          { id: "D2", title: "Read and write: fruits", skills: ["R", "W"], file: "lessons/d2.js", ready: true, cover: "assets/d2/img/scene-read.webp", bg: "assets/unit-d/bg-d2.webp",
+            rewards: [plant("plum", "Plum"), plant("raspberry", "Raspberry"), plant("avocado", "Avocado"), plant("papaya", "Papaya")] },
+          { id: "D3", title: "Vegetables", skills: ["L", "S"], file: "lessons/d3.js", ready: true, cover: "assets/d3/img/scene-table.webp", bg: "assets/unit-d/bg-d3.webp",
+            rewards: [plant("pumpkin", "Pumpkin"), plant("broccoli", "Broccoli"), plant("cabbage", "Cabbage"), plant("cucumber", "Cucumber")] },
+          { id: "D4", title: "Read and write: vegetables", skills: ["R", "W"], file: "lessons/d4.js", ready: true, cover: "assets/d4/img/scene-garden.webp", bg: "assets/unit-d/bg-d4.webp",
+            rewards: [plant("pepper", "Pepper"), plant("lettuce", "Lettuce"), plant("aubergine", "Aubergine"), plant("radish", "Radish")] },
+          { id: "D5", title: "Market day", skills: ["L", "S", "R", "W"], file: "lessons/d5.js", review: true, ready: true, cover: "assets/d5/img/scene-racks.webp", bg: "assets/unit-d/bg-d5.webp",
+            rewards: [plant("sunflower", "Sunflower"), plant("dragonfruit", "Dragon fruit"), plant("pomegranate", "Pomegranate"), plant("tulip", "Tulip")] }
+        ]
+      },
       {
         /* Unit E (branch unit-e, 2026-11-30–). Title from the sheet / handout "At the town". Rewards: toy vehicles (none from the unit's words) → "My Toy Garage"
            (Image Pipeline 12-16, tools/image-jobs-e.json; bg-e1 / bg-e3 / bg-e4 from the slides). */
@@ -48,27 +114,52 @@
         ]
       },
       {
-        /* Unit F (F1 built 2026-11-26, F2 2026-11-30 on branch unit-f; F3–F5 next). No unit backgrounds / rewards / logo yet (Image Pipeline after the lessons). */
-        id: "F", title: "People around us", nick: "People", badge: "👪", ready: true,
-        cover: "assets/f1/img/scene-main.webp",
+        /* Unit F (F1 built 2026-11-26, F2 + F3 2026-11-30, F4 + F5 2026-12-01 on branch unit-f). Rewards: pets → "My Pet Park"
+         * (Image Pipeline 12-02, theme approved by Thanh: bg-unit / bg-f5 / street / logo / 20 pets drawn; bg-f1…f4 from the slides). */
+        id: "F", title: "People around us", nick: "Pet Park", badge: "🐾", ready: true,
+        cover: "assets/f1/img/scene-main.webp", bg: "assets/unit-f/bg-unit.webp",
+        logo: { img: "assets/unit-f/logo.webp", text: "PET PARK" },
+        street: { img: "assets/unit-f/street.webp", title: "My Pet Park",
+          spots: [[11.7, 81.6], [31, 81.6], [50, 81.6], [69.2, 81.6], [88.5, 81.6]], cart: { w: 17, base: 2 } },
+        rewardPrompt: "Pick a pet for your park!",
+        rewardButton: "ADD TO MY PARK",
+        rewardGoal: "Fill all 5 spots to get the *Pet Park logo*!",
+        logoSay: "Hooray! You finished People around us!",
         lessons: [
-          { id: "F1", title: "Family members", skills: ["L", "S"], file: "lessons/f1.js", ready: true, cover: "assets/f1/img/scene-family.webp", bg: "assets/f1/img/scene-room.webp" },
-          { id: "F2", title: "Read and write: family & people", skills: ["R", "W"], file: "lessons/f2.js", ready: true, cover: "assets/f2/img/party-lila.webp", bg: "assets/f2/img/party-room.webp" },
-          { id: "F3", title: "How are they?", skills: ["L", "S"], file: "lessons/f3.js" },
-          { id: "F4", title: "Read and write: feelings", skills: ["R", "W"], file: "lessons/f4.js" },
-          { id: "F5", title: "Who? How? Is…?", skills: ["L", "S", "R", "W"], file: "lessons/f5.js", review: true }
+          { id: "F1", title: "Family members", skills: ["L", "S"], file: "lessons/f1.js", ready: true, cover: "assets/f1/img/scene-family.webp", bg: "assets/f1/img/scene-room.webp",
+            rewards: [pet("puppy", "Puppy"), pet("kitten", "Kitten"), pet("bunny", "Bunny"), pet("hamster", "Hamster")] },
+          { id: "F2", title: "Read and write: family & people", skills: ["R", "W"], file: "lessons/f2.js", ready: true, cover: "assets/f2/img/party-lila.webp", bg: "assets/f2/img/party-room.webp",
+            rewards: [pet("parrot", "Parrot"), pet("goldfish", "Goldfish"), pet("turtle", "Turtle"), pet("guineapig", "Guinea pig")] },
+          { id: "F3", title: "How are they?", skills: ["L", "S"], file: "lessons/f3.js", ready: true, cover: "assets/f3/img/scene-rooms.webp", bg: "assets/f3/img/scene-mess.webp",
+            rewards: [pet("pony", "Pony"), pet("duckling", "Duckling"), pet("hedgehog", "Hedgehog"), pet("lamb", "Lamb")] },
+          { id: "F4", title: "Read and write: feelings", skills: ["R", "W"], file: "lessons/f4.js", ready: true, cover: "assets/f4/img/p-babies.webp", bg: "assets/unit-f/bg-f4.webp",
+            rewards: [pet("frog", "Frog"), pet("chick", "Chick"), pet("mouse", "Mouse"), pet("lizard", "Lizard")] },
+          { id: "F5", title: "Who? How? Is…?", skills: ["L", "S", "R", "W"], file: "lessons/f5.js", review: true, ready: true, cover: "assets/f5/img/h-babies-tired.webp", bg: "assets/unit-f/bg-f5.webp",
+            rewards: [pet("panda", "Panda"), pet("koala", "Koala"), pet("penguin", "Penguin"), pet("fox", "Fox")] }
         ]
       },
       {
-        /* Unit G — in progress (G1, G2 built 2026-11-24, G3, G4, G5 2026-11-25 on branch unit-g). No unit backgrounds / rewards / logo yet (Image Pipeline). */
+        /* Unit G — G1, G2 built 2026-11-24, G3, G4, G5 2026-11-25 on branch unit-g; backgrounds (slides), 20 monster guests, party room + logo (Image Pipeline) 2026-11-30. */
         id: "G", title: "Appearance & body", nick: "Looks", badge: "👀", ready: true,
-        cover: "assets/g1/img/scene-main.webp",
+        cover: "assets/g1/img/scene-main.webp", bg: "assets/unit-g/bg-unit.webp",
+        logo: { img: "assets/unit-g/logo.webp", text: "LOOKS" },
+        street: { img: "assets/unit-g/street.webp", title: "My Monster Party",
+          spots: [[12.76, 82.9], [31.43, 83.3], [50.21, 83.5], [68.8, 83.3], [87.63, 83.9]], cart: { w: 20, base: 1.6 } },
+        rewardPrompt: "Pick a monster friend for the party!",
+        rewardButton: "INVITE TO MY PARTY",
+        rewardGoal: "Fill all 5 spots to get the *Looks logo*!",
+        logoSay: "Hooray! You got the Looks logo!",   /* not "You finished Looks!": "Looks" alone can sound like the verb (QA 11-30) */
         lessons: [
-          { id: "G1", title: "Describing characters", skills: ["L", "S"], file: "lessons/g1.js", ready: true, cover: "assets/g1/img/scene-album.webp" },
-          { id: "G2", title: "Read and write: looks", skills: ["R", "W"], file: "lessons/g2.js", ready: true, cover: "assets/g2/img/ph-bigman.webp" },
-          { id: "G3", title: "Body parts", skills: ["L", "S"], file: "lessons/g3.js", ready: true, cover: "assets/g3/img/scene-body.webp" },
-          { id: "G4", title: "Read and write: body", skills: ["R", "W"], file: "lessons/g4.js", ready: true, cover: "assets/g4/img/ph-robots.webp" },
-          { id: "G5", title: "Party guests: revision", skills: ["L", "S", "R", "W"], file: "lessons/g5.js", review: true, ready: true, cover: "assets/g5/img/scene-bags.webp" }
+          { id: "G1", title: "Describing characters", skills: ["L", "S"], file: "lessons/g1.js", ready: true, cover: "assets/g1/img/scene-album.webp", bg: "assets/unit-g/bg-g1.webp",
+            rewards: [monster("tall", "Tall monster"), monster("small", "Small monster"), monster("big", "Big monster"), monster("short", "Short monster")] },
+          { id: "G2", title: "Read and write: looks", skills: ["R", "W"], file: "lessons/g2.js", ready: true, cover: "assets/g2/img/ph-bigman.webp", bg: "assets/unit-g/bg-g2.webp",
+            rewards: [monster("old", "Old monster"), monster("young", "Young monster"), monster("flower", "Flower monster"), monster("silly", "Silly monster")] },
+          { id: "G3", title: "Body parts", skills: ["L", "S"], file: "lessons/g3.js", ready: true, cover: "assets/g3/img/scene-body.webp", bg: "assets/unit-g/bg-g3.webp",
+            rewards: [monster("eyes", "Two big eyes"), monster("ears", "Two big ears"), monster("head", "A big head"), monster("hair", "Rainbow hair")] },
+          { id: "G4", title: "Read and write: body", skills: ["R", "W"], file: "lessons/g4.js", ready: true, cover: "assets/g4/img/ph-robots.webp", bg: "assets/unit-g/bg-g4.webp",
+            rewards: [monster("oneeye", "A big eye"), monster("feet", "Two big feet"), monster("mouth", "A big mouth"), monster("nose", "A big nose")] },
+          { id: "G5", title: "Party guests: revision", skills: ["L", "S", "R", "W"], file: "lessons/g5.js", review: true, ready: true, cover: "assets/g5/img/scene-bags.webp", bg: "assets/unit-g/bg-g5.webp",
+            rewards: [monster("heads", "Two heads"), monster("arms", "Two big arms"), monster("hands", "Two big hands"), monster("robot", "Robot")] }
         ]
       },
       {

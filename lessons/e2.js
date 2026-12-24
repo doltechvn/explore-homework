@@ -233,7 +233,7 @@
             doneLine: "Well done!" },
 
           /* P2 · Writing — Describe the picture (handout Ex7 frame "He is ___ a ___."): one person a page, new names */
-          { type: "gaptext", id: "f-p2", skill: "W", title: "Describe the picture", heading: "Describe the picture", wordsOnly: true, doneLine: "Well done!",
+          { type: "gaptext", id: "f-p2", skill: "W", title: "Describe the picture", heading: "Describe the picture", wordsOnly: true, showPic: true, doneLine: "Well done!",
             intro: "Look at the picture. Read and tap the words that fit the gaps!",
             pages: [
               { img: "gap-motorbike", text: "This is Tom. He is {riding|driving} a {motorbike|bike,car}.", line: "This is Tom. He is riding a motorbike." },

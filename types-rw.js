@@ -44,7 +44,7 @@
    */
   TYPES.choose = function (step, run) {
     const LIS = step.skill === "L";
-    const P = X.practice(step, { cls: "px-choose" });
+    const P = X.practice(step, { cls: "px-choose" + (step.side ? " px-side" : "") });   /* side (B5, opt-in): wide screens put a picture prompt left, the word answers right */
     const items = step.keepOrder ? step.items.slice() : shuffle(step.items); const res = []; let r = 0, answered = false;
     P.aa(step.instruction || step.intro);
     const intro = P.intro(step.intro);
@@ -336,7 +336,8 @@
 
   /* ======================= SORT (P8: three trays, one item at a time) =======================
    * step: { trays: [{ id, label, start: wordId, say }], items: [wordIds], showWords, nameAfter: true → tray names appear only at the end,
-   *         textFirst: true → the card shows only the words; its picture appears after the right tray (so it can't be matched by picture) }
+   *         textFirst: true (E) → the card shows only the words; its picture appears after the right tray (so it can't be matched by picture),
+   *         wordOnly: true (D5) → a reading sort: the card shows the word, the picture only after the right tray }
    * The item is big in the middle; tap the tray it belongs to (word.group). The trays show their first item and "?" until named.
    */
   TYPES.sort = function (step, run) {
@@ -346,8 +347,8 @@
     const pic = h("img", { alt: "" });
     const wordEl = h("span", { class: "px-read" });
     const spk = P.speaker("xs", () => (step.skill === "L" || answered ? Audio_.word(items[r]) : instr(step)()), "Listen");
-    const txt = h("span", { class: "px-sorttxt" });
-    const card = h("div", { class: "px-obj sortpic" + (step.textFirst ? " txt" : "") }, pic, step.textFirst ? txt : null);
+    const txt = h("span", { class: "px-sorttxt" }), big = h("span", { class: "px-bigword" });
+    const card = h("div", { class: "px-obj sortpic" + (step.textFirst ? " txt" : "") + (step.wordOnly ? " wordonly" : "") }, step.wordOnly ? big : pic, step.textFirst ? txt : null);
     const left = h("div", { class: "px-left" });
     const trayEls = {};
     const traysEl = h("div", { class: "px-trays" + (step.trays.length === 4 ? " n4" : step.trays.length === 2 ? " n2" : "") });   /* 4 trays (F2 man / woman / boy / girl): one row, 2 × 2 on a narrow phone; 2 trays: centred pair */
@@ -364,7 +365,9 @@
     const intro = P.intro(step.intro);
     let wrong = 0, locked = true;
     function paint(w) {
-      pic.src = img(word(w).img); wordEl.textContent = word(w).label; txt.textContent = word(w).label; card.classList.toggle("txt", !!step.textFirst);
+      const lbl = step.bare ? word(w).label.replace(/^an? /, "") : word(w).label;   /* step.bare: the word without a / an (B2 "A or an?") */
+      pic.src = img(word(w).img); wordEl.textContent = lbl; txt.textContent = lbl; card.classList.toggle("txt", !!step.textFirst);
+      if (step.wordOnly) { big.textContent = lbl; card.replaceChildren(big); }   /* D5: the word only; the picture after the right tray */
       const more = items.length - items.indexOf(w) - 1;
       left.textContent = more ? more + " more" : "Last one!";
     }
@@ -386,6 +389,7 @@
           locked = true; res[r] = wrong === 0; answered = true;
           if (step.textFirst) card.classList.remove("txt");
           t.count++; t.n.textContent = "+" + t.count; Audio_.sfx("sticker-place");
+          if (step.wordOnly) card.replaceChildren(pic);   /* right tray: now the picture */
           t.el.classList.add("ok"); setTimeout(() => t.el.classList.remove("ok"), 900);
           await P.sheet({ ok: true, text: word(w).label, play: () => Audio_.word(w), auto: async (still) => { await sleep(200); if (still()) await Audio_.word(w); } });
           if (!X.alive(run)) return; r++; show();
@@ -421,7 +425,7 @@
    * Tap a word → it fills the blue gap, the next gap turns blue; tap a filled gap to empty it. CHECK when the page is full.
    */
   TYPES.gaptext = function (step, run) {
-    const P = X.practice(step, { cls: "px-gap" });
+    const P = X.practice(step, { cls: "px-gap" + (step.showPic ? " keep-pic" : "") });   /* showPic (F4 Compare the pictures): the picture IS the task → never hidden */
     const pages = step.pages || [{ img: step.img, text: step.text, line: (step.lines || []).join(" ") }];
     const total = pages.reduce((n, pg) => n + (pg.text.match(/\{[^}]+\}/g) || []).length, 0);
     const res = []; let pg = 0, done = 0, state = null, answered = false;
