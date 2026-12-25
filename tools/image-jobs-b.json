@@ -1,0 +1,352 @@
+{
+ "unit": "B",
+ "note": "Unit B rewards 'My Toy Shelf' (Thanh 2026-12-24 'Duyệt, chạy'): 20 toys (not unit words, not vehicles), the shelf (5 empty cubbies), the logo (blank ribbon: the engine writes TOY BOX), bg-unit. Made by explore-unit-b/scripts/unit_b_jobs.py.",
+ "style": {
+  "obj": "Style: bright, cute children's-book cartoon like the toys in the reference picture: clean dark outlines, soft flat colours with gentle shading, simple rounded shapes. Give the toy a cartoon face only if the description asks for one. ONE toy only, centred, the whole toy visible with a clear white margin on every side, filling about 80% of the picture height, on a pure flat white background (#FFFFFF). No ground shadow, no floor, no scenery. No people, no human faces, no hands. No text, letters, numbers, logos or watermark anywhere.",
+  "costume": "",
+  "bg": "Style: bright, cute children's-book cartoon illustration like the reference picture: clean dark outlines, soft flat colours with gentle shading, warm light, simple rounded shapes. Absolutely NO people, NO children, NO animals, NO faces. NO text, letters, numbers or logos anywhere: every box, book cover and label is blank."
+ },
+ "check": {
+  "obj": [
+   "There is no person, human face or hand anywhere (a toy's cartoon face is fine).",
+   "There is no text, letter, number or logo anywhere.",
+   "It is a bright cartoon children's-book illustration with dark outlines.",
+   "The background is plain flat white with no floor or scenery, and nothing touches the edges of the picture (the whole subject is inside the frame with a margin).",
+   "There is no shadow, floor, grass or base drawn under the toy.",
+   "No white or very light grey part touches the outer outline (every outer edge is coloured and outlined in dark ink)."
+  ],
+  "bg": [
+   "There is no person, child, animal or face anywhere (look carefully at the edges, windows and pictures on the wall).",
+   "There is no readable text, letter, number or logo anywhere (blank labels are fine).",
+   "It is a bright cartoon children's-book illustration with dark outlines."
+  ]
+ },
+ "items": [
+  {
+   "id": "street",
+   "kind": "bg",
+   "aspect": "21:9",
+   "size": "2K",
+   "refs": [
+    "room"
+   ],
+   "prompt": "A very wide 21:9 flat front view of one wall of a bright, tidy playroom, painted like the reference (warm cream wall, light wooden floor strip at the very bottom). ONE long wooden toy shelf, perfectly centred and symmetrical, seen exactly from the front with no perspective and no side panels visible, spanning from about 3% to 97% of the picture width. It has FIVE open square cubbies side by side in ONE row, all exactly the same size and evenly spaced, each with a flat wooden floor at the same height and a plain wooden back panel. The inside of each cubby is about 45% of the picture height. ALL FIVE cubbies are completely EMPTY. Above the shelf only the plain wall, a small round window near the top left corner and a garland of plain coloured triangle flags (no letters). Nothing else on or around the shelf: no toys, no books, no plants.",
+   "shows": "a long wooden shelf with five empty square cubbies in one row on a playroom wall, no people",
+   "extraCheck": [
+    "There are exactly five square cubbies in one row, the same size, and all of them are empty.",
+    "There are no toys anywhere.",
+    "The shelf is seen straight from the front and covers almost the whole width of the picture."
+   ]
+  },
+  {
+   "id": "logo",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "st-logo",
+    "b-toys"
+   ],
+   "prompt": "A round badge emblem with the same layout as the first reference, but drawn as a flat bright cartoon like the second reference (not watercolour): a thick sky-blue (#3D8BD9) outer ring, a cream inner circle, and a BLANK pale-yellow (#FFE9A8) ribbon banner across the lower part of the badge (the ribbon is empty: no words). In the centre above the ribbon: an open red toy chest with a yellow star on the front, a little brown teddy bear and a colourful kite peeking out. These three things together are the one subject of this picture. Every edge of the badge and the ribbon ends is outlined in dark ink.",
+   "shows": "a round blue badge with an open red toy chest, a teddy and a kite in the middle and an empty ribbon",
+   "extraCheck": [
+    "The ribbon is empty: there are no letters on it."
+   ]
+  },
+  {
+   "id": "bg-unit",
+   "kind": "bg",
+   "aspect": "16:9",
+   "size": "2K",
+   "refs": [
+    "room"
+   ],
+   "prompt": "A wide 16:9 view of an empty, bright and tidy playroom painted like the reference: light wooden floor, a soft round rug in the middle, a big window with sunlight at the back, a low wooden toy shelf against the wall with a few things on it (a ball, a small drum, a stack of books with blank covers), a garland of plain coloured triangle flags (no letters) along the wall. Keep the middle of the picture open and uncluttered (buttons will sit on top of it).",
+   "shows": "an empty bright playroom with a rug, a window and a low toy shelf, no people",
+   "extraCheck": [
+    "The middle of the picture is fairly open, not crowded."
+   ]
+  },
+  {
+   "id": "toy-yoyo",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A red wooden yo-yo with a yellow stripe, with a short dark-brown string going straight up from its middle and ending in a small knot (no loop). Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a red yo-yo with a string",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-top",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A colourful spinning top with rainbow stripes and a wooden handle on top, standing on its point. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a striped spinning top",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-duck",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A yellow rubber duck bath toy with an orange beak and a happy face. No water, no splash, no bubbles. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a yellow rubber duck",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-jackbox",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A jack-in-the-box: a blue and yellow toy box with plain sides (no letters) and a solid crank handle on the side, its lid open and a smiling yellow star with a cute face popping out on a spring covered by a red cloth sleeve (no coils showing). Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a jack-in-the-box with a smiling star popping out",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-rockinghorse",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A wooden rocking horse toy painted honey-brown with darker brown spots, a dark-brown mane and tail, a red saddle, standing on solid curved wooden rockers joined by a wooden panel, so there are no open gaps between the legs. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a wooden rocking horse toy",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-drum",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A small red toy drum with a pale-yellow top and yellow ropes in a zigzag around the side, and two drumsticks crossed on top. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a red toy drum with two drumsticks",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-xylophone",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A toy xylophone with rainbow-coloured plain bars (no letters) from big to small, sitting close together on a solid wooden base, and two little mallets. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a rainbow toy xylophone",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-musicbox",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A small pink wooden music box with its lid open, showing a shiny golden inside, and a solid golden winding key on the side, with two big blue music notes just above it. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "an open pink music box with music notes",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot.",
+    "There is no little dancer or figure in the box."
+   ]
+  },
+  {
+   "id": "toy-beachball",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A big inflatable beach ball with red, yellow, blue and green panels (no white panels). Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a striped beach ball",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-rings",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A rainbow stacking-ring toy: five chunky coloured rings from big to small stacked on a wooden peg with a round top. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a rainbow stacking-ring toy",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-jumprope",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A jump rope: a bright blue rope wound into a tight neat coil, with two red wooden handles sticking out (no open loops). Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a jump rope with red handles",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-crown",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A shiny golden toy crown with five rounded points and red, blue and green jewels. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a golden toy crown",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-marbles",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A small blue cloth bag tipped over with six big shiny solid-colour marbles (red, yellow, green, orange, purple, pink) in a little pile in front of it, touching each other. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a blue bag of colourful marbles",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-toypiano",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A small red toy piano with black and white keys and little round legs. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a red toy piano",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-kaleidoscope",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A kaleidoscope toy: a short, chunky colourful tube with stars and swirls on it and a big round coloured eyepiece at one end. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a colourful kaleidoscope tube",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-snowglobe",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A snow globe on a round red wooden base; the glass dome is filled with light-blue water and has a thick dark outline, with a little house, a pine tree and a few snowflakes inside. No people or animals inside. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a snow globe with a little house inside",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-unicorn",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A soft plush unicorn toy, pale lilac with a rainbow mane and tail, a golden horn and a happy face, sitting. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a lilac plush unicorn toy",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-castle",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A small toy castle with pink and blue towers, pointed roofs with little plain flags, and a closed brown arched wooden door; windows are dark blue, not see-through. No hill, grass or moat. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a toy castle with towers",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-wand",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A magic wand toy: a purple stick with a big shiny yellow star on top and a few little sparkles around it. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "a magic wand with a star",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  },
+  {
+   "id": "toy-chest",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "b-toys"
+   ],
+   "prompt": "A small wooden treasure chest with golden edges, its lid open, full of plain gold coins with no symbols or numbers and colourful jewels. Not a teddy bear, doll, robot, kite or any other toy: only this one toy.",
+   "shows": "an open treasure chest with coins and jewels",
+   "extraCheck": [
+    "Exactly one toy is shown, and there is no teddy bear, kite or robot."
+   ]
+  }
+ ]
+}

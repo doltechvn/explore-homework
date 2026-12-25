@@ -15,6 +15,7 @@
   const cart = (id, name) => ({ id, img: "assets/unit-i/cart-" + id + ".webp", name });
   const pet = (id, name) => ({ id, img: "assets/unit-f/pet-" + id + ".webp", name });
   const costume = (id, name) => ({ id, img: "assets/unit-h/costume-" + id + ".webp", name });
+  const toy = (id, name) => ({ id, img: "assets/unit-b/toy-" + id + ".webp", name });   /* Unit B: toys for My Toy Shelf (not unit words, not vehicles) */
   const farm = (id, name) => ({ id, img: "assets/unit-c/farm-" + id + ".webp", name });   /* Unit C: farm things for My Farm (no animals) */
   const plant = (id, name) => ({ id, img: "assets/unit-d/plant-" + id + ".webp", name });   /* Unit D: My Garden (not unit words) */
   const monster = (id, name) => ({ id, img: "assets/unit-g/monster-" + id + ".webp", name });   /* Unit G: friendly monster guests, each shows a look / body word (unit language: no "beautiful" for it, numbers only a / two) */
@@ -24,15 +25,28 @@
       { id: "A", title: "At school", badge: "🎒" },
       {
         /* Unit B — Toys (syllabus "Unit 2 - At home"; this / that / these / those). B1 built 2026-12-16 on branch unit-b.
-         * Rewards: theme A "My Toy Shelf" (approved with the map 2026-12-16) — pictures not drawn yet, so no rewards / street / logo here yet. */
+         * Rewards "My Toy Shelf" (theme A, approved with the map 2026-12-16; drawn 2026-12-24, tools/image-jobs-b.json): a shelf with 5 cubbies,
+         * 20 toys (not unit words, not vehicles), the TOY BOX logo, bg-unit = an empty playroom. */
         id: "B", title: "Toys", nick: "Toy Box", badge: "🧸", ready: true,
-        cover: "assets/b1/img/scene-shelf.webp",
+        cover: "assets/b1/img/scene-shelf.webp", bg: "assets/unit-b/bg-unit.webp",
+        logo: { img: "assets/unit-b/logo.webp", text: "TOY BOX" },
+        street: { img: "assets/unit-b/street.webp", title: "My Toy Shelf",
+          spots: [[16.9, 72], [33.5, 72], [50, 72], [66.4, 72], [82.6, 72]], cart: { w: 12, base: 14.5 } },
+        rewardPrompt: "Pick a toy for your shelf!",
+        rewardButton: "ADD TO MY SHELF",
+        rewardGoal: "Fill all 5 spots to get the *Toy Box logo*!",
+        logoSay: "Hooray! You finished Toys!",
         lessons: [
-          { id: "B1", title: "This and that", skills: ["L", "S"], file: "lessons/b1.js", ready: true, cover: "assets/b1/img/scene-shelf.webp", bg: "assets/b1/img/scene-this.webp" },
-          { id: "B2", title: "Read and write: toy friends", skills: ["R", "W"], file: "lessons/b2.js", ready: true, cover: "assets/b2/img/scene-isthis-2.webp", bg: "assets/b2/img/scene-isthat-2.webp" },
-          { id: "B3", title: "These and those", skills: ["L", "S"], file: "lessons/b3.js", ready: true, cover: "assets/b3/img/scene-toys.webp", bg: "assets/b3/img/scene-these.webp" },
-          { id: "B4", title: "Read and write: indoor & outdoor fun", skills: ["R", "W"], file: "lessons/b4.js", ready: true, cover: "assets/b4/img/g-room-yes.webp", bg: "assets/b4/img/g-park-yes.webp" },
-          { id: "B5", title: "Tidy-up time: revision", skills: ["L", "S", "R", "W"], file: "lessons/b5.js", review: true, ready: true, cover: "assets/b5/img/scene-tidy.webp", bg: "assets/b5/img/scene-mess.webp" }
+          { id: "B1", title: "This and that", skills: ["L", "S"], file: "lessons/b1.js", ready: true, cover: "assets/b1/img/scene-shelf.webp", bg: "assets/b1/img/scene-this.webp",
+            rewards: [toy("yoyo", "Yo-yo"), toy("top", "Spinning top"), toy("duck", "Rubber duck"), toy("jackbox", "Jack-in-the-box")] },
+          { id: "B2", title: "Read and write: toy friends", skills: ["R", "W"], file: "lessons/b2.js", ready: true, cover: "assets/b2/img/scene-isthis-2.webp", bg: "assets/b2/img/scene-isthat-2.webp",
+            rewards: [toy("rockinghorse", "Rocking horse"), toy("drum", "Drum"), toy("xylophone", "Xylophone"), toy("musicbox", "Music box")] },
+          { id: "B3", title: "These and those", skills: ["L", "S"], file: "lessons/b3.js", ready: true, cover: "assets/b3/img/scene-toys.webp", bg: "assets/b3/img/scene-these.webp",
+            rewards: [toy("beachball", "Beach ball"), toy("rings", "Stacking rings"), toy("jumprope", "Jump rope"), toy("crown", "Toy crown")] },
+          { id: "B4", title: "Read and write: indoor & outdoor fun", skills: ["R", "W"], file: "lessons/b4.js", ready: true, cover: "assets/b4/img/g-room-yes.webp", bg: "assets/b4/img/g-park-yes.webp",
+            rewards: [toy("marbles", "Marbles"), toy("toypiano", "Toy piano"), toy("kaleidoscope", "Kaleidoscope"), toy("snowglobe", "Snow globe")] },
+          { id: "B5", title: "Tidy-up time: revision", skills: ["L", "S", "R", "W"], file: "lessons/b5.js", review: true, ready: true, cover: "assets/b5/img/scene-tidy.webp", bg: "assets/b5/img/scene-mess.webp",
+            rewards: [toy("unicorn", "Unicorn"), toy("castle", "Toy castle"), toy("wand", "Magic wand"), toy("chest", "Treasure chest")] }
         ]
       },
       {
