@@ -901,6 +901,10 @@
     const head = h("button", { class: "st-head", type: "button", "aria-label": "Listen again" }, kimHead("wave"));
     const txt = h("div", { class: "st-txt", "aria-live": "polite" });
     const goBtn = iconBtn("st-go", UI.next, "Next", () => next());
+    /* Thanh 12-24: no skipping a lead-in the first time — ➜ stays hidden (its space kept) until Kim's last line ends.
+       A Watch already finished once (Prog.isDone: a replay of the lesson) shows ➜ from the start. */
+    const reveal = () => goBtn.classList.remove("wait");
+    if (!Prog.isDone(step.id)) goBtn.classList.add("wait");
     const cap = h("div", { class: "st-cap" }, head, txt, goBtn);
     const bottom = h("div", { class: "st-bottom" }, board, chips, cap);
     root.append(top, bottom);
@@ -1050,8 +1054,14 @@
     }
     /* again = Kim's head tapped: cue k is already on screen, so only its sound plays again, then the sequence goes on */
     let started = false;
+    /* one watchdog for the step: a tap on Kim's head stops the old clip without ending it (Audio_.stop), so the old run's
+       timer must be cleared here or it would show ➜ mid-narration. boot: the start waits for the pictures' sizes — a picture
+       that never loads must not keep ➜ hidden for good. */
+    let wd = 0;
+    const boot = setTimeout(reveal, 20000);
     async function runFrom(k, again) {
       const tk = ++token; started = true;
+      clearTimeout(boot); clearTimeout(wd);
       /* own index j: a run cut off by a tap wakes from its sleep and must not move the shared i on (it would skip a cue) */
       for (let j = k; j < cues.length; j++) {
         if (!alive(run) || tk !== token) return;
@@ -1063,18 +1073,22 @@
           cam.show(c.scene, focusCue(c));
         }
         head.classList.add("talk"); head.firstChild.style.backgroundImage = `url("${kimArt("head-point")}")`;
+        /* a sound that never ends or fails (a stalled download) must not trap the child: ➜ shows after a long wait */
+        const words = String((c.line && c.line.text) || "").split(/\s+/).length;
+        clearTimeout(wd); wd = setTimeout(reveal, 15000 + words * 600);
         await cueSound(c, tk);
+        if (tk === token) clearTimeout(wd);
         if (!alive(run) || tk !== token) return;   /* a newer run (a tap) owns Kim's head now */
         head.classList.remove("talk");
         await sleep(c.after != null ? c.after : (c.food ? 550 : 450));
       }
-      if (alive(run) && tk === token) { i = cues.length; goBtn.classList.add("pulse"); head.firstChild.style.backgroundImage = `url("${kimArt("head-wave")}")`; }
+      if (alive(run) && tk === token) { i = cues.length; reveal(); goBtn.classList.add("pulse"); head.firstChild.style.backgroundImage = `url("${kimArt("head-wave")}")`; }
     }
     /* replay the cue on screen, then carry on from the next one (after the last cue: just that cue again) */
     head.onclick = () => { if (started && alive(run)) runFrom(Math.min(i, cues.length - 1), true); };
     /* actors' picture ratios first, so the first framing is already right */
     Promise.all(cues.flatMap((c) => (c.actors || []).map((a) => aspectOf(a.img))).concat(cues.map((c) => aspectOf(c.scene)))).then(() => alive(run) && runFrom(0));
-    return () => { token++; cam.stop(); };
+    return () => { token++; clearTimeout(boot); clearTimeout(wd); cam.stop(); };
   };
 
   /* ---------- EXPLORE vocab (S3 · S3b): the scene, whole and uncovered; a thin top bar collects the words heard ---------- */
