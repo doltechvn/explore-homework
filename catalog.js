@@ -15,7 +15,8 @@
   const cart = (id, name) => ({ id, img: "assets/unit-i/cart-" + id + ".webp", name });
   const pet = (id, name) => ({ id, img: "assets/unit-f/pet-" + id + ".webp", name });
   const costume = (id, name) => ({ id, img: "assets/unit-h/costume-" + id + ".webp", name });
-  const toy = (id, name) => ({ id, img: "assets/unit-b/toy-" + id + ".webp", name });   /* Unit B: toys for My Toy Shelf (not unit words, not vehicles) */
+  const toy = (id, name) => ({ id, img: "assets/unit-e/toy-" + id + ".webp", name });
+  const shelfToy = (id, name) => ({ id, img: "assets/unit-b/toy-" + id + ".webp", name });   /* Unit B: toys for My Toy Shelf (not unit words, not vehicles) */
   const farm = (id, name) => ({ id, img: "assets/unit-c/farm-" + id + ".webp", name });   /* Unit C: farm things for My Farm (no animals) */
   const plant = (id, name) => ({ id, img: "assets/unit-d/plant-" + id + ".webp", name });   /* Unit D: My Garden (not unit words) */
   const monster = (id, name) => ({ id, img: "assets/unit-g/monster-" + id + ".webp", name });   /* Unit G: friendly monster guests, each shows a look / body word (unit language: no "beautiful" for it, numbers only a / two) */
@@ -38,15 +39,15 @@
         logoSay: "Hooray! You finished Toys!",
         lessons: [
           { id: "B1", title: "This and that", skills: ["L", "S"], file: "lessons/b1.js", ready: true, cover: "assets/b1/img/scene-shelf.webp", bg: "assets/b1/img/scene-this.webp",
-            rewards: [toy("yoyo", "Yo-yo"), toy("top", "Spinning top"), toy("duck", "Rubber duck"), toy("jackbox", "Jack-in-the-box")] },
+            rewards: [shelfToy("yoyo", "Yo-yo"), shelfToy("top", "Spinning top"), shelfToy("duck", "Rubber duck"), shelfToy("jackbox", "Jack-in-the-box")] },
           { id: "B2", title: "Read and write: toy friends", skills: ["R", "W"], file: "lessons/b2.js", ready: true, cover: "assets/b2/img/scene-isthis-2.webp", bg: "assets/b2/img/scene-isthat-2.webp",
-            rewards: [toy("rockinghorse", "Rocking horse"), toy("drum", "Drum"), toy("xylophone", "Xylophone"), toy("musicbox", "Music box")] },
+            rewards: [shelfToy("rockinghorse", "Rocking horse"), shelfToy("drum", "Drum"), shelfToy("xylophone", "Xylophone"), shelfToy("musicbox", "Music box")] },
           { id: "B3", title: "These and those", skills: ["L", "S"], file: "lessons/b3.js", ready: true, cover: "assets/b3/img/scene-toys.webp", bg: "assets/b3/img/scene-these.webp",
-            rewards: [toy("beachball", "Beach ball"), toy("rings", "Stacking rings"), toy("jumprope", "Jump rope"), toy("crown", "Toy crown")] },
+            rewards: [shelfToy("beachball", "Beach ball"), shelfToy("rings", "Stacking rings"), shelfToy("jumprope", "Jump rope"), shelfToy("crown", "Toy crown")] },
           { id: "B4", title: "Read and write: indoor & outdoor fun", skills: ["R", "W"], file: "lessons/b4.js", ready: true, cover: "assets/b4/img/g-room-yes.webp", bg: "assets/b4/img/g-park-yes.webp",
-            rewards: [toy("marbles", "Marbles"), toy("toypiano", "Toy piano"), toy("kaleidoscope", "Kaleidoscope"), toy("snowglobe", "Snow globe")] },
+            rewards: [shelfToy("marbles", "Marbles"), shelfToy("toypiano", "Toy piano"), shelfToy("kaleidoscope", "Kaleidoscope"), shelfToy("snowglobe", "Snow globe")] },
           { id: "B5", title: "Tidy-up time: revision", skills: ["L", "S", "R", "W"], file: "lessons/b5.js", review: true, ready: true, cover: "assets/b5/img/scene-tidy.webp", bg: "assets/b5/img/scene-mess.webp",
-            rewards: [toy("unicorn", "Unicorn"), toy("castle", "Toy castle"), toy("wand", "Magic wand"), toy("chest", "Treasure chest")] }
+            rewards: [shelfToy("unicorn", "Unicorn"), shelfToy("castle", "Toy castle"), shelfToy("wand", "Magic wand"), shelfToy("chest", "Treasure chest")] }
         ]
       },
       {
@@ -101,7 +102,31 @@
             rewards: [plant("sunflower", "Sunflower"), plant("dragonfruit", "Dragon fruit"), plant("pomegranate", "Pomegranate"), plant("tulip", "Tulip")] }
         ]
       },
-      { id: "E", title: "Transportation", nick: "Transport", badge: "🚌" },
+      {
+        /* Unit E (branch unit-e, 2026-11-30–). Title from the sheet / handout "At the town". Rewards: toy vehicles (none from the unit's words) → "My Toy Garage"
+           (Image Pipeline 12-16, tools/image-jobs-e.json; bg-e1 / bg-e3 / bg-e4 from the slides). */
+        id: "E", title: "At the town", nick: "Toy Garage", badge: "🚌", ready: true,
+        cover: "assets/e1/img/scene-main.webp", bg: "assets/unit-e/bg-unit.webp",
+        logo: { img: "assets/unit-e/logo.webp", text: "TOY GARAGE" },
+        street: { img: "assets/unit-e/street.webp", title: "My Toy Garage",
+          spots: [[12.4, 80.3], [30.7, 80.3], [49.65, 80.3], [68.2, 80.3], [86.4, 80.3]], cart: { w: 17, base: 1.6 } },
+        rewardPrompt: "Pick a toy for your garage!",
+        rewardButton: "ADD TO MY GARAGE",
+        rewardGoal: "Fill all 5 spots to get the *Toy Garage logo*!",
+        logoSay: "Hooray! You finished Toy Garage!",
+        lessons: [
+          { id: "E1", title: "What colour is it?", skills: ["L", "S"], file: "lessons/e1.js", ready: true, cover: "assets/e1/img/item-bus.webp", bg: "assets/unit-e/bg-e1.webp",
+            rewards: [toy("racecar", "Race car"), toy("bulldozer", "Bulldozer"), toy("gokart", "Go-kart"), toy("icecream", "Ice-cream van")] },
+          { id: "E2", title: "A blue train!", skills: ["R", "W"], file: "lessons/e2.js", ready: true, cover: "assets/e2/img/g-train-orange.webp", bg: "assets/unit-e/bg-e2.webp",
+            rewards: [toy("monster", "Monster truck"), toy("mixer", "Cement mixer"), toy("digger", "Digger"), toy("scooter", "Scooter")] },
+          { id: "E3", title: "Town helpers", skills: ["L", "S"], file: "lessons/e3.js", ready: true, cover: "assets/e3/img/item-fire-truck.webp", bg: "assets/unit-e/bg-e3.webp",
+            rewards: [toy("garbage", "Garbage truck"), toy("crane", "Crane"), toy("roller", "Steamroller"), toy("rescue", "Rescue boat")] },
+          { id: "E4", title: "Big, small, fast, slow", skills: ["R", "W"], file: "lessons/e4.js", ready: true, cover: "assets/e4/img/item-helicopter.webp", bg: "assets/unit-e/bg-e4.webp",
+            rewards: [toy("balloon", "Hot-air balloon"), toy("rocket", "Rocket"), toy("submarine", "Submarine"), toy("sailboat", "Sailboat")] },
+          { id: "E5", title: "Vehicle show", skills: ["L", "S", "R", "W"], review: true, file: "lessons/e5.js", ready: true, cover: "assets/e5/img/v-bus.webp", bg: "assets/unit-e/bg-e5.webp",
+            rewards: [toy("steam", "Steam train"), toy("airship", "Airship"), toy("cablecar", "Cable car"), toy("hovercraft", "Hovercraft")] }
+        ]
+      },
       {
         /* Unit F (F1 built 2026-11-26, F2 + F3 2026-11-30, F4 + F5 2026-12-01 on branch unit-f). Rewards: pets → "My Pet Park"
          * (Image Pipeline 12-02, theme approved by Thanh: bg-unit / bg-f5 / street / logo / 20 pets drawn; bg-f1…f4 from the slides). */

@@ -46,7 +46,7 @@ for (const id of lessons) {
   Object.values(L.words).forEach((w) => { if (!w.audio && !w.phrase) add("narrator", w.label); });   /* phrase: answer-only words (H5 "a red T-shirt") */
   for (const b of L.blocks) for (const s of b.steps) {
     add("kim", s.intro); add("kim", s.instruction); add("kim", s.doneLine);
-    add("kim", s.ask); add("kim", s.verbLine); add("kim", s.moreLine); add("kim", s.foodLine); add("kim", s.whoLine); add("kim", s.negLine); add("kim", s.posLine);   /* say: Kim's question · answer: hints (G whoLine, F5 polarity) */
+    add("kim", s.ask); add("kim", s.verbLine); add("kim", s.moreLine); add("kim", s.foodLine); add("kim", s.whoLine); add("kim", s.ynLine); add("kim", s.negLine); add("kim", s.posLine); add("kim", s.doorLine);   /* say: Kim's question · answer: hints (G whoLine, F5 polarity, ynLine: E3 "Is it A or B?" answered Yes / No, doorLine: E1 Garage doors "Tap the door!") */
     (s.rounds || []).forEach((r) => { add("narrator", r.q); add("kim", r.a); });   /* names: question, then Kim's answer */
     if (s.type === "done") add("kim", s.title);
     (s.cues || []).forEach((c) => sayLine(c.line));

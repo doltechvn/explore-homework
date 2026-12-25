@@ -203,7 +203,10 @@
         if (gaps.includes(k)) { const s = h("span", { class: "px-slot empty tap" }); s.dataset.want = c; slots.push(s); wordEl.append(s); }
         else wordEl.append(h("span", { class: "px-slot given" }, c));
       });
-      const pool = shuffle(slots.map((s) => s.dataset.want).concat([...(it.decoys || "")]));
+      const want = slots.map((s) => s.dataset.want);
+      /* never deal the letters already in order (a 3-letter word did that 1 time in 6) */
+      let pool = shuffle(want.concat([...(it.decoys || "")]));
+      for (let k = 0; k < 30 && new Set(want).size > 1 && pool.slice(0, want.length).join("") === want.join(""); k++) pool = shuffle(pool);
       tilesEl.innerHTML = "";
       state = { it, w, slots, checks: 0, hinted: false };
       const tiles = pool.map((c) => { const t = h("button", { class: "px-chip px-tile", type: "button" }, c); t.dataset.c = c; tilesEl.append(t); return t; });
@@ -333,6 +336,7 @@
 
   /* ======================= SORT (P8: three trays, one item at a time) =======================
    * step: { trays: [{ id, label, start: wordId, say }], items: [wordIds], showWords, nameAfter: true → tray names appear only at the end,
+   *         textFirst: true (E) → the card shows only the words; its picture appears after the right tray (so it can't be matched by picture),
    *         wordOnly: true (D5) → a reading sort: the card shows the word, the picture only after the right tray }
    * The item is big in the middle; tap the tray it belongs to (word.group). The trays show their first item and "?" until named.
    */
@@ -343,11 +347,11 @@
     const pic = h("img", { alt: "" });
     const wordEl = h("span", { class: "px-read" });
     const spk = P.speaker("xs", () => (step.skill === "L" || answered ? Audio_.word(items[r]) : instr(step)()), "Listen");
-    const big = h("span", { class: "px-bigword" });
-    const card = h("div", { class: "px-obj sortpic" + (step.wordOnly ? " wordonly" : "") }, step.wordOnly ? big : pic);
+    const txt = h("span", { class: "px-sorttxt" }), big = h("span", { class: "px-bigword" });
+    const card = h("div", { class: "px-obj sortpic" + (step.textFirst ? " txt" : "") + (step.wordOnly ? " wordonly" : "") }, step.wordOnly ? big : pic, step.textFirst ? txt : null);
     const left = h("div", { class: "px-left" });
     const trayEls = {};
-    const traysEl = h("div", { class: "px-trays" + (step.trays.length === 4 ? " n4" : "") });   /* 4 trays (F2 man / woman / boy / girl): one row, 2 × 2 on a narrow phone */
+    const traysEl = h("div", { class: "px-trays" + (step.trays.length === 4 ? " n4" : step.trays.length === 2 ? " n2" : "") });   /* 4 trays (F2 man / woman / boy / girl): one row, 2 × 2 on a narrow phone; 2 trays: centred pair */
     step.trays.forEach((t) => {
       const n = h("span", { class: "px-tcount" }, "");
       const name = h("span", { class: "px-tname" }, step.nameAfter ? "?" : t.label);
@@ -356,21 +360,23 @@
       traysEl.append(el);
     });
     P.body.append(h("div", { class: "px-head grow" }, h("div", { class: "px-pic" }, card),
-      h("div", { class: "px-say" }, spk, step.showWords !== false ? h("span", { class: "px-sent" }, wordEl) : null)),
+      h("div", { class: "px-say" }, spk, step.showWords !== false && !step.textFirst ? h("span", { class: "px-sent" }, wordEl) : null)),
       h("div", { class: "px-opts trays" }, traysEl), left);
     const intro = P.intro(step.intro);
     let wrong = 0, locked = true;
+    function paint(w) {
+      const lbl = step.bare ? word(w).label.replace(/^an? /, "") : word(w).label;   /* step.bare: the word without a / an (B2 "A or an?") */
+      pic.src = img(word(w).img); wordEl.textContent = lbl; txt.textContent = lbl; card.classList.toggle("txt", !!step.textFirst);
+      if (step.wordOnly) { big.textContent = lbl; card.replaceChildren(big); }   /* D5: the word only; the picture after the right tray */
+      const more = items.length - items.indexOf(w) - 1;
+      left.textContent = more ? more + " more" : "Last one!";
+    }
     function show() {
       if (!X.alive(run)) return;
       if (r >= items.length) return end();
       P.progress(r, items.length); answered = false; wrong = 0;
       const w = items[r];
-      const lbl = step.bare ? word(w).label.replace(/^an? /, "") : word(w).label;   /* step.bare: the word without a / an (B2 "A or an?") */
-      pic.src = img(word(w).img); wordEl.textContent = lbl;
-      if (step.wordOnly) { big.textContent = lbl; card.replaceChildren(big); }
-      card.animate([{ transform: "scale(.85)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260 });
-      const more = items.length - r - 1;
-      left.textContent = more ? more + " more" : "Last one!";
+      if (!(r === 0 && shown0)) { paint(w); card.animate([{ transform: "scale(.85)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260 }); }
       Object.values(trayEls).forEach((t) => t.el.classList.remove("px-hint"));
       locked = false;
       if (step.skill === "L") P.play(spk, () => Audio_.word(w));
@@ -381,6 +387,7 @@
         const w = items[r];
         if (word(w).group === id) {
           locked = true; res[r] = wrong === 0; answered = true;
+          if (step.textFirst) card.classList.remove("txt");
           t.count++; t.n.textContent = "+" + t.count; Audio_.sfx("sticker-place");
           if (step.wordOnly) card.replaceChildren(pic);   /* right tray: now the picture */
           t.el.classList.add("ok"); setTimeout(() => t.el.classList.remove("ok"), 900);
@@ -407,6 +414,7 @@
       if (!X.alive(run)) return;
       finish(P, step, res, items.length, { wrong: res.filter((x) => !x).length }, step.doneLine || "Well done!");
     }
+    paint(items[0]); const shown0 = true;   /* first card on screen (not tappable: locked + .pre) while Kim reads the instruction */
     intro.then(() => { if (X.alive(run)) show(); });
   };
 
