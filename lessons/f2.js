@@ -93,6 +93,7 @@
       man: "boy", boy: "man", woman: "girl", girl: "woman", baby: "child", child: "baby", person: "child" },
 
     /* Mental model: Ben's family tree again (F1) — now we READ the words on the family */
+    wordCards: "below",   /* Thanh 12-26: the word pictures are the people already in the pictures → the cards sit in a row under the picture (as G / B) */
     street: {
       scene: F1("scene-tree"),
       name: "Ben's family",
@@ -120,12 +121,12 @@
               { scene: F1("gen-grand"), clear: true, food: "grandma", wordFirst: true, line: { text: "Grandma. Grand… ma!" } },
               { scene: F1("gen-grand"), food: "grandpa", wordFirst: true, line: { text: "Grandpa. Grand… pa!" } },
               { scene: "scene-lineup", clear: true, line: { text: "Now, more words! Look at Ben's family." } },
-              { scene: "scene-lineup", food: "man", wordFirst: true, line: { text: "Grandpa is a man. Dad is a man, too!" } },
-              { scene: "scene-lineup", food: "woman", wordFirst: true, line: { text: "Grandma is a woman. Mum is a woman, too!" } },
-              { scene: "scene-lineup", food: "girl", wordFirst: true, line: { text: "Lucy is a girl." } },
-              { scene: "scene-lineup", food: "boy", wordFirst: true, line: { text: "Tom is a boy." } },
+              { scene: "scene-lineup", food: "man", spot: [{ x: 26, y: 16, w: 13, h: 74 }, { x: 37, y: 11, w: 14, h: 76 }], wordFirst: true, line: { text: "Grandpa is a man. Dad is a man, too!" } },
+              { scene: "scene-lineup", food: "woman", spot: [{ x: 15, y: 22, w: 16, h: 72 }, { x: 49, y: 15, w: 15, h: 72 }], wordFirst: true, line: { text: "Grandma is a woman. Mum is a woman, too!" } },
+              { scene: "scene-lineup", food: "girl", spot: [{ x: 32, y: 41, w: 11, h: 51 }], wordFirst: true, line: { text: "Lucy is a girl." } },
+              { scene: "scene-lineup", food: "boy", spot: [{ x: 68, y: 25, w: 26, h: 69 }], wordFirst: true, line: { text: "Ben is a boy." } },
               { scene: "party-dan", clear: true, food: "baby", wordFirst: true, line: { text: "Look! It's a baby!" } },
-              { scene: "scene-lineup", clear: true, food: "child", wordFirst: true, line: { text: "A boy or a girl… a child!" } },
+              { scene: "scene-lineup", clear: true, food: "child", spot: [{ x: 32, y: 41, w: 11, h: 51 }, { x: 60, y: 40, w: 10, h: 51 }, { x: 68, y: 25, w: 26, h: 69 }], wordFirst: true, line: { text: "A boy or a girl… a child!" } },
               { scene: "scene-lineup", food: "person", wordFirst: true, line: { text: "A man, a woman, a boy, a girl, a baby… each one is a person!" } },
               { scene: F1("scene-tree"), clear: true, line: { text: "Now tap the family. Read the words and listen!" } }
             ] },
