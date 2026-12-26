@@ -1025,6 +1025,14 @@
     function drawLayer(c) {
       cam.layer.innerHTML = "";
       if (c.dim) cam.layer.append(h("div", { class: "st-dim" }));
+      /* spot (Thanh 12-26, F2 lineup): the scene faded and blurred, an oval of light on each person named
+         ({ x, y, w, h } in % of the scene, one box per person) — no picture laid on the scene */
+      if (c.spot) {
+        const m = c.spot.map((s) => `radial-gradient(ellipse ${(s.w * 0.62).toFixed(1)}% ${(s.h * 0.6).toFixed(1)}% at ${s.x + s.w / 2}% ${s.y + s.h / 2}%, transparent 82%, #000 100%)`).join(", ");
+        const d = h("div", { class: "st-spot" });
+        d.style.webkitMaskImage = m; d.style.maskImage = m; d.style.webkitMaskComposite = "source-in"; d.style.maskComposite = "intersect";
+        cam.layer.append(d);
+      }
       (c.actors || []).forEach((a) => { const el = h("img", { class: "st-actor", src: img(a.img), alt: "" }); Object.assign(el.style, { left: a.x + "%", top: a.y + "%", width: a.w + "%" }); cam.layer.append(el); });
       if (c.bubble) { const bb = h("div", { class: "st-bubble px-read" }, c.bubble.text); Object.assign(bb.style, { left: c.bubble.x + "%", top: c.bubble.y + "%" }); cam.layer.append(bb); }
       if (c.point) {

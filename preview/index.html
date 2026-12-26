@@ -553,6 +553,9 @@ button.px-card:active{transform:translateY(2px)}
 .st-img.out{opacity:0}
 .st-layer{position:absolute;inset:0}
 .st-dim{position:absolute;inset:0;background:rgba(255,253,248,.8);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+/* spot (F2 lineup): the same wash, with an oval hole on each person named (mask set by the engine) */
+.st-spot{position:absolute;inset:0;background:rgba(255,253,248,.72);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);animation:stSpot .35s ease both}
+@keyframes stSpot{from{opacity:0}to{opacity:1}}
 .st-actor{position:absolute;height:auto;max-width:none;filter:drop-shadow(0 8px 8px rgba(36,41,56,.18));animation:stPop .4s ease both}
 .st-bubble{position:absolute;max-width:30%;background:#fff;border:2.5px solid var(--ink);border-radius:20px 20px 20px 4px;padding:.3em .7em;
   font-size:clamp(14px,3.2cqw,30px);line-height:1.2;animation:stPop .35s ease both}
