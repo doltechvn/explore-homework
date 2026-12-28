@@ -1,0 +1,1352 @@
+[
+ {
+  "voice": "kim",
+  "text": "Hooray! You finished all the signs!",
+  "id": "u101"
+ },
+ {
+  "voice": "narrator",
+  "text": "Welcome backstage! Every act needs a sign. Let's read!",
+  "id": "u102"
+ },
+ {
+  "voice": "narrator",
+  "text": "Walk. A and L. We don't say the L!",
+  "id": "u103"
+ },
+ {
+  "voice": "narrator",
+  "text": "Draw. A and W at the end.",
+  "id": "u104"
+ },
+ {
+  "voice": "narrator",
+  "text": "Paint. A and I.",
+  "id": "u105"
+ },
+ {
+  "voice": "narrator",
+  "text": "Wave. A… and E at the end.",
+  "id": "u106"
+ },
+ {
+  "voice": "narrator",
+  "text": "Dance. C and E at the end.",
+  "id": "u107"
+ },
+ {
+  "voice": "narrator",
+  "text": "Swim. S and W.",
+  "id": "u108"
+ },
+ {
+  "voice": "narrator",
+  "text": "Sing. N and G at the end.",
+  "id": "u109"
+ },
+ {
+  "voice": "narrator",
+  "text": "Fly. Y at the end.",
+  "id": "u110"
+ },
+ {
+  "voice": "narrator",
+  "text": "Run, jump. U in the middle!",
+  "id": "u111"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now it's your turn. Tap a curtain and read!",
+  "id": "u112"
+ },
+ {
+  "voice": "kim",
+  "text": "Tap a curtain. Read the word, then tap and listen.",
+  "id": "u113"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the act. Read the words. Tap the right word!",
+  "id": "u114"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the act. Tap the missing letters!",
+  "id": "u115"
+ },
+ {
+  "voice": "narrator",
+  "text": "Read with me. He can dance.",
+  "id": "u116"
+ },
+ {
+  "voice": "narrator",
+  "text": "Can. Can't. Don't forget the little mark!",
+  "id": "u117"
+ },
+ {
+  "voice": "narrator",
+  "text": "It can swim.",
+  "id": "u118"
+ },
+ {
+  "voice": "narrator",
+  "text": "After can, no S! He can dance.",
+  "id": "u119"
+ },
+ {
+  "voice": "narrator",
+  "text": "Can or can't, then the action. Now tap and read!",
+  "id": "u120"
+ },
+ {
+  "voice": "narrator",
+  "text": "She can't swim.",
+  "id": "u121"
+ },
+ {
+  "voice": "narrator",
+  "text": "They can dance.",
+  "id": "u122"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the two pictures. Read the judge's notes. Tap the word that fits the gap!",
+  "id": "u123"
+ },
+ {
+  "voice": "narrator",
+  "text": "This is Tom. He can dance. He can't swim.",
+  "id": "u124"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at this girl. She can sing. She can't swim.",
+  "id": "u125"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the fish. It can swim. It can't walk.",
+  "id": "u126"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Can or can't? Build the sentence!",
+  "id": "u127"
+ },
+ {
+  "voice": "kim",
+  "text": "After can, no S!",
+  "id": "u128"
+ },
+ {
+  "voice": "kim",
+  "text": "Say what she can do!",
+  "id": "u129"
+ },
+ {
+  "voice": "narrator",
+  "text": "She can paint.",
+  "id": "u130"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at her face. Can or can't?",
+  "id": "u131"
+ },
+ {
+  "voice": "kim",
+  "text": "Can't… draw. No I-N-G!",
+  "id": "u132"
+ },
+ {
+  "voice": "narrator",
+  "text": "She can't draw.",
+  "id": "u133"
+ },
+ {
+  "voice": "kim",
+  "text": "Can… dance. No I-N-G!",
+  "id": "u134"
+ },
+ {
+  "voice": "kim",
+  "text": "Say what they can do!",
+  "id": "u135"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at their faces. Can or can't?",
+  "id": "u136"
+ },
+ {
+  "voice": "kim",
+  "text": "After can't, no S!",
+  "id": "u137"
+ },
+ {
+  "voice": "narrator",
+  "text": "They can't swim.",
+  "id": "u138"
+ },
+ {
+  "voice": "kim",
+  "text": "Say what it can do!",
+  "id": "u139"
+ },
+ {
+  "voice": "narrator",
+  "text": "It can draw.",
+  "id": "u140"
+ },
+ {
+  "voice": "kim",
+  "text": "Oh no, my ears! Can or can't?",
+  "id": "u141"
+ },
+ {
+  "voice": "kim",
+  "text": "Can't… sing. No I-N-G!",
+  "id": "u142"
+ },
+ {
+  "voice": "narrator",
+  "text": "They can't sing.",
+  "id": "u143"
+ },
+ {
+  "voice": "narrator",
+  "text": "Can it walk?",
+  "id": "u144"
+ },
+ {
+  "voice": "narrator",
+  "text": "Can you paint?",
+  "id": "u145"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Read the judge's question. Tap the right answer!",
+  "id": "u146"
+ },
+ {
+  "voice": "narrator",
+  "text": "Can he paint?",
+  "id": "u147"
+ },
+ {
+  "voice": "narrator",
+  "text": "Can he swim?",
+  "id": "u148"
+ },
+ {
+  "voice": "narrator",
+  "text": "No, he can't.",
+  "id": "u149"
+ },
+ {
+  "voice": "narrator",
+  "text": "Can it dance?",
+  "id": "u150"
+ },
+ {
+  "voice": "narrator",
+  "text": "Yes, it can.",
+  "id": "u151"
+ },
+ {
+  "voice": "narrator",
+  "text": "Can you jump?",
+  "id": "u152"
+ },
+ {
+  "voice": "narrator",
+  "text": "Yes, I can.",
+  "id": "u153"
+ },
+ {
+  "voice": "narrator",
+  "text": "No, I can't.",
+  "id": "u154"
+ },
+ {
+  "voice": "kim",
+  "text": "Hooray! You met everyone in town!",
+  "id": "u155"
+ },
+ {
+  "voice": "narrator",
+  "text": "play the guitar",
+  "id": "u156"
+ },
+ {
+  "voice": "narrator",
+  "text": "play the piano",
+  "id": "u157"
+ },
+ {
+  "voice": "narrator",
+  "text": "watch TV",
+  "id": "u158"
+ },
+ {
+  "voice": "narrator",
+  "text": "listen to music",
+  "id": "u159"
+ },
+ {
+  "voice": "narrator",
+  "text": "read a book",
+  "id": "u160"
+ },
+ {
+  "voice": "narrator",
+  "text": "take a photo",
+  "id": "u161"
+ },
+ {
+  "voice": "narrator",
+  "text": "fly a kite",
+  "id": "u162"
+ },
+ {
+  "voice": "narrator",
+  "text": "ride a bike",
+  "id": "u163"
+ },
+ {
+  "voice": "kim",
+  "text": "The show is over. Let's walk around town!",
+  "id": "u164"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look up! Two windows.",
+  "id": "u165"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now look down here.",
+  "id": "u166"
+ },
+ {
+  "voice": "narrator",
+  "text": "Listen… to… music.",
+  "id": "u167"
+ },
+ {
+  "voice": "narrator",
+  "text": "Two friends by the water.",
+  "id": "u168"
+ },
+ {
+  "voice": "narrator",
+  "text": "Up, up in the sky!",
+  "id": "u169"
+ },
+ {
+  "voice": "kim",
+  "text": "Tap a place. Then tap the cards and listen.",
+  "id": "u170"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the pictures. Listen. Tap the right one!",
+  "id": "u171"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the thing. Say all the words, like this: read a book!",
+  "id": "u172"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the thing. Say all the words!",
+  "id": "u173"
+ },
+ {
+  "voice": "kim",
+  "text": "Say all the words!",
+  "id": "u174"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look! Anna is in the park.",
+  "id": "u175"
+ },
+ {
+  "voice": "narrator",
+  "text": "She's taking a photo.",
+  "id": "u176"
+ },
+ {
+  "voice": "narrator",
+  "text": "And Nick? He's playing the piano.",
+  "id": "u177"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're flying a kite.",
+  "id": "u178"
+ },
+ {
+  "voice": "kim",
+  "text": "I'm reading a book.",
+  "id": "u179"
+ },
+ {
+  "voice": "narrator",
+  "text": "You're playing the piano!",
+  "id": "u180"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now… playing, reading, flying. Listen for the I-N-G! Tap and listen!",
+  "id": "u181"
+ },
+ {
+  "voice": "kim",
+  "text": "I am reading a book.",
+  "id": "u182"
+ },
+ {
+  "voice": "narrator",
+  "text": "You are playing the piano.",
+  "id": "u183"
+ },
+ {
+  "voice": "narrator",
+  "text": "You're playing the piano.",
+  "id": "u184"
+ },
+ {
+  "voice": "narrator",
+  "text": "He is riding a bike.",
+  "id": "u185"
+ },
+ {
+  "voice": "narrator",
+  "text": "He's riding a bike.",
+  "id": "u186"
+ },
+ {
+  "voice": "narrator",
+  "text": "She is taking a photo.",
+  "id": "u187"
+ },
+ {
+  "voice": "narrator",
+  "text": "They are flying a kite.",
+  "id": "u188"
+ },
+ {
+  "voice": "kim",
+  "text": "Look and listen. Is it right? Tap tick. Is it silly? Tap cross!",
+  "id": "u189"
+ },
+ {
+  "voice": "narrator",
+  "text": "She's playing the piano.",
+  "id": "u190"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're listening to music.",
+  "id": "u191"
+ },
+ {
+  "voice": "narrator",
+  "text": "He's reading a book.",
+  "id": "u192"
+ },
+ {
+  "voice": "narrator",
+  "text": "He's taking a photo.",
+  "id": "u193"
+ },
+ {
+  "voice": "narrator",
+  "text": "She's reading a book.",
+  "id": "u194"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're playing the guitar.",
+  "id": "u195"
+ },
+ {
+  "voice": "kim",
+  "text": "Open the photo album. What are they doing? Say the full sentence!",
+  "id": "u196"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! What a nice album!",
+  "id": "u197"
+ },
+ {
+  "voice": "kim",
+  "text": "Look again! What's the action?",
+  "id": "u198"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: taking!",
+  "id": "u199"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! He's taking…",
+  "id": "u200"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: flying!",
+  "id": "u201"
+ },
+ {
+  "voice": "narrator",
+  "text": "He's flying a kite.",
+  "id": "u202"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! He's flying…",
+  "id": "u203"
+ },
+ {
+  "voice": "kim",
+  "text": "What is she doing?",
+  "id": "u204"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: playing!",
+  "id": "u205"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! She's playing…",
+  "id": "u206"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: listening!",
+  "id": "u207"
+ },
+ {
+  "voice": "narrator",
+  "text": "She's listening to music.",
+  "id": "u208"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! She's listening…",
+  "id": "u209"
+ },
+ {
+  "voice": "kim",
+  "text": "What are they doing?",
+  "id": "u210"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: riding!",
+  "id": "u211"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're riding a bike.",
+  "id": "u212"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! They're riding…",
+  "id": "u213"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: watching!",
+  "id": "u214"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're watching TV.",
+  "id": "u215"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! They're watching…",
+  "id": "u216"
+ },
+ {
+  "voice": "narrator",
+  "text": "Ring, ring! Let's call Anna.",
+  "id": "u217"
+ },
+ {
+  "voice": "narrator",
+  "text": "Hi, Anna! What are you doing?",
+  "id": "u218"
+ },
+ {
+  "voice": "kim",
+  "text": "I'm riding a bike.",
+  "id": "u219"
+ },
+ {
+  "voice": "narrator",
+  "text": "What is she doing? She's reading a book.",
+  "id": "u220"
+ },
+ {
+  "voice": "narrator",
+  "text": "What is he doing? He's riding a bike.",
+  "id": "u221"
+ },
+ {
+  "voice": "narrator",
+  "text": "What are they doing? They're playing the piano.",
+  "id": "u222"
+ },
+ {
+  "voice": "narrator",
+  "text": "What are you doing? I'm. What is he doing? He's. Now tap and listen!",
+  "id": "u223"
+ },
+ {
+  "voice": "narrator",
+  "text": "What are you doing?",
+  "id": "u224"
+ },
+ {
+  "voice": "kim",
+  "text": "He's watching TV.",
+  "id": "u225"
+ },
+ {
+  "voice": "kim",
+  "text": "She's reading a book.",
+  "id": "u226"
+ },
+ {
+  "voice": "narrator",
+  "text": "What are they doing?",
+  "id": "u227"
+ },
+ {
+  "voice": "kim",
+  "text": "They're playing the piano.",
+  "id": "u228"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen to the phone call. Who is it? Tap the right friend. The name goes there!",
+  "id": "u229"
+ },
+ {
+  "voice": "narrator",
+  "text": "What are you doing, Pat?",
+  "id": "u230"
+ },
+ {
+  "voice": "kim",
+  "text": "I'm playing the guitar.",
+  "id": "u231"
+ },
+ {
+  "voice": "narrator",
+  "text": "What are you doing, Mark?",
+  "id": "u232"
+ },
+ {
+  "voice": "kim",
+  "text": "I'm taking a photo.",
+  "id": "u233"
+ },
+ {
+  "voice": "narrator",
+  "text": "What are you doing, Hugo?",
+  "id": "u234"
+ },
+ {
+  "voice": "kim",
+  "text": "I'm flying a kite.",
+  "id": "u235"
+ },
+ {
+  "voice": "narrator",
+  "text": "What are you doing, Jill?",
+  "id": "u236"
+ },
+ {
+  "voice": "kim",
+  "text": "I'm listening to music.",
+  "id": "u237"
+ },
+ {
+  "voice": "narrator",
+  "text": "What are you doing, Alice?",
+  "id": "u238"
+ },
+ {
+  "voice": "kim",
+  "text": "Tap the door. Who is behind it? Listen to my question and answer!",
+  "id": "u239"
+ },
+ {
+  "voice": "narrator",
+  "text": "He's watching TV.",
+  "id": "u240"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! He's watching…",
+  "id": "u241"
+ },
+ {
+  "voice": "narrator",
+  "text": "He's listening to music.",
+  "id": "u242"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! He's listening…",
+  "id": "u243"
+ },
+ {
+  "voice": "narrator",
+  "text": "She's riding a bike.",
+  "id": "u244"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! She's riding…",
+  "id": "u245"
+ },
+ {
+  "voice": "narrator",
+  "text": "She's playing the guitar.",
+  "id": "u246"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're taking a photo.",
+  "id": "u247"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! They're taking…",
+  "id": "u248"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're playing the piano.",
+  "id": "u249"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! They're playing…",
+  "id": "u250"
+ },
+ {
+  "voice": "kim",
+  "text": "Hooray! You finished Kim's album!",
+  "id": "u251"
+ },
+ {
+  "voice": "kim",
+  "text": "I've got lots of photos of our town. Let's read!",
+  "id": "u252"
+ },
+ {
+  "voice": "narrator",
+  "text": "Take a photo. P and H… photo!",
+  "id": "u253"
+ },
+ {
+  "voice": "narrator",
+  "text": "Watch TV. T, C, H.",
+  "id": "u254"
+ },
+ {
+  "voice": "narrator",
+  "text": "Listen to music. We don't say the T in listen!",
+  "id": "u255"
+ },
+ {
+  "voice": "narrator",
+  "text": "Play the guitar. U and I.",
+  "id": "u256"
+ },
+ {
+  "voice": "narrator",
+  "text": "Play the piano. I and A.",
+  "id": "u257"
+ },
+ {
+  "voice": "narrator",
+  "text": "Ride a bike. I… and E at the end.",
+  "id": "u258"
+ },
+ {
+  "voice": "narrator",
+  "text": "Fly a kite. The same: I… and E.",
+  "id": "u259"
+ },
+ {
+  "voice": "narrator",
+  "text": "Read a book. E, A… and two Os.",
+  "id": "u260"
+ },
+ {
+  "voice": "narrator",
+  "text": "Don't forget the little words: a, the, to! Now tap a place and read.",
+  "id": "u261"
+ },
+ {
+  "voice": "kim",
+  "text": "Tap a place. Read the words, then tap and listen.",
+  "id": "u262"
+ },
+ {
+  "voice": "kim",
+  "text": "Read the words. Is a little word missing? Tap the right box!",
+  "id": "u263"
+ },
+ {
+  "voice": "narrator",
+  "text": "A! Fly a kite, ride a bike, take a photo, read a book.",
+  "id": "u264"
+ },
+ {
+  "voice": "narrator",
+  "text": "The! Play the guitar, play the piano.",
+  "id": "u265"
+ },
+ {
+  "voice": "narrator",
+  "text": "To! Listen to music.",
+  "id": "u266"
+ },
+ {
+  "voice": "narrator",
+  "text": "No word! Watch TV.",
+  "id": "u267"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the photo. Tap the missing letters!",
+  "id": "u268"
+ },
+ {
+  "voice": "narrator",
+  "text": "Read with me. He is riding a bike.",
+  "id": "u269"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is… riding. Two parts! They always go together.",
+  "id": "u270"
+ },
+ {
+  "voice": "narrator",
+  "text": "Ride… riding. Goodbye, E!",
+  "id": "u271"
+ },
+ {
+  "voice": "narrator",
+  "text": "Take… taking. She is taking a photo.",
+  "id": "u272"
+ },
+ {
+  "voice": "narrator",
+  "text": "They are playing the piano. They… are!",
+  "id": "u273"
+ },
+ {
+  "voice": "narrator",
+  "text": "He is, she is, they are. Now tap and read!",
+  "id": "u274"
+ },
+ {
+  "voice": "narrator",
+  "text": "They are playing the piano.",
+  "id": "u275"
+ },
+ {
+  "voice": "kim",
+  "text": "Read about my photos. Tap the word that fits the gap!",
+  "id": "u276"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the park! The girl is flying a kite. The two friends are reading a book.",
+  "id": "u277"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the boy! He is riding a bike. The two friends are taking a photo.",
+  "id": "u278"
+ },
+ {
+  "voice": "narrator",
+  "text": "They are at home. They are playing the piano.",
+  "id": "u279"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the photo. What is happening now? Build the sentence!",
+  "id": "u280"
+ },
+ {
+  "voice": "kim",
+  "text": "He… is! Two parts!",
+  "id": "u281"
+ },
+ {
+  "voice": "kim",
+  "text": "Now… I-N-G!",
+  "id": "u282"
+ },
+ {
+  "voice": "narrator",
+  "text": "He is playing the piano.",
+  "id": "u283"
+ },
+ {
+  "voice": "kim",
+  "text": "Take… taking. Goodbye, E!",
+  "id": "u284"
+ },
+ {
+  "voice": "narrator",
+  "text": "He is taking a photo.",
+  "id": "u285"
+ },
+ {
+  "voice": "kim",
+  "text": "What is he doing now?",
+  "id": "u286"
+ },
+ {
+  "voice": "narrator",
+  "text": "He is flying a kite.",
+  "id": "u287"
+ },
+ {
+  "voice": "kim",
+  "text": "They… are!",
+  "id": "u288"
+ },
+ {
+  "voice": "kim",
+  "text": "Ride… riding. Goodbye, E!",
+  "id": "u289"
+ },
+ {
+  "voice": "narrator",
+  "text": "They are riding a bike.",
+  "id": "u290"
+ },
+ {
+  "voice": "kim",
+  "text": "Listening… to music!",
+  "id": "u291"
+ },
+ {
+  "voice": "narrator",
+  "text": "She is listening to music.",
+  "id": "u292"
+ },
+ {
+  "voice": "kim",
+  "text": "She… is! Two parts!",
+  "id": "u293"
+ },
+ {
+  "voice": "narrator",
+  "text": "She is watching TV.",
+  "id": "u294"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is he watching TV?",
+  "id": "u295"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is she playing the piano?",
+  "id": "u296"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are you reading a book?",
+  "id": "u297"
+ },
+ {
+  "voice": "kim",
+  "text": "Yes, I am.",
+  "id": "u298"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are you watching TV?",
+  "id": "u299"
+ },
+ {
+  "voice": "kim",
+  "text": "No, I'm not.",
+  "id": "u300"
+ },
+ {
+  "voice": "kim",
+  "text": "Read the message. Look at the picture. Tap the right answer!",
+  "id": "u301"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is he flying a kite?",
+  "id": "u302"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is she playing the guitar?",
+  "id": "u303"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are you riding a bike?",
+  "id": "u304"
+ },
+ {
+  "voice": "narrator",
+  "text": "Yes, I am.",
+  "id": "u305"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are you playing the guitar?",
+  "id": "u306"
+ },
+ {
+  "voice": "narrator",
+  "text": "No, I'm not.",
+  "id": "u307"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are you taking a photo?",
+  "id": "u308"
+ },
+ {
+  "voice": "kim",
+  "text": "Hooray! You are a star!",
+  "id": "u309"
+ },
+ {
+  "voice": "kim",
+  "text": "Wow! This is our Star Wall!",
+  "id": "u310"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the badges.",
+  "id": "u311"
+ },
+ {
+  "voice": "narrator",
+  "text": "Walk, run, jump, swim, fly.",
+  "id": "u312"
+ },
+ {
+  "voice": "narrator",
+  "text": "Sing, dance, wave, draw, paint.",
+  "id": "u313"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now look at the photos.",
+  "id": "u314"
+ },
+ {
+  "voice": "narrator",
+  "text": "Watch TV. Listen to music. Fly a kite. Ride a bike.",
+  "id": "u315"
+ },
+ {
+  "voice": "narrator",
+  "text": "Take a photo. Read a book. Play the guitar. Play the piano.",
+  "id": "u316"
+ },
+ {
+  "voice": "narrator",
+  "text": "Swim is one word. Ride a bike is a word team! Now you try.",
+  "id": "u317"
+ },
+ {
+  "voice": "kim",
+  "text": "Read the word. Look at the picture. One word? Or does it need more words? Tap the right box!",
+  "id": "u318"
+ },
+ {
+  "voice": "narrator",
+  "text": "One word: swim, run, draw, jump, sing, paint.",
+  "id": "u319"
+ },
+ {
+  "voice": "narrator",
+  "text": "A word team: ride a bike, play the guitar, read a book, watch TV, take a photo, listen to music.",
+  "id": "u320"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen to the word. Then pop the right star!",
+  "id": "u321"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen. Pop the right star!",
+  "id": "u322"
+ },
+ {
+  "voice": "narrator",
+  "text": "This is Tom's badge. He can jump.",
+  "id": "u323"
+ },
+ {
+  "voice": "narrator",
+  "text": "And this is his photo. What is he doing now? He's listening to music.",
+  "id": "u324"
+ },
+ {
+  "voice": "narrator",
+  "text": "Tom can jump, but now he's listening to music.",
+  "id": "u325"
+ },
+ {
+  "voice": "narrator",
+  "text": "Anna can sing, but now she's walking.",
+  "id": "u326"
+ },
+ {
+  "voice": "narrator",
+  "text": "A badge… can. A photo… now, I-N-G!",
+  "id": "u327"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! A badge? Say what they can do. A photo? Say what they're doing now!",
+  "id": "u328"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! What a star!",
+  "id": "u329"
+ },
+ {
+  "voice": "narrator",
+  "text": "He can run.",
+  "id": "u330"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: can run!",
+  "id": "u331"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: can swim!",
+  "id": "u332"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: reading!",
+  "id": "u333"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! He's reading…",
+  "id": "u334"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the badge and the photo. Tap the word that fits the gap!",
+  "id": "u335"
+ },
+ {
+  "voice": "narrator",
+  "text": "May can paint, but now she is watching TV.",
+  "id": "u336"
+ },
+ {
+  "voice": "narrator",
+  "text": "Anna can draw, but now she is playing the piano.",
+  "id": "u337"
+ },
+ {
+  "voice": "narrator",
+  "text": "Nick can run, but now he is swimming.",
+  "id": "u338"
+ },
+ {
+  "voice": "kim",
+  "text": "Badge or photo? Look and build the sentence!",
+  "id": "u339"
+ },
+ {
+  "voice": "kim",
+  "text": "A badge… can!",
+  "id": "u340"
+ },
+ {
+  "voice": "narrator",
+  "text": "Tom can dance.",
+  "id": "u341"
+ },
+ {
+  "voice": "kim",
+  "text": "Can… sing. No I-N-G!",
+  "id": "u342"
+ },
+ {
+  "voice": "kim",
+  "text": "He's! Two parts!",
+  "id": "u343"
+ },
+ {
+  "voice": "kim",
+  "text": "She's! Two parts!",
+  "id": "u344"
+ },
+ {
+  "voice": "kim",
+  "text": "He's riding! Two parts!",
+  "id": "u345"
+ },
+ {
+  "voice": "narrator",
+  "text": "Nick can draw, but now he's riding a bike.",
+  "id": "u346"
+ },
+ {
+  "voice": "kim",
+  "text": "Can… paint. No I-N-G!",
+  "id": "u347"
+ },
+ {
+  "voice": "kim",
+  "text": "She's taking! Two parts!",
+  "id": "u348"
+ },
+ {
+  "voice": "narrator",
+  "text": "Anna can paint, but now she's taking a photo.",
+  "id": "u349"
+ },
+ {
+  "voice": "narrator",
+  "text": "Can he draw? Yes, he can.",
+  "id": "u350"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is he riding a bike? Yes, he is.",
+  "id": "u351"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are you reading a book? Yes, I am.",
+  "id": "u352"
+ },
+ {
+  "voice": "narrator",
+  "text": "Listen to the first word: can, is, are or what!",
+  "id": "u353"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is she reading a book?",
+  "id": "u354"
+ },
+ {
+  "voice": "kim",
+  "text": "Yes, she can.",
+  "id": "u355"
+ },
+ {
+  "voice": "kim",
+  "text": "He's flying a kite.",
+  "id": "u356"
+ },
+ {
+  "voice": "narrator",
+  "text": "Can you dance?",
+  "id": "u357"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is he playing the piano?",
+  "id": "u358"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen to the first word: can, is, are or what! Look and answer. Go to the star!",
+  "id": "u359"
+ },
+ {
+  "voice": "kim",
+  "text": "Can she run?",
+  "id": "u360"
+ },
+ {
+  "voice": "kim",
+  "text": "Can he swim?",
+  "id": "u361"
+ },
+ {
+  "voice": "kim",
+  "text": "Say: No, he can't!",
+  "id": "u362"
+ },
+ {
+  "voice": "kim",
+  "text": "Is she riding a bike?",
+  "id": "u363"
+ },
+ {
+  "voice": "narrator",
+  "text": "He's playing the guitar.",
+  "id": "u364"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! He's playing…",
+  "id": "u365"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! They're listening…",
+  "id": "u366"
+ },
+ {
+  "voice": "kim",
+  "text": "Are you watching TV?",
+  "id": "u367"
+ },
+ {
+  "voice": "narrator",
+  "text": "Yes, I am. Or: No, I'm not.",
+  "id": "u368"
+ },
+ {
+  "voice": "kim",
+  "text": "Say: Yes, I am! Or: No, I'm not!",
+  "id": "u369"
+ },
+ {
+  "voice": "kim",
+  "text": "Yes or no? What are you doing now?",
+  "id": "u370"
+ }
+]

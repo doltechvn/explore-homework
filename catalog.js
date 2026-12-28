@@ -14,6 +14,7 @@
 (function () {
   const cart = (id, name) => ({ id, img: "assets/unit-i/cart-" + id + ".webp", name });
   const pet = (id, name) => ({ id, img: "assets/unit-f/pet-" + id + ".webp", name });
+  const act = (id, name) => ({ id, img: "assets/unit-j/act-" + id + ".webp", name });
   const costume = (id, name) => ({ id, img: "assets/unit-h/costume-" + id + ".webp", name });
   const toy = (id, name) => ({ id, img: "assets/unit-e/toy-" + id + ".webp", name });
   const shelfToy = (id, name) => ({ id, img: "assets/unit-b/toy-" + id + ".webp", name });   /* Unit B: toys for My Toy Shelf (not unit words, not vehicles) */
@@ -222,7 +223,29 @@
             rewards: [cart("soup", "Soup cart"), cart("sandwich", "Sandwich cart"), cart("hotdog", "Hot dog cart"), cart("dumpling", "Dumpling cart")] }
         ]
       },
-      { id: "J", title: "Actions & activities", nick: "Actions", badge: "🏃" }
+      {
+        id: "J", title: "Actions & hobbies", nick: "Talent Show", badge: "🎤", ready: true,
+        cover: "assets/j1/img/scene-closed.webp", bg: "assets/unit-j/bg-unit.webp",
+        logo: { img: "assets/unit-j/logo.webp", text: "TALENT SHOW" },
+        street: { img: "assets/unit-j/street.webp", title: "My Talent Show",
+          spots: [[12.5, 81.5], [30.7, 81.5], [49.8, 81.5], [68.3, 81.5], [86.6, 81.5]], cart: { w: 16.5, base: 2 } },
+        rewardPrompt: "Pick a star for your show!",
+        rewardButton: "ADD TO MY SHOW",
+        rewardGoal: "Fill all 5 spots to get the *Talent Show logo*!",
+        logoSay: "Hooray! You finished the Talent Show!",
+        lessons: [
+          { id: "J1", title: "What can you do?", skills: ["L", "S"], file: "lessons/j1.js", ready: true, cover: "assets/j1/img/show-1.webp", bg: "assets/unit-j/bg-j1.webp",
+            rewards: [act("rabbit", "Magic rabbit"), act("bear", "Juggling bear"), act("penguin", "Dancing penguin"), act("cat", "Singing cat")] },
+          { id: "J2", title: "Read and write: actions", skills: ["R", "W"], file: "lessons/j2.js", ready: true, cover: "assets/j2/img/s3c-6-paint.webp", bg: "assets/unit-j/bg-j2.webp",
+            rewards: [act("dog", "Clown dog"), act("hippo", "Ballet hippo"), act("panda", "Hula-hoop panda"), act("lion", "Superstar lion")] },
+          { id: "J3", title: "What are you doing?", skills: ["L", "S"], file: "lessons/j3.js", ready: true, cover: "assets/j3/img/scene-town.webp", bg: "assets/unit-j/bg-j3.webp",
+            rewards: [act("monkey", "Drummer monkey"), act("elephant", "Trumpet elephant"), act("fox", "Violin fox"), act("koala", "DJ koala")] },
+          { id: "J4", title: "Read and write: hobbies", skills: ["R", "W"], file: "lessons/j4.js", ready: true, cover: "assets/j4/img/ex7-photo-1.webp", bg: "assets/unit-j/bg-j4.webp",
+            rewards: [act("turtle", "Skateboard turtle"), act("duck", "Roller-skate duck"), act("cub", "Unicycle bear cub"), act("giraffe", "Balloon giraffe")] },
+          { id: "J5", title: "Star Wall", skills: ["L", "S", "R", "W"], file: "lessons/j5.js", review: true, ready: true, cover: "assets/j5/img/wall-all.webp", bg: "assets/unit-j/bg-j5.webp",
+            rewards: [act("tiger", "Trophy tiger"), act("zebra", "Rock star zebra"), act("owl", "Conductor owl"), act("pig", "Confetti pig")] }
+        ]
+      }
     ]
   };
 })();

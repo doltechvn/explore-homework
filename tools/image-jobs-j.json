@@ -1,0 +1,368 @@
+{
+ "unit": "J",
+ "note": "Unit J: 3 backgrounds, the stage (My Talent Show), logo, 20 animal performers. bg-j1 / bg-j2 / bg-j3 come from class pictures.",
+ "style": {
+  "obj": "Style: soft children's-book watercolour with fine brown ink outlines, gentle paper texture and warm soft light — the painting style of the reference pictures. ONE subject only, centred, the whole subject visible with a clear white margin on every side, filling about 80% of the picture height, on a pure flat white background (#FFFFFF). No ground shadow, no floor, no grass, no scenery. No people, no human faces, no hands. Any prop named in the prompt touches or is held by the subject. No text, letters, numbers, logos or watermark anywhere.",
+  "costume": "",
+  "bg": "Style: soft children's-book watercolour with fine brown ink outlines, warm morning light and gentle paper texture — the same painting style as the reference pictures. A wide 16:9 scene at eye level, calm and tidy with soft details; keep the middle of the picture fairly open and uncluttered (buttons will sit on top of it). Absolutely NO people, NO children, NO animals, NO faces. NO text, letters, numbers or logos anywhere: every sign, banner, label and book cover is blank."
+ },
+ "check": {
+  "obj": [
+   "There is no person, human face or hand anywhere.",
+   "There is no text, letter, number or logo anywhere.",
+   "It is a soft watercolour illustration with ink outlines, like a children's book.",
+   "The background is plain flat white with no ground, grass or scenery, and nothing touches the edges of the picture (the whole subject is inside the frame with a margin)."
+  ],
+  "bg": [
+   "There is no person, child, animal or face anywhere (look carefully at the edges, windows, photos and the background).",
+   "There is no readable text, letter, number or logo anywhere (blank signs are fine).",
+   "It is a soft watercolour illustration with ink outlines, like a children's book.",
+   "The middle of the picture is fairly open, not crowded."
+  ]
+ },
+ "items": [
+  {
+   "id": "bg-unit",
+   "kind": "bg",
+   "aspect": "16:9",
+   "size": "2K",
+   "refs": [
+    "stage",
+    "town"
+   ],
+   "prompt": "The outside of a small, friendly town theatre on show day, straight-on view: a cream theatre with a wide open red-curtained entrance, warm lights, a blank yellow banner above the door, a short red carpet down the steps, two star-shaped lamps and flower pots. Pastel town houses on both sides like the second reference. A wide footpath runs across the front.",
+   "shows": "the front of a small theatre with a red carpet and a blank banner, no people"
+  },
+  {
+   "id": "bg-j4",
+   "kind": "bg",
+   "aspect": "16:9",
+   "size": "2K",
+   "refs": [
+    "room",
+    "town"
+   ],
+   "prompt": "A cosy desk corner in a child's bedroom, painted like the references: a big wooden desk in front, with a large OPEN photo album on it (the pages show small blank coloured squares, no people in them), a small camera, a few blank photo cards and a cup of pencils. Behind it a window with soft light and a view of pastel houses, a shelf with a kite and a small guitar.",
+   "shows": "a desk with an open photo album with blank photos and a camera, no people"
+  },
+  {
+   "id": "bg-j5",
+   "kind": "bg",
+   "aspect": "16:9",
+   "size": "2K",
+   "refs": [
+    "room",
+    "stage"
+   ],
+   "prompt": "A bright room like the first reference, with one very big wooden-framed cork notice board on the back wall. Around the edges of the board hang a few EMPTY round gold badges with red ribbons and a few BLANK white photo cards; the middle of the board is empty. A string of small golden stars hangs above it, and red curtains frame the two sides of the wall.",
+   "shows": "a big cork board with empty round badges and blank photo cards near its edges, no people"
+  },
+  {
+   "id": "street",
+   "kind": "bg",
+   "aspect": "21:9",
+   "size": "2K",
+   "refs": [
+    "st-street",
+    "stage"
+   ],
+   "prompt": "A very wide, straight-on view of an empty theatre stage in the colours of the second reference: red curtains at both sides, a soft golden back wall, a few spotlights at the top and a blank yellow banner. A light wooden stage floor covers the lower part of the picture. On the floor, FIVE empty low round platforms of pale wood, in ONE straight row, evenly spaced across the whole width, all the same size, each in a soft pool of light, with nothing on them. Layout exactly like the first reference.",
+   "shows": "a wide theatre stage with five empty round platforms in one row, no people and no animals",
+   "extraCheck": [
+    "There are exactly five round platforms in one row, evenly spaced, and they are empty."
+   ]
+  },
+  {
+   "id": "logo",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "logo-f",
+    "stage"
+   ],
+   "prompt": "A round badge emblem with exactly the same layout as the first reference: a thick purple (#7B5CB8) outer ring instead of green, a cream inner circle, and a BLANK wide cream ribbon banner in exactly the same place, size and height as in the first reference (its middle is at 72% of the picture height, with cream circle and purple ring still showing below it; the ribbon is empty — no words). In the upper half, above the ribbon and not touching it: a silver-and-black microphone with a golden star behind it, and a small red curtain on each side inside the circle.",
+   "shows": "a round purple badge with a microphone and a gold star in the middle and an empty ribbon"
+  },
+  {
+   "id": "act-rabbit",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a white rabbit magician standing on two legs, in a black top hat and a small red cape, holding a wand with a star on the tip. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a white rabbit magician standing on two legs, in a black top hat and a small red cape, holding a wand with a star on the tip",
+   "extraCheck": [
+    "There is exactly one animal and it is a rabbit; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-bear",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a brown bear standing on two legs, in a blue waistcoat, juggling three red, yellow and blue balls just above its paws. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a brown bear standing on two legs, in a blue waistcoat, juggling three red, yellow and blue balls just above its paws",
+   "extraCheck": [
+    "There is exactly one animal and it is a bear; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-penguin",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a black-and-white penguin in a red bow tie dancing on one foot, both flippers out. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a black-and-white penguin in a red bow tie dancing on one foot, both flippers out",
+   "extraCheck": [
+    "There is exactly one animal and it is a penguin; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-cat",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: an orange tabby cat standing on two legs, in a sparkly purple scarf, singing with its mouth open into a microphone it holds. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "an orange tabby cat standing on two legs, in a sparkly purple scarf, singing with its mouth open into a microphone it holds",
+   "extraCheck": [
+    "There is exactly one animal and it is a cat; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-dog",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a brown-and-cream dog standing on two legs, dressed as a friendly clown: a red round nose, a colourful ruffle collar and a small yellow hat. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a brown-and-cream dog standing on two legs, dressed as a friendly clown: a red round nose, a colourful ruffle collar and a small yellow hat",
+   "extraCheck": [
+    "There is exactly one animal and it is a dog; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-hippo",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a round grey-purple hippo standing on tiptoe on two legs, in a pink tutu, arms up in a circle. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a round grey-purple hippo standing on tiptoe on two legs, in a pink tutu, arms up in a circle",
+   "extraCheck": [
+    "There is exactly one animal and it is a hippo; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-panda",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a panda standing on two legs, spinning one bright orange hula hoop around its tummy. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a panda standing on two legs, spinning one bright orange hula hoop around its tummy",
+   "extraCheck": [
+    "There is exactly one animal and it is a panda; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-lion",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a lion with a big golden mane standing on two legs, in yellow star-shaped sunglasses and a shiny blue jacket, one paw pointing up. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a lion with a big golden mane standing on two legs, in yellow star-shaped sunglasses and a shiny blue jacket, one paw pointing up",
+   "extraCheck": [
+    "There is exactly one animal and it is a lion; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-monkey",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a brown monkey sitting behind one red drum on a stand, two drumsticks up in its hands. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a brown monkey sitting behind one red drum on a stand, two drumsticks up in its hands",
+   "extraCheck": [
+    "There is exactly one animal and it is a monkey; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-elephant",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a small grey elephant standing on two legs, in a green waistcoat, playing a golden trumpet. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a small grey elephant standing on two legs, in a green waistcoat, playing a golden trumpet",
+   "extraCheck": [
+    "There is exactly one animal and it is a elephant; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-fox",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: an orange fox standing on two legs, in a dark blue bow tie, playing a brown violin with a bow. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "an orange fox standing on two legs, in a dark blue bow tie, playing a brown violin with a bow",
+   "extraCheck": [
+    "There is exactly one animal and it is a fox; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-koala",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a grey koala in big red headphones standing behind a small DJ table with two round turntables. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a grey koala in big red headphones standing behind a small DJ table with two round turntables",
+   "extraCheck": [
+    "There is exactly one animal and it is a koala; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-turtle",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a green turtle in a blue helmet riding a red skateboard, arms out. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a green turtle in a blue helmet riding a red skateboard, arms out",
+   "extraCheck": [
+    "There is exactly one animal and it is a turtle; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-duck",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a yellow duck in a pink headband on red roller skates, wings out. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a yellow duck in a pink headband on red roller skates, wings out",
+   "extraCheck": [
+    "There is exactly one animal and it is a duck; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-cub",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a honey-brown bear cub in a green cap riding a unicycle, arms out. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a honey-brown bear cub in a green cap riding a unicycle, arms out",
+   "extraCheck": [
+    "There is exactly one animal and it is a bear cub; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-giraffe",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a young giraffe standing, in a yellow bow tie, holding three colourful balloons on strings. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a young giraffe standing, in a yellow bow tie, holding three colourful balloons on strings",
+   "extraCheck": [
+    "There is exactly one animal and it is a giraffe; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-tiger",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: an orange tiger standing on two legs, in a red sash with nothing written on it, holding up a golden trophy cup. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "an orange tiger standing on two legs, in a red sash with nothing written on it, holding up a golden trophy cup",
+   "extraCheck": [
+    "There is exactly one animal and it is a tiger; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-zebra",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a zebra standing on two legs, in a red jacket, playing a yellow electric guitar. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a zebra standing on two legs, in a red jacket, playing a yellow electric guitar",
+   "extraCheck": [
+    "There is exactly one animal and it is a zebra; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-owl",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a brown owl in a black tailcoat, one wing holding up a thin white baton. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a brown owl in a black tailcoat, one wing holding up a thin white baton",
+   "extraCheck": [
+    "There is exactly one animal and it is a owl; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  },
+  {
+   "id": "act-pig",
+   "kind": "obj",
+   "refs": [
+    "pet",
+    "pet2"
+   ],
+   "prompt": "A cute children's-book character: a pink pig in a party hat standing on two legs, popping one party popper with a little colourful confetti close to it. Happy, friendly face, front three-quarter view, the whole body from head to feet.",
+   "shows": "a pink pig in a party hat standing on two legs, popping one party popper with a little colourful confetti close to it",
+   "extraCheck": [
+    "There is exactly one animal and it is a pig; its whole body is visible.",
+    "Its arms, legs and props look natural (no extra or missing limbs)."
+   ]
+  }
+ ]
+}

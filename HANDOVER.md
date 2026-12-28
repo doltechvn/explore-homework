@@ -13,6 +13,7 @@
 | Unit C | C1–C5 + nền + phần thưởng "My Farm" + logo — đã lên site chính 2026-12-23 (`main` bbd035d) — xem SOURCE_OF_TRUTH Changelog 12-16…12-23 |
 | Unit D | D1–D5 + nền + phần thưởng "My Garden" + logo — đã lên site chính 2026-12-16 (`main` 40dbfd5) — xem SOURCE_OF_TRUTH mục Mốc #12 |
 | Unit E | E1–E5 + nền + phần thưởng "My Toy Garage" + logo — gộp `origin/main` 2026-12-24 (Thanh duyệt cách gỡ xung đột) và đưa lên `main` cùng ngày — xem SOURCE_OF_TRUTH mục Mốc #13 + Changelog 12-24. Tài liệu `explore-unit-e/` (ngoài git) |
+| Unit J | J1–J5 + nền + phần thưởng "My Talent Show" (hàm `act()` trong `catalog.js`) + logo TALENT SHOW — làm trên nhánh `unit-j` (Huy) — xem SOURCE_OF_TRUTH Changelog 12-28. Map, script hình, giọng gốc: `explore-unit-j/` (ngoài git, máy Huy). Giọng luôn chạy với `--unit j` |
 | Unit H | Map đã chốt (mục 3), slide đã tải về máy, **chưa viết code** |
 
 ## 2. Việc kế tiếp (theo thứ tự)
