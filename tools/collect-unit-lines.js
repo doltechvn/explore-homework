@@ -69,12 +69,19 @@ for (const id of lessons) {
         const parts = it.short ? [] : it.parts || [{ verb: it.verb != null ? it.verb : fs0.length ? vOf(fs0[0]) : "", foods: fs0 }];
         const own = (fs2) => (it.owner ? it.owner + " " : "") + join(fs2);
         const sent = (p) => (p.verb === "got" ? `${PRON_GOT[it.s]} got ${join(p.foods)}.` : p.verb ? `${PRON[it.s]} ${p.verb} ${join(p.foods)}.` : p.foods.length ? `${FULL[it.s]} ${own(p.foods)}.` : `${FULL[it.s]}!`);
+        if (it.can != null && !it.short) {   /* J: can / can't + the plain verb (engine judgeCan) */
+          add("narrator", it.model || `${FULL[it.s].split(" ")[0]} ${it.can ? "can" : "can't"} ${join(fs0)}.`);
+          ["Can or can't? Look again!", "Who is it? Look again!", "Full sentence, please! Can or can't?", `Almost! Say: ${it.can ? "can" : "can't"} ${join(fs0)}!`].forEach((t) => add("kim", t));
+          return;
+        }
+        if (s.ing && !it.short) add("kim", `Almost! Say: ${parts[0].verb}!`);
         add("narrator", it.model || it.short || parts.map(sent).join(" "));
         /* the "full sentence, please" hint uses the verb of the first thing (engine: answer judge) */
         const pv = parts.length ? parts[0].verb : "";
         if (!it.short && !(it.beLine || s.beLine)) add("kim", pv === "got" ? `Full sentence, please! ${PRON_GOT[it.s]} got…` : pv ? `Full sentence, please! ${PRON[it.s]} ${pv}…` : `Full sentence, please! ${FULL[it.s]}…`);
         /* short answers: the hint "Say: Yes, it has!" / "Say: No, he isn't!" (engine: judgeShort — is or has from the model answer) */
         if (it.short && it.shortLine) add("kim", it.shortLine);   /* D5: the item's own short-answer hint ("Say: Yes, I do! Or: No, I don't!") */
+        else if (/\bcan('?t)?\b|\bI am\b|\bI'm not\b/i.test(it.short || "")) add("kim", "Say: " + it.short.replace(/\.$/, "!"));
         else if (it.short) { const aux = /\bhas(n'?t)?\b/i.test(it.short) ? "has" : /\bare(n'?t)?\b/i.test(it.short) ? "are" : "is"; add("kim", it.short.startsWith("Yes") ? `Say: Yes, ${it.s} ${aux}!` : `Say: No, ${it.s} ${aux}n't!`); }
         add("kim", it.ynLine); add("kim", it.foodLine);   /* D5: item hints (engine answer judge: it.ynLine / it.foodLine first) */
       }

@@ -1488,10 +1488,37 @@
   }
   /* short answers: "Yes, she is." / "No, he isn't." — Yes/No must match, and the pronoun + is/isn't must be there.
    * G5: the verb comes from the model short answer — "Yes, it has." / "No, he hasn't." (Has … got?) check has / hasn't the same way */
-  const auxOf = (it) => (/\bdo(n'?t)?\b/i.test(it.short) ? "do" : /\bhas(n'?t)?\b/i.test(it.short) ? "has" : /\bare(n'?t)?\b/i.test(it.short) ? "are" : "is");   /* F5: "Yes, they are." / "No, they aren't." · D5: "Yes, I do." / "No, I don't." */
+  const auxOf = (it) => (/\bcan('?t)?\b/i.test(it.short) ? "can" : /\bI am\b|\bI'm not\b/i.test(it.short) ? "am" /* J: "Yes, he can." / "No, he can't." · "Yes, I am." / "No, I'm not." */ : /\bdo(n'?t)?\b/i.test(it.short) ? "do" : /\bhas(n'?t)?\b/i.test(it.short) ? "has" : /\bare(n'?t)?\b/i.test(it.short) ? "are" : "is");   /* F5: "Yes, they are." / "No, they aren't." · D5: "Yes, I do." / "No, I don't." */
   /* sNot (G, opt-in by step.sNot): "No, she's not." is right too (is only — "No, he's not" is no answer to "Has he got…?") */
+  /* J (can / am): the pronoun must be there too — "Yes, you can." and "Yes, he is." are the J1 STS errors, "Yes, I'm." the J4 one.
+   * any: "Can you swim?" is about the child → yes and no are both right */
+  const SUBJ_RX = { he: "he", she: "she", it: "it", i: "i", they: "(?:they|there)", we: "we", you: "you" };
+  const CANT = "(?:can'?t|cannot|can not)";
+  function judgeShortJ(alts, it, aux) {
+    const norm = alts.map(normSay), sx = SUBJ_RX[it.s];
+    const neg = new RegExp(aux === "can" ? `\\b${sx} +${CANT}\\b` : "\\b(?:i ?'?m|i am) +not\\b");
+    const pos = new RegExp(aux === "can" ? `\\b${sx} +can\\b(?!'| +not\\b)` : "\\bi am\\b(?! +not\\b)");
+    const Y = (t) => /\b(yes|yeah|yep)\b/.test(t), N = (t) => /\b(no|nope)\b/.test(t), yes = it.short.startsWith("Yes");
+    if (norm.some((t) => ((it.any || yes) && Y(t) && pos.test(t) && !neg.test(t)) || ((it.any || !yes) && N(t) && neg.test(t)))) return "ok";
+    return norm.some(it.any ? (t) => Y(t) || N(t) : yes ? Y : N) ? "short" : "yn";
+  }
+  /* J (opt-in by item.can = true / false): "He can swim." / "He can't swim." — the subject, can or can't, then the plain verb (the word's label).
+   * polar: can ↔ can't · form: "can swimming" / "can swims" · who: another person · be: no full sentence ("He is can swim", "swim") · food: another action */
+  function judgeCan(alts, it) {
+    const norm = alts.map(normSay), w = L.words[it.foods[0]], v = w.label, sx = SUBJ_RX[it.s];
+    const C = "can(?!'| +not\\b)", good = it.can ? C : CANT, bad = it.can ? CANT : C;
+    const any = (r) => norm.some((t) => new RegExp(r).test(t));
+    if (any(`\\b${sx} +${good} +${v}\\b(?!')`)) return "ok";
+    if (any(`\\b${sx} +${bad} +${v}\\b`)) return "polar";
+    const near = norm.filter((t) => new RegExp(`\\b${v}`).test(t) || w.say.some((k) => t.includes(k)));
+    if (near.some((t) => new RegExp(`\\b${sx} +(?:can|${CANT})\\b`).test(t))) return "form";
+    if (near.some((t) => /\b(he|she|it|i|they|we|you) +can/.test(t))) return "who";
+    return near.length ? "be" : "food";
+  }
   /* any (D5, opt-in by item): a question about the child — "Do you like peas?" → "Yes, I do." and "No, I don't." are both right */
   function judgeShort(alts, it, sNot = false) {
+    const jx = auxOf(it);
+    if (jx === "can" || jx === "am") return judgeShortJ(alts, it, jx);
     if (it.any) { const y = judgeShort(alts, Object.assign({}, it, { any: false, short: "Yes, " + it.s + " " + auxOf(it) + "." }), sNot);
       const n = judgeShort(alts, Object.assign({}, it, { any: false, short: "No, " + it.s + " " + auxOf(it) + "n't." }), sNot);
       return y === "ok" || n === "ok" ? "ok" : y === "short" || n === "short" ? "short" : "yn"; }   /* "Yes, I like." → the short-answer hint, not "Yes or no?" (QA 12-06) */
@@ -1949,7 +1976,7 @@
     /* F1+: no foods = just the pronoun + BE chunk ("He is" · "They are"); owner: "He is Eva's dad."; model: the whole model sentence when the default would not fit */
     const partsOf = (it) => it.parts || [{ verb: it.verb != null ? it.verb : it.foods.length ? vOf(it.foods[0]) : "", foods: it.foods }];
     const own = (it, fs) => (it.owner ? it.owner + " " : "") + join(fs);
-    const model = (it) => it.model ? it.model : it.short ? it.short : partsOf(it).map((p) => p.verb === "got" ? `${PRON_GOT[it.s]} got ${join(p.foods)}.` : p.verb ? `${PRON[it.s]} ${p.verb} ${join(p.foods)}.` : p.foods.length ? `${FULL[it.s]} ${own(it, p.foods)}.` : `${FULL[it.s]}!`).join(" ");
+    const model = (it) => it.model ? it.model : it.short ? it.short : it.can != null ? `${FULL[it.s].split(" ")[0]} ${it.can ? "can" : "can't"} ${join(it.foods)}.` : partsOf(it).map((p) => p.verb === "got" ? `${PRON_GOT[it.s]} got ${join(p.foods)}.` : p.verb ? `${PRON[it.s]} ${p.verb} ${join(p.foods)}.` : p.foods.length ? `${FULL[it.s]} ${own(it, p.foods)}.` : `${FULL[it.s]}!`).join(" ");
     function paintPic(it) {
       pic.innerHTML = "";
       if (it.plate) {
@@ -1989,6 +2016,11 @@
       },
       ask: (it) => Audio_.speak(it.q, "kim"),
       judge: (alts, it) => {
+        if (it.can != null && !it.short) {   /* J: can / can't + the plain verb */
+          const c = judgeCan(alts, it);
+          return c === "ok" ? true : c === "polar" ? "Can or can't? Look again!" : c === "who" ? "Who is it? Look again!" : c === "be" ? "Full sentence, please! Can or can't?"
+            : c === "form" ? `Almost! Say: ${it.can ? "can" : "can't"} ${L.words[it.foods[0]].label}!` : it.foodLine || step.foodLine || "Look at the picture again. Try again!";
+        }
         /* a short answer has no foods → no verb to check (H5 Let's Play Cards mixes short answers with checkVerb: crashed before) */
         const verbs = step.checkVerb && !it.short ? [...new Set(partsOf(it).map((p) => p.verb))] : null;
         const whoLine = it.whoLine || step.whoLine;   /* per item (G5: the robot) or per step */
@@ -1998,6 +2030,8 @@
         let v = it.short ? judgeShort(alts, it, step.sNot) : judgeSentence(use, it.s, it.foods, verbs, step.verbSet, !!whoLine, step.polarity ? !!it.neg : undefined);
         /* pool (D5, opt-in by item): a question about the child — any ONE word of the pool is right ("What fruit do you like?" → "I like mangoes.") */
         if (it.pool && !it.short) { const vs = it.pool.map((f) => judgeSentence(alts, it.s, [f], null, step.verbSet)); v = vs.includes("ok") ? "ok" : vs.includes("be") ? "be" : "food"; }
+        /* ing (J3, opt-in by step.ing): the whole -ing word must be heard — "He's play the guitar" → its own hint */
+        if (v === "ok" && step.ing && verbs && !alts.some((t) => judgeSentence([t], it.s, it.foods, verbs, step.verbSet) === "ok" && verbs.every((x) => new RegExp("\\b" + x + "\\b").test(normSay(t))))) return `Almost! Say: ${verbs[0]}!`;
         if (v === "ok") return true;
         /* sAlt (B): another subject is right too — "What is this?" → "This is a robot." or "It's a robot." */
         if (!it.short && it.sAlt && it.sAlt.some((s2) => judgeSentence(alts, s2, it.foods, verbs, step.verbSet) === "ok")) return true;
@@ -2009,7 +2043,7 @@
         if (step.ynLine && !it.short && v === "food" && alts.some((t) => /\b(yes|yeah|yep|no|nope)\b/i.test(t))) return step.ynLine;
         const pv = it.short ? "" : partsOf(it)[0].verb;   /* got (G3+) · an -ing verb (I, H) · none = an adjective (G1) */
         if (v === "polar") return it.neg ? step.negLine : step.posLine;   /* F5: the tick / the red line tells which */
-        return v === "who" ? whoLine : v === "verb" ? (step.verbLine || "Eating or drinking? Try again!") : v === "yn" ? (it.ynLine || "Yes or no? Look again!") : v === "short" ? it.shortLine ? it.shortLine : (it.short.startsWith("Yes") ? `Say: Yes, ${it.s} ${auxOf(it)}!` : `Say: No, ${it.s} ${auxOf(it)}n't!`)
+        return v === "who" ? whoLine : v === "verb" ? (step.verbLine || "Eating or drinking? Try again!") : v === "yn" ? (it.ynLine || "Yes or no? Look again!") : v === "short" ? it.shortLine ? it.shortLine : /^(can|am)$/.test(auxOf(it)) ? "Say: " + it.short.replace(/\.$/, "!") : (it.short.startsWith("Yes") ? `Say: Yes, ${it.s} ${auxOf(it)}!` : `Say: No, ${it.s} ${auxOf(it)}n't!`)
           : v === "be" ? (step.beLine || it.beLine) ? (it.beLine || step.beLine) : (pv === "got" ? `Full sentence, please! ${PRON_GOT[it.s]} got…` : pv ? `Full sentence, please! ${PRON[it.s]} ${pv}…` : `Full sentence, please! ${FULL[it.s]}…`)
           : v === "more" ? (step.moreLine || "Good! Say all the food on the plate!") : (it.foodLine || step.foodLine || "Look at the picture again. Try again!");
       },
