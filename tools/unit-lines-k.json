@@ -1,0 +1,397 @@
+[
+ {
+  "voice": "kim",
+  "text": "Hooray! You found the cat!",
+  "id": "u001"
+ },
+ {
+  "voice": "narrator",
+  "text": "tree",
+  "id": "u002"
+ },
+ {
+  "voice": "narrator",
+  "text": "flower",
+  "id": "u003"
+ },
+ {
+  "voice": "narrator",
+  "text": "street",
+  "id": "u004"
+ },
+ {
+  "voice": "kim",
+  "text": "Hello! This is my street. Come with me!",
+  "id": "u005"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the garden!",
+  "id": "u006"
+ },
+ {
+  "voice": "narrator",
+  "text": "A big, green tree.",
+  "id": "u007"
+ },
+ {
+  "voice": "narrator",
+  "text": "A yellow flower.",
+  "id": "u008"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look left, look right! This is the street.",
+  "id": "u009"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's big. Look at all the boxes!",
+  "id": "u010"
+ },
+ {
+  "voice": "narrator",
+  "text": "Vroom, vroom! A motorbike is fast.",
+  "id": "u011"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now it's your turn. Tap a place in the street!",
+  "id": "u012"
+ },
+ {
+  "voice": "kim",
+  "text": "Let's play! Listen to the word. Then pop the right one!",
+  "id": "u013"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen. Pop the right one!",
+  "id": "u014"
+ },
+ {
+  "voice": "kim",
+  "text": "Now it's your turn to talk! Look at the picture and say the word!",
+  "id": "u015"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Say the word!",
+  "id": "u016"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look! A cat and a box.",
+  "id": "u017"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is in the box.",
+  "id": "u018"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now the cat is on the box.",
+  "id": "u019"
+ },
+ {
+  "voice": "narrator",
+  "text": "And now? The cat is under the box!",
+  "id": "u020"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is in the car.",
+  "id": "u021"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is on the bike.",
+  "id": "u022"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is under the tree.",
+  "id": "u023"
+ },
+ {
+  "voice": "narrator",
+  "text": "Be careful! We say: on the bus. The cat is on the bus.",
+  "id": "u024"
+ },
+ {
+  "voice": "narrator",
+  "text": "In, on, under. Now tap and listen!",
+  "id": "u025"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is on the bus.",
+  "id": "u026"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the cameras. Listen. Where is it? Tap the right picture!",
+  "id": "u027"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is under the car.",
+  "id": "u028"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is in the lorry.",
+  "id": "u029"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is on the motorbike.",
+  "id": "u030"
+ },
+ {
+  "voice": "narrator",
+  "text": "The dog is under the bus.",
+  "id": "u031"
+ },
+ {
+  "voice": "narrator",
+  "text": "The dog is on the bike.",
+  "id": "u032"
+ },
+ {
+  "voice": "narrator",
+  "text": "The ball is under the tree.",
+  "id": "u033"
+ },
+ {
+  "voice": "kim",
+  "text": "Where are they? Look and say the full sentence, like this: The cat is in the car!",
+  "id": "u034"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! You found them all!",
+  "id": "u035"
+ },
+ {
+  "voice": "kim",
+  "text": "Look again! Who is it? And where?",
+  "id": "u036"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the dog!",
+  "id": "u037"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The dog is…",
+  "id": "u038"
+ },
+ {
+  "voice": "narrator",
+  "text": "The dog is under the flower.",
+  "id": "u039"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the bird!",
+  "id": "u040"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The bird is…",
+  "id": "u041"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bird is on the bike.",
+  "id": "u042"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the ball!",
+  "id": "u043"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The ball is…",
+  "id": "u044"
+ },
+ {
+  "voice": "narrator",
+  "text": "The ball is in the lorry.",
+  "id": "u045"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the cat!",
+  "id": "u046"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The cat is…",
+  "id": "u047"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is under the bike.",
+  "id": "u048"
+ },
+ {
+  "voice": "narrator",
+  "text": "The dog is in the car.",
+  "id": "u049"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bird is under the flower.",
+  "id": "u050"
+ },
+ {
+  "voice": "kim",
+  "text": "Oh no! Where's my cat?",
+  "id": "u051"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the cat?",
+  "id": "u052"
+ },
+ {
+  "voice": "kim",
+  "text": "It's under the flower.",
+  "id": "u053"
+ },
+ {
+  "voice": "narrator",
+  "text": "And the dog? Where's the dog?",
+  "id": "u054"
+ },
+ {
+  "voice": "kim",
+  "text": "It's on the motorbike.",
+  "id": "u055"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the ball? It's in the car.",
+  "id": "u056"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the cat? It's… Now tap and listen!",
+  "id": "u057"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the dog?",
+  "id": "u058"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the ball?",
+  "id": "u059"
+ },
+ {
+  "voice": "kim",
+  "text": "It's in the car.",
+  "id": "u060"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the bird?",
+  "id": "u061"
+ },
+ {
+  "voice": "kim",
+  "text": "It's under the tree.",
+  "id": "u062"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Listen to the question and the answer. Is it right? Tap tick. Is it silly? Tap cross!",
+  "id": "u063"
+ },
+ {
+  "voice": "kim",
+  "text": "It's on the bus.",
+  "id": "u064"
+ },
+ {
+  "voice": "kim",
+  "text": "It's in the lorry.",
+  "id": "u065"
+ },
+ {
+  "voice": "kim",
+  "text": "It's under the bike.",
+  "id": "u066"
+ },
+ {
+  "voice": "kim",
+  "text": "Hide and seek! Tap the door. Listen to my question and answer: It's…!",
+  "id": "u067"
+ },
+ {
+  "voice": "kim",
+  "text": "Where is it? Look again!",
+  "id": "u068"
+ },
+ {
+  "voice": "kim",
+  "text": "Where's the cat?",
+  "id": "u069"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! It's…",
+  "id": "u070"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's under the lorry.",
+  "id": "u071"
+ },
+ {
+  "voice": "kim",
+  "text": "Where's the dog?",
+  "id": "u072"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's in the lorry.",
+  "id": "u073"
+ },
+ {
+  "voice": "kim",
+  "text": "Where's the ball?",
+  "id": "u074"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's under the bus.",
+  "id": "u075"
+ },
+ {
+  "voice": "kim",
+  "text": "Where's the bird?",
+  "id": "u076"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's on the motorbike.",
+  "id": "u077"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's under the tree.",
+  "id": "u078"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's in the car.",
+  "id": "u079"
+ }
+]

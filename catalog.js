@@ -245,6 +245,18 @@
           { id: "J5", title: "Star Wall", skills: ["L", "S", "R", "W"], file: "lessons/j5.js", review: true, ready: true, cover: "assets/j5/img/wall-all.webp", bg: "assets/unit-j/bg-j5.webp",
             rewards: [act("tiger", "Trophy tiger"), act("zebra", "Rock star zebra"), act("owl", "Conductor owl"), act("pig", "Confetti pig")] }
         ]
+      },
+      {
+        /* Unit K — My street & my town (map approved 29/12/2026). Rewards "My Little Town", logo and backgrounds: not drawn yet, so no street / logo here. */
+        id: "K", title: "My street & my town", nick: "Little Town", badge: "🏘️", ready: true,
+        cover: "assets/k1/img/scene-street.webp", bg: "assets/k1/img/bg-k1.webp",
+        lessons: [
+          { id: "K1", title: "In my street", skills: ["L", "S"], file: "lessons/k1.js", ready: true, cover: "assets/k1/img/scene-street.webp", bg: "assets/k1/img/bg-k1.webp" },
+          { id: "K2", title: "Read and write: my street", skills: ["R", "W"], file: "lessons/k2.js", ready: false },
+          { id: "K3", title: "In my town", skills: ["L", "S"], file: "lessons/k3.js", ready: false },
+          { id: "K4", title: "Read and write: my town", skills: ["R", "W"], file: "lessons/k4.js", ready: false },
+          { id: "K5", title: "Around my town", skills: ["L", "S", "R", "W"], file: "lessons/k5.js", review: true, ready: false }
+        ]
       }
     ]
   };
