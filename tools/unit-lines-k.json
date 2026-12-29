@@ -1,397 +1,1187 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! You found the cat!",
-  "id": "u001"
- },
- {
-  "voice": "narrator",
-  "text": "tree",
-  "id": "u002"
- },
- {
-  "voice": "narrator",
-  "text": "flower",
-  "id": "u003"
- },
- {
-  "voice": "narrator",
-  "text": "street",
-  "id": "u004"
+  "text": "Hooray! You finished all the street signs!",
+  "id": "u080"
  },
  {
   "voice": "kim",
-  "text": "Hello! This is my street. Come with me!",
-  "id": "u005"
+  "text": "My street needs new signs. Let's read!",
+  "id": "u081"
  },
  {
   "voice": "narrator",
-  "text": "Look at the garden!",
-  "id": "u006"
+  "text": "Tree. Street. Two Es!",
+  "id": "u082"
  },
  {
   "voice": "narrator",
-  "text": "A big, green tree.",
-  "id": "u007"
+  "text": "Bike. Motor… bike. Motorbike!",
+  "id": "u083"
  },
  {
   "voice": "narrator",
-  "text": "A yellow flower.",
-  "id": "u008"
+  "text": "Lorry. Two Rs, and Y at the end.",
+  "id": "u084"
  },
  {
   "voice": "narrator",
-  "text": "Look left, look right! This is the street.",
-  "id": "u009"
+  "text": "Flower. O and W.",
+  "id": "u085"
  },
  {
   "voice": "narrator",
-  "text": "It's big. Look at all the boxes!",
-  "id": "u010"
+  "text": "Car. A and R.",
+  "id": "u086"
  },
  {
   "voice": "narrator",
-  "text": "Vroom, vroom! A motorbike is fast.",
-  "id": "u011"
+  "text": "Now it's your turn. Tap a place and read!",
+  "id": "u087"
  },
  {
   "voice": "narrator",
-  "text": "Now it's your turn. Tap a place in the street!",
-  "id": "u012"
+  "text": "Read with me. The cat is under the car.",
+  "id": "u088"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat… is… under… the car.",
+  "id": "u089"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bird is on the motorbike.",
+  "id": "u090"
+ },
+ {
+  "voice": "narrator",
+  "text": "Don't forget is! The bird is on the motorbike.",
+  "id": "u091"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is, then in, on or under. Now tap and read!",
+  "id": "u092"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bird is in the car.",
+  "id": "u093"
+ },
+ {
+  "voice": "narrator",
+  "text": "The dog is on the bus.",
+  "id": "u094"
+ },
+ {
+  "voice": "narrator",
+  "text": "The ball is under the bike.",
+  "id": "u095"
  },
  {
   "voice": "kim",
-  "text": "Let's play! Listen to the word. Then pop the right one!",
-  "id": "u013"
+  "text": "Look at the two pictures. Read my notes. Tap the word that fits the gap!",
+  "id": "u096"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is in the lorry. The ball is under the bus.",
+  "id": "u097"
+ },
+ {
+  "voice": "narrator",
+  "text": "The dog is on the bike. The bird is under the tree.",
+  "id": "u098"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is under the flower. The dog is in the car.",
+  "id": "u099"
  },
  {
   "voice": "kim",
-  "text": "Listen. Pop the right one!",
-  "id": "u014"
+  "text": "Look at the picture. Where is it? Build the sentence!",
+  "id": "u100"
  },
  {
   "voice": "kim",
-  "text": "Now it's your turn to talk! Look at the picture and say the word!",
-  "id": "u015"
+  "text": "Look at the picture. Where is it?",
+  "id": "u101"
  },
  {
   "voice": "kim",
-  "text": "Look at the picture. Say the word!",
-  "id": "u016"
+  "text": "One cat… is!",
+  "id": "u102"
  },
  {
   "voice": "narrator",
-  "text": "Look! A cat and a box.",
-  "id": "u017"
- },
- {
-  "voice": "narrator",
-  "text": "The cat is in the box.",
-  "id": "u018"
- },
- {
-  "voice": "narrator",
-  "text": "Now the cat is on the box.",
-  "id": "u019"
- },
- {
-  "voice": "narrator",
-  "text": "And now? The cat is under the box!",
-  "id": "u020"
- },
- {
-  "voice": "narrator",
-  "text": "The cat is in the car.",
-  "id": "u021"
- },
- {
-  "voice": "narrator",
-  "text": "The cat is on the bike.",
-  "id": "u022"
- },
- {
-  "voice": "narrator",
-  "text": "The cat is under the tree.",
-  "id": "u023"
- },
- {
-  "voice": "narrator",
-  "text": "Be careful! We say: on the bus. The cat is on the bus.",
-  "id": "u024"
- },
- {
-  "voice": "narrator",
-  "text": "In, on, under. Now tap and listen!",
-  "id": "u025"
- },
- {
-  "voice": "narrator",
-  "text": "The cat is on the bus.",
-  "id": "u026"
+  "text": "The cat is under the bus.",
+  "id": "u103"
  },
  {
   "voice": "kim",
-  "text": "Look at the cameras. Listen. Where is it? Tap the right picture!",
-  "id": "u027"
+  "text": "The dog… is!",
+  "id": "u104"
  },
  {
   "voice": "narrator",
-  "text": "The cat is under the car.",
-  "id": "u028"
+  "text": "The dog is on the motorbike.",
+  "id": "u105"
+ },
+ {
+  "voice": "kim",
+  "text": "One bird… is!",
+  "id": "u106"
+ },
+ {
+  "voice": "kim",
+  "text": "The ball… is!",
+  "id": "u107"
  },
  {
   "voice": "narrator",
-  "text": "The cat is in the lorry.",
-  "id": "u029"
+  "text": "The ball is under the flower.",
+  "id": "u108"
+ },
+ {
+  "voice": "kim",
+  "text": "One dog… is!",
+  "id": "u109"
  },
  {
   "voice": "narrator",
-  "text": "The cat is on the motorbike.",
-  "id": "u030"
+  "text": "The dog is under the lorry.",
+  "id": "u110"
+ },
+ {
+  "voice": "kim",
+  "text": "The cat… is!",
+  "id": "u111"
  },
  {
   "voice": "narrator",
-  "text": "The dog is under the bus.",
-  "id": "u031"
+  "text": "Is the ball in the car?",
+  "id": "u112"
  },
  {
   "voice": "narrator",
-  "text": "The dog is on the bike.",
-  "id": "u032"
+  "text": "Is the cat under the bus?",
+  "id": "u113"
  },
  {
   "voice": "narrator",
-  "text": "The ball is under the tree.",
-  "id": "u033"
- },
- {
-  "voice": "kim",
-  "text": "Where are they? Look and say the full sentence, like this: The cat is in the car!",
-  "id": "u034"
- },
- {
-  "voice": "kim",
-  "text": "Well done! You found them all!",
-  "id": "u035"
- },
- {
-  "voice": "kim",
-  "text": "Look again! Who is it? And where?",
-  "id": "u036"
- },
- {
-  "voice": "kim",
-  "text": "Look at the dog!",
-  "id": "u037"
- },
- {
-  "voice": "kim",
-  "text": "Full sentence, please! The dog is…",
-  "id": "u038"
+  "text": "Is the dog under the tree?",
+  "id": "u114"
  },
  {
   "voice": "narrator",
-  "text": "The dog is under the flower.",
-  "id": "u039"
- },
- {
-  "voice": "kim",
-  "text": "Look at the bird!",
-  "id": "u040"
- },
- {
-  "voice": "kim",
-  "text": "Full sentence, please! The bird is…",
-  "id": "u041"
+  "text": "Is the bird on the bike?",
+  "id": "u115"
  },
  {
   "voice": "narrator",
-  "text": "The bird is on the bike.",
-  "id": "u042"
- },
- {
-  "voice": "kim",
-  "text": "Look at the ball!",
-  "id": "u043"
- },
- {
-  "voice": "kim",
-  "text": "Full sentence, please! The ball is…",
-  "id": "u044"
+  "text": "Is the cat on the motorbike?",
+  "id": "u116"
  },
  {
   "voice": "narrator",
-  "text": "The ball is in the lorry.",
-  "id": "u045"
- },
- {
-  "voice": "kim",
-  "text": "Look at the cat!",
-  "id": "u046"
- },
- {
-  "voice": "kim",
-  "text": "Full sentence, please! The cat is…",
-  "id": "u047"
+  "text": "Is the bird under the flower?",
+  "id": "u117"
  },
  {
   "voice": "narrator",
-  "text": "The cat is under the bike.",
-  "id": "u048"
+  "text": "Is the dog under the lorry?",
+  "id": "u118"
  },
  {
   "voice": "narrator",
-  "text": "The dog is in the car.",
-  "id": "u049"
+  "text": "Is the ball under the motorbike?",
+  "id": "u119"
  },
  {
   "voice": "narrator",
-  "text": "The bird is under the flower.",
-  "id": "u050"
+  "text": "Is the cat under the tree?",
+  "id": "u120"
  },
  {
   "voice": "kim",
-  "text": "Oh no! Where's my cat?",
-  "id": "u051"
+  "text": "Hooray! You know the town!",
+  "id": "u121"
  },
  {
   "voice": "narrator",
-  "text": "Where's the cat?",
-  "id": "u052"
- },
- {
-  "voice": "kim",
-  "text": "It's under the flower.",
-  "id": "u053"
+  "text": "shop",
+  "id": "u122"
  },
  {
   "voice": "narrator",
-  "text": "And the dog? Where's the dog?",
-  "id": "u054"
- },
- {
-  "voice": "kim",
-  "text": "It's on the motorbike.",
-  "id": "u055"
+  "text": "bookshop",
+  "id": "u123"
  },
  {
   "voice": "narrator",
-  "text": "Where's the ball? It's in the car.",
-  "id": "u056"
+  "text": "school",
+  "id": "u124"
  },
  {
   "voice": "narrator",
-  "text": "Where's the cat? It's… Now tap and listen!",
-  "id": "u057"
+  "text": "park",
+  "id": "u125"
  },
  {
   "voice": "narrator",
-  "text": "Where's the dog?",
-  "id": "u058"
+  "text": "playground",
+  "id": "u126"
  },
  {
   "voice": "narrator",
-  "text": "Where's the ball?",
-  "id": "u059"
+  "text": "zoo",
+  "id": "u127"
  },
  {
   "voice": "kim",
-  "text": "It's in the car.",
-  "id": "u060"
+  "text": "Hello! This is my town. Let's go!",
+  "id": "u128"
  },
  {
   "voice": "narrator",
-  "text": "Where's the bird?",
-  "id": "u061"
- },
- {
-  "voice": "kim",
-  "text": "It's under the tree.",
-  "id": "u062"
- },
- {
-  "voice": "kim",
-  "text": "Look at the picture. Listen to the question and the answer. Is it right? Tap tick. Is it silly? Tap cross!",
-  "id": "u063"
- },
- {
-  "voice": "kim",
-  "text": "It's on the bus.",
-  "id": "u064"
- },
- {
-  "voice": "kim",
-  "text": "It's in the lorry.",
-  "id": "u065"
- },
- {
-  "voice": "kim",
-  "text": "It's under the bike.",
-  "id": "u066"
- },
- {
-  "voice": "kim",
-  "text": "Hide and seek! Tap the door. Listen to my question and answer: It's…!",
-  "id": "u067"
- },
- {
-  "voice": "kim",
-  "text": "Where is it? Look again!",
-  "id": "u068"
- },
- {
-  "voice": "kim",
-  "text": "Where's the cat?",
-  "id": "u069"
- },
- {
-  "voice": "kim",
-  "text": "Full sentence, please! It's…",
-  "id": "u070"
+  "text": "Look at the apples!",
+  "id": "u129"
  },
  {
   "voice": "narrator",
+  "text": "Lots of books! It's a bookshop.",
+  "id": "u130"
+ },
+ {
+  "voice": "narrator",
+  "text": "Ding, dong! Can you see the bell?",
+  "id": "u131"
+ },
+ {
+  "voice": "narrator",
+  "text": "Trees and a bench. It's a park.",
+  "id": "u132"
+ },
+ {
+  "voice": "narrator",
+  "text": "Let's play! It's a playground.",
+  "id": "u133"
+ },
+ {
+  "voice": "narrator",
+  "text": "Hello, giraffe!",
+  "id": "u134"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now it's your turn. Tap a place in the town!",
+  "id": "u135"
+ },
+ {
+  "voice": "kim",
+  "text": "I'm your driver! Listen. Where do we go? Tap the right place!",
+  "id": "u136"
+ },
+ {
+  "voice": "narrator",
+  "text": "Let's go to the zoo!",
+  "id": "u137"
+ },
+ {
+  "voice": "narrator",
+  "text": "Let's go to the shop!",
+  "id": "u138"
+ },
+ {
+  "voice": "narrator",
+  "text": "Let's go to the bookshop!",
+  "id": "u139"
+ },
+ {
+  "voice": "narrator",
+  "text": "Let's go to the park!",
+  "id": "u140"
+ },
+ {
+  "voice": "narrator",
+  "text": "Let's go to the playground!",
+  "id": "u141"
+ },
+ {
+  "voice": "narrator",
+  "text": "Let's go to the school!",
+  "id": "u142"
+ },
+ {
+  "voice": "kim",
+  "text": "Now it's your turn to talk! Look at the place and say the word!",
+  "id": "u143"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the place. Say the word!",
+  "id": "u144"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! You said all the places!",
+  "id": "u145"
+ },
+ {
+  "voice": "kim",
+  "text": "What's this place?",
+  "id": "u146"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look! The cat is next to the box.",
+  "id": "u147"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now the cat is in front of the box.",
+  "id": "u148"
+ },
+ {
+  "voice": "narrator",
+  "text": "And now? The cat is behind the box!",
+  "id": "u149"
+ },
+ {
+  "voice": "narrator",
+  "text": "Two boxes! The cat is between the boxes.",
+  "id": "u150"
+ },
+ {
+  "voice": "narrator",
+  "text": "The tree is in front of the school.",
+  "id": "u151"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bus is behind the school.",
+  "id": "u152"
+ },
+ {
+  "voice": "narrator",
+  "text": "The shop is next to the school.",
+  "id": "u153"
+ },
+ {
+  "voice": "narrator",
+  "text": "The shop is between the school and the bookshop.",
+  "id": "u154"
+ },
+ {
+  "voice": "narrator",
+  "text": "Next to, in front of, behind, between. Now tap and listen!",
+  "id": "u155"
+ },
+ {
+  "voice": "narrator",
+  "text": "The car is in front of the shop.",
+  "id": "u156"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bus is in front of the school.",
+  "id": "u157"
+ },
+ {
+  "voice": "narrator",
+  "text": "The tree is behind the shop.",
+  "id": "u158"
+ },
+ {
+  "voice": "narrator",
+  "text": "The ball is next to the playground.",
+  "id": "u159"
+ },
+ {
+  "voice": "narrator",
+  "text": "The school is between the bookshop and the park.",
+  "id": "u160"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is behind the zoo.",
+  "id": "u161"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bike is next to the bookshop.",
+  "id": "u162"
+ },
+ {
+  "voice": "kim",
+  "text": "Where are they? Look and say the full sentence, like this: The bus is behind the school!",
+  "id": "u163"
+ },
+ {
+  "voice": "kim",
+  "text": "Look again! What is it? And where?",
+  "id": "u164"
+ },
+ {
+  "voice": "narrator",
+  "text": "The ball is next to the zoo.",
+  "id": "u165"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the car!",
+  "id": "u166"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The car is…",
+  "id": "u167"
+ },
+ {
+  "voice": "narrator",
+  "text": "The car is behind the school.",
+  "id": "u168"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the flower!",
+  "id": "u169"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The flower is…",
+  "id": "u170"
+ },
+ {
+  "voice": "narrator",
+  "text": "The flower is in front of the park.",
+  "id": "u171"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the bus!",
+  "id": "u172"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The bus is…",
+  "id": "u173"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bus is between the shop and the zoo.",
+  "id": "u174"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is behind the tree.",
+  "id": "u175"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the bike!",
+  "id": "u176"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The bike is…",
+  "id": "u177"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bike is in front of the bookshop.",
+  "id": "u178"
+ },
+ {
+  "voice": "kim",
+  "text": "I want to see the giraffe! Where's the zoo?",
+  "id": "u179"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the zoo?",
+  "id": "u180"
+ },
+ {
+  "voice": "kim",
+  "text": "It's next to the park.",
+  "id": "u181"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the bus? It's in front of the zoo.",
+  "id": "u182"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the shop? It's between the school and the bookshop.",
+  "id": "u183"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the zoo? It's… Now tap and listen!",
+  "id": "u184"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the bus?",
+  "id": "u185"
+ },
+ {
+  "voice": "kim",
+  "text": "It's in front of the zoo.",
+  "id": "u186"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the tree?",
+  "id": "u187"
+ },
+ {
+  "voice": "kim",
+  "text": "It's behind the bookshop.",
+  "id": "u188"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the shop?",
+  "id": "u189"
+ },
+ {
+  "voice": "kim",
+  "text": "It's between the school and the bookshop.",
+  "id": "u190"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen to the question and the answer. Look at the red pin. Tap the right map!",
+  "id": "u191"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the park? It's next to the school.",
+  "id": "u192"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the zoo? It's between the park and the shop.",
+  "id": "u193"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the bookshop? It's next to the playground.",
+  "id": "u194"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the playground? It's between the school and the zoo.",
+  "id": "u195"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the car? It's behind the shop.",
+  "id": "u196"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the flower? It's in front of the zoo.",
+  "id": "u197"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen to my question. Look at the picture and answer: It's…! Go to the zoo!",
+  "id": "u198"
+ },
+ {
+  "voice": "kim",
+  "text": "Where's the school?",
+  "id": "u199"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's between the shop and the playground.",
+  "id": "u200"
+ },
+ {
+  "voice": "kim",
+  "text": "Where's the park?",
+  "id": "u201"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's next to the bookshop.",
+  "id": "u202"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's in front of the school.",
+  "id": "u203"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's behind the shop.",
+  "id": "u204"
+ },
+ {
+  "voice": "kim",
+  "text": "Where's the bus?",
+  "id": "u205"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's next to the park.",
+  "id": "u206"
+ },
+ {
+  "voice": "kim",
+  "text": "Where's the tree?",
+  "id": "u207"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's in front of the playground.",
+  "id": "u208"
+ },
+ {
+  "voice": "kim",
+  "text": "Hooray! All the letters are home!",
+  "id": "u209"
+ },
+ {
+  "voice": "narrator",
+  "text": "behind",
+  "id": "u210"
+ },
+ {
+  "voice": "narrator",
+  "text": "between",
+  "id": "u211"
+ },
+ {
+  "voice": "kim",
+  "text": "Today I'm the postman! Help me read the signs.",
+  "id": "u212"
+ },
+ {
+  "voice": "narrator",
+  "text": "Shop. S and H.",
+  "id": "u213"
+ },
+ {
+  "voice": "narrator",
+  "text": "Book… shop. Bookshop! Two Os in book.",
+  "id": "u214"
+ },
+ {
+  "voice": "narrator",
+  "text": "School. C and H, then two Os.",
+  "id": "u215"
+ },
+ {
+  "voice": "narrator",
+  "text": "Zoo. Two Os again!",
+  "id": "u216"
+ },
+ {
+  "voice": "narrator",
+  "text": "Park. A and R.",
+  "id": "u217"
+ },
+ {
+  "voice": "narrator",
+  "text": "Play… ground. Playground! A, Y… and O, U.",
+  "id": "u218"
+ },
+ {
+  "voice": "narrator",
+  "text": "Behind. E… and I.",
+  "id": "u219"
+ },
+ {
+  "voice": "narrator",
+  "text": "Between. Two Es!",
+  "id": "u220"
+ },
+ {
+  "voice": "kim",
+  "text": "Read the word on the letter. Tap the right picture!",
+  "id": "u221"
+ },
+ {
+  "voice": "narrator",
+  "text": "Read with me. The tree is in front of the school.",
+  "id": "u222"
+ },
+ {
+  "voice": "narrator",
+  "text": "In… front… of. Three words!",
+  "id": "u223"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bike is next to the shop.",
+  "id": "u224"
+ },
+ {
+  "voice": "narrator",
+  "text": "Next… to. Two words!",
+  "id": "u225"
+ },
+ {
+  "voice": "narrator",
+  "text": "Between… and! They always go together.",
+  "id": "u226"
+ },
+ {
+  "voice": "narrator",
+  "text": "Behind. Only one word! The bus is behind the school.",
+  "id": "u227"
+ },
+ {
+  "voice": "narrator",
+  "text": "Don't forget the little words! Now tap and read.",
+  "id": "u228"
+ },
+ {
+  "voice": "narrator",
+  "text": "The lorry is in front of the shop.",
+  "id": "u229"
+ },
+ {
+  "voice": "narrator",
+  "text": "The motorbike is next to the school.",
+  "id": "u230"
+ },
+ {
+  "voice": "narrator",
+  "text": "The park is between the zoo and the school.",
+  "id": "u231"
+ },
+ {
+  "voice": "narrator",
+  "text": "The tree is behind the playground.",
+  "id": "u232"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the map. Read about the town. Tap the word that fits the gap!",
+  "id": "u233"
+ },
+ {
+  "voice": "narrator",
+  "text": "The playground is next to the school. The bike is in front of the school.",
+  "id": "u234"
+ },
+ {
+  "voice": "narrator",
+  "text": "The shop is between the park and the zoo. The cat is behind the zoo.",
+  "id": "u235"
+ },
+ {
+  "voice": "narrator",
+  "text": "The tree is behind the bookshop. The dog is next to the park.",
+  "id": "u236"
+ },
+ {
+  "voice": "kim",
+  "text": "In… front… of. Three words!",
+  "id": "u237"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bus is in front of the zoo.",
+  "id": "u238"
+ },
+ {
+  "voice": "kim",
+  "text": "Next… to. Two words!",
+  "id": "u239"
+ },
+ {
+  "voice": "narrator",
+  "text": "The ball is next to the shop.",
+  "id": "u240"
+ },
+ {
+  "voice": "kim",
+  "text": "Between… and!",
+  "id": "u241"
+ },
+ {
+  "voice": "narrator",
+  "text": "The zoo is between the school and the park.",
+  "id": "u242"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is behind the bookshop.",
+  "id": "u243"
+ },
+ {
+  "voice": "narrator",
+  "text": "The car is next to the playground.",
+  "id": "u244"
+ },
+ {
+  "voice": "narrator",
+  "text": "The shop is between the zoo and the bookshop.",
+  "id": "u245"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the shop next to the park?",
+  "id": "u246"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the ball behind the zoo?",
+  "id": "u247"
+ },
+ {
+  "voice": "kim",
+  "text": "No, it isn't. It's in front of the zoo.",
+  "id": "u248"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the lorry behind the park?",
+  "id": "u249"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the motorbike next to the zoo?",
+  "id": "u250"
+ },
+ {
+  "voice": "kim",
+  "text": "No, it isn't. It's next to the school.",
+  "id": "u251"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the zoo next to the school?",
+  "id": "u252"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the school next to the zoo?",
+  "id": "u253"
+ },
+ {
+  "voice": "narrator",
+  "text": "No, it isn't. It's next to the playground.",
+  "id": "u254"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the tree in front of the shop?",
+  "id": "u255"
+ },
+ {
+  "voice": "narrator",
+  "text": "No, it isn't. It's behind the shop.",
+  "id": "u256"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the park between the shop and the school?",
+  "id": "u257"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the bus behind the bookshop?",
+  "id": "u258"
+ },
+ {
+  "voice": "narrator",
+  "text": "No, it isn't. It's in front of the bookshop.",
+  "id": "u259"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the car behind the zoo?",
+  "id": "u260"
+ },
+ {
+  "voice": "kim",
+  "text": "Hooray! What a great Town Day!",
+  "id": "u261"
+ },
+ {
+  "voice": "kim",
+  "text": "It's Town Day! Walk with me!",
+  "id": "u262"
+ },
+ {
+  "voice": "narrator",
+  "text": "A shop and a bookshop. A motorbike and a car.",
+  "id": "u263"
+ },
+ {
+  "voice": "narrator",
+  "text": "A tree and a school. A park. And a bus in the street.",
+  "id": "u264"
+ },
+ {
+  "voice": "narrator",
+  "text": "A playground, a flower and a zoo. A lorry and a bike.",
+  "id": "u265"
+ },
+ {
+  "voice": "narrator",
+  "text": "Things, buildings and outdoor places. Now you try!",
+  "id": "u266"
+ },
+ {
+  "voice": "kim",
+  "text": "Read the word. A thing? A building? An outdoor place? Tap the right box!",
+  "id": "u267"
+ },
+ {
+  "voice": "narrator",
+  "text": "Things: bus, bike, lorry, flower, motorbike.",
+  "id": "u268"
+ },
+ {
+  "voice": "narrator",
+  "text": "Buildings: shop, bookshop, school.",
+  "id": "u269"
+ },
+ {
+  "voice": "narrator",
+  "text": "Outdoor places: park, playground, zoo, street.",
+  "id": "u270"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the cat? It's in the box.",
+  "id": "u271"
+ },
+ {
+  "voice": "narrator",
+  "text": "On the box.",
+  "id": "u272"
+ },
+ {
+  "voice": "narrator",
+  "text": "Under the box.",
+  "id": "u273"
+ },
+ {
+  "voice": "narrator",
+  "text": "Next to the box.",
+  "id": "u274"
+ },
+ {
+  "voice": "narrator",
+  "text": "In front of the box.",
+  "id": "u275"
+ },
+ {
+  "voice": "narrator",
+  "text": "Behind the box.",
+  "id": "u276"
+ },
+ {
+  "voice": "narrator",
+  "text": "And between the boxes!",
+  "id": "u277"
+ },
+ {
+  "voice": "narrator",
+  "text": "Seven places! Now you try.",
+  "id": "u278"
+ },
+ {
+  "voice": "kim",
+  "text": "Where are they now? Look and say the full sentence, like this: The cat is in the box!",
+  "id": "u279"
+ },
+ {
+  "voice": "narrator",
+  "text": "The ball is in the car.",
+  "id": "u280"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the lorry!",
+  "id": "u281"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The lorry is…",
+  "id": "u282"
+ },
+ {
+  "voice": "narrator",
+  "text": "The lorry is in front of the playground.",
+  "id": "u283"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the motorbike!",
+  "id": "u284"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The motorbike is…",
+  "id": "u285"
+ },
+ {
+  "voice": "narrator",
+  "text": "The motorbike is next to the zoo.",
+  "id": "u286"
+ },
+ {
+  "voice": "narrator",
+  "text": "The flower is between the shop and the school.",
+  "id": "u287"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Read the town news. Tap the word that fits the gap!",
+  "id": "u288"
+ },
+ {
+  "voice": "narrator",
+  "text": "The dog is under the tree. The tree is next to the shop.",
+  "id": "u289"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bookshop is between the park and the zoo. The bike is behind the zoo.",
+  "id": "u290"
+ },
+ {
+  "voice": "narrator",
+  "text": "The ball is under the bike. The bike is in front of the school.",
+  "id": "u291"
+ },
+ {
+  "voice": "kim",
+  "text": "One ball… is!",
+  "id": "u292"
+ },
+ {
+  "voice": "narrator",
+  "text": "The lorry is behind the school.",
+  "id": "u293"
+ },
+ {
+  "voice": "narrator",
+  "text": "The flower is in front of the bookshop.",
+  "id": "u294"
+ },
+ {
+  "voice": "narrator",
+  "text": "The dog is between the shop and the park.",
+  "id": "u295"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the motorbike? It's next to the zoo.",
+  "id": "u296"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is it next to the zoo? Yes, it is.",
+  "id": "u297"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the lorry in front of the school? No, it isn't. It's behind the school.",
+  "id": "u298"
+ },
+ {
+  "voice": "narrator",
+  "text": "Listen to the first word: where or is!",
+  "id": "u299"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen to the question and the answer. Is it right? Tap tick. Is it silly? Tap cross!",
+  "id": "u300"
+ },
+ {
+  "voice": "kim",
   "text": "It's under the lorry.",
-  "id": "u071"
+  "id": "u301"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the school?",
+  "id": "u302"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the bike next to the shop?",
+  "id": "u303"
  },
  {
   "voice": "kim",
-  "text": "Where's the dog?",
-  "id": "u072"
- },
- {
-  "voice": "narrator",
-  "text": "It's in the lorry.",
-  "id": "u073"
+  "text": "It's a bike.",
+  "id": "u304"
  },
  {
   "voice": "kim",
-  "text": "Where's the ball?",
-  "id": "u074"
+  "text": "It's behind the tree.",
+  "id": "u305"
  },
  {
   "voice": "narrator",
-  "text": "It's under the bus.",
-  "id": "u075"
+  "text": "Where's the bookshop?",
+  "id": "u306"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the zoo behind the school?",
+  "id": "u307"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the bus in front of the zoo?",
+  "id": "u308"
  },
  {
   "voice": "kim",
-  "text": "Where's the bird?",
-  "id": "u076"
+  "text": "It's a zoo.",
+  "id": "u309"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen to the first word: where or is! Look at the picture and answer. Let's walk home!",
+  "id": "u310"
  },
  {
   "voice": "narrator",
-  "text": "It's on the motorbike.",
-  "id": "u077"
+  "text": "It's behind the bookshop.",
+  "id": "u311"
  },
  {
   "voice": "narrator",
-  "text": "It's under the tree.",
-  "id": "u078"
+  "text": "It's between the park and the zoo.",
+  "id": "u312"
  },
  {
   "voice": "narrator",
-  "text": "It's in the car.",
-  "id": "u079"
+  "text": "It's in front of the shop.",
+  "id": "u313"
+ },
+ {
+  "voice": "kim",
+  "text": "Is the lorry in front of the park?",
+  "id": "u314"
+ },
+ {
+  "voice": "kim",
+  "text": "Is the playground next to the zoo?",
+  "id": "u315"
+ },
+ {
+  "voice": "kim",
+  "text": "Is the ball under the flower?",
+  "id": "u316"
  }
 ]

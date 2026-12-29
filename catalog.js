@@ -252,10 +252,10 @@
         cover: "assets/k1/img/scene-street.webp", bg: "assets/k1/img/bg-k1.webp",
         lessons: [
           { id: "K1", title: "In my street", skills: ["L", "S"], file: "lessons/k1.js", ready: true, cover: "assets/k1/img/scene-street.webp", bg: "assets/k1/img/bg-k1.webp" },
-          { id: "K2", title: "Read and write: my street", skills: ["R", "W"], file: "lessons/k2.js", ready: false },
-          { id: "K3", title: "In my town", skills: ["L", "S"], file: "lessons/k3.js", ready: false },
-          { id: "K4", title: "Read and write: my town", skills: ["R", "W"], file: "lessons/k4.js", ready: false },
-          { id: "K5", title: "Around my town", skills: ["L", "S", "R", "W"], file: "lessons/k5.js", review: true, ready: false }
+          { id: "K2", title: "Read and write: my street", skills: ["R", "W"], file: "lessons/k2.js", ready: true, cover: "assets/k2/img/cat-under-bus.webp", bg: "assets/k2/img/bg-k2.webp" },
+          { id: "K3", title: "In my town", skills: ["L", "S"], file: "lessons/k3.js", ready: true, cover: "assets/k3/img/scene-town.webp", bg: "assets/k3/img/bg-k3.webp" },
+          { id: "K4", title: "Read and write: my town", skills: ["R", "W"], file: "lessons/k4.js", ready: true, cover: "assets/k4/img/tree-behind-playground.webp", bg: "assets/k4/img/bg-k4.webp" },
+          { id: "K5", title: "Around my town", skills: ["L", "S", "R", "W"], file: "lessons/k5.js", review: true, ready: true, cover: "assets/k5/img/scene-town.webp", bg: "assets/k5/img/bg-k5.webp" }
         ]
       }
     ]
