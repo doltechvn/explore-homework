@@ -195,7 +195,7 @@
           { type: "answer", id: "f-p2", skill: "S", title: "Garage doors", style: "garage",
             intro: "Hide and seek! Tap the door. Listen to my question and answer: It's…!",
             doneLine: "Well done! You can ask and answer!",
-            foodLine: "Where is it? Look again!",
+            foodLine: "Where is it? Look again!", doorLine: "Tap the door!",
             items: [door("cat", "under-lorry"), door("dog", "in-lorry"), door("ball", "under-bus"), door("bird", "on-motorbike"), door("dog", "under-tree"), door("cat", "in-car")] },
 
           { type: "done", id: "f-done", title: "Let's Talk done!", scores: [["f-p1", "👂 Right or silly?"], ["f-p2", "🚪 Garage doors"]] }
