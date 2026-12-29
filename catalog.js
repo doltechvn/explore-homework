@@ -15,6 +15,7 @@
   const cart = (id, name) => ({ id, img: "assets/unit-i/cart-" + id + ".webp", name });
   const pet = (id, name) => ({ id, img: "assets/unit-f/pet-" + id + ".webp", name });
   const act = (id, name) => ({ id, img: "assets/unit-j/act-" + id + ".webp", name });
+  const bld = (id, name) => ({ id, img: "assets/unit-k/bld-" + id + ".webp", name });
   const costume = (id, name) => ({ id, img: "assets/unit-h/costume-" + id + ".webp", name });
   const toy = (id, name) => ({ id, img: "assets/unit-e/toy-" + id + ".webp", name });
   const shelfToy = (id, name) => ({ id, img: "assets/unit-b/toy-" + id + ".webp", name });   /* Unit B: toys for My Toy Shelf (not unit words, not vehicles) */
@@ -247,15 +248,27 @@
         ]
       },
       {
-        /* Unit K — My street & my town (map approved 29/12/2026). Rewards "My Little Town", logo and backgrounds: not drawn yet, so no street / logo here. */
+        /* Unit K — My street & my town (map approved 29/12/2026). Rewards = "My Little Town": 5 plots, 1 of 4 buildings per lesson. */
         id: "K", title: "My street & my town", nick: "Little Town", badge: "🏘️", ready: true,
-        cover: "assets/k1/img/scene-street.webp", bg: "assets/k1/img/bg-k1.webp",
+        cover: "assets/k1/img/scene-street.webp", bg: "assets/unit-k/bg-unit.webp",
+        logo: { img: "assets/unit-k/logo.webp", text: "LITTLE TOWN" },
+        street: { img: "assets/unit-k/street.webp", title: "My Little Town",
+          spots: [[12.8, 84], [31.4, 84], [50, 84], [68.7, 84], [87.2, 84]], cart: { w: 15, base: 2 } },
+        rewardPrompt: "Pick a building for your town!",
+        rewardButton: "BUILD IT",
+        rewardGoal: "Fill all 5 plots to get the *Little Town logo*!",
+        logoSay: "Hooray! What a great Town Day!",
         lessons: [
-          { id: "K1", title: "In my street", skills: ["L", "S"], file: "lessons/k1.js", ready: true, cover: "assets/k1/img/scene-street.webp", bg: "assets/k1/img/bg-k1.webp" },
-          { id: "K2", title: "Read and write: my street", skills: ["R", "W"], file: "lessons/k2.js", ready: true, cover: "assets/k2/img/cat-under-bus.webp", bg: "assets/k2/img/bg-k2.webp" },
-          { id: "K3", title: "In my town", skills: ["L", "S"], file: "lessons/k3.js", ready: true, cover: "assets/k3/img/scene-town.webp", bg: "assets/k3/img/bg-k3.webp" },
-          { id: "K4", title: "Read and write: my town", skills: ["R", "W"], file: "lessons/k4.js", ready: true, cover: "assets/k4/img/tree-behind-playground.webp", bg: "assets/k4/img/bg-k4.webp" },
-          { id: "K5", title: "Around my town", skills: ["L", "S", "R", "W"], file: "lessons/k5.js", review: true, ready: true, cover: "assets/k5/img/scene-town.webp", bg: "assets/k5/img/bg-k5.webp" }
+          { id: "K1", title: "In my street", skills: ["L", "S"], file: "lessons/k1.js", ready: true, cover: "assets/k1/img/scene-street.webp", bg: "assets/unit-k/bg-k1.webp",
+            rewards: [bld("treehouse", "Treehouse"), bld("igloo", "Igloo"), bld("mushroom", "Mushroom house"), bld("teapot", "Teapot house")] },
+          { id: "K2", title: "Read and write: my street", skills: ["R", "W"], file: "lessons/k2.js", ready: true, cover: "assets/k2/img/cat-under-bus.webp", bg: "assets/unit-k/bg-k2.webp",
+            rewards: [bld("lighthouse", "Lighthouse"), bld("clocktower", "Clock tower"), bld("bridge", "Bridge"), bld("fountain", "Fountain")] },
+          { id: "K3", title: "In my town", skills: ["L", "S"], file: "lessons/k3.js", ready: true, cover: "assets/k3/img/scene-town.webp", bg: "assets/unit-k/bg-k3.webp",
+            rewards: [bld("circus", "Circus tent"), bld("cinema", "Cinema"), bld("aquarium", "Aquarium"), bld("pool", "Swimming pool")] },
+          { id: "K4", title: "Read and write: my town", skills: ["R", "W"], file: "lessons/k4.js", ready: true, cover: "assets/k4/img/tree-behind-playground.webp", bg: "assets/unit-k/bg-k4.webp",
+            rewards: [bld("ferriswheel", "Ferris wheel"), bld("merrygoround", "Merry-go-round"), bld("rollercoaster", "Roller coaster"), bld("bouncy", "Bouncy castle")] },
+          { id: "K5", title: "Around my town", skills: ["L", "S", "R", "W"], file: "lessons/k5.js", review: true, ready: true, cover: "assets/k5/img/scene-town.webp", bg: "assets/unit-k/bg-k5.webp",
+            rewards: [bld("space", "Space centre"), bld("stadium", "Football stadium"), bld("icepalace", "Ice palace"), bld("gingerbread", "Gingerbread house")] }
         ]
       }
     ]

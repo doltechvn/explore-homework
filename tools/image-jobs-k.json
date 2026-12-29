@@ -1,0 +1,344 @@
+{
+ "unit": "K",
+ "note": "Unit K: unit background, the town map (My Little Town), logo, 20 buildings. bg-k1 … bg-k5 come from class pictures.",
+ "style": {
+  "obj": "Style: soft children's-book watercolour with fine brown ink outlines, gentle paper texture and warm soft light — the painting style of the reference pictures. ONE subject only, centred, the whole subject visible with a clear white margin on every side, filling about 80% of the picture height, on a pure flat white background (#FFFFFF). No ground shadow, no floor, no grass, no scenery. No people, no human faces, no hands. The building stands on its own flat base line. It must never be plain white: pale parts are light blue or cream with clear brown outlines. No text, letters, numbers, logos or watermark anywhere.",
+  "costume": "",
+  "bg": "Style: soft children's-book watercolour with fine brown ink outlines, warm morning light and gentle paper texture — the same painting style as the reference pictures. A wide 16:9 scene at eye level, calm and tidy with soft details; keep the middle of the picture fairly open and uncluttered (buttons will sit on top of it). Absolutely NO people, NO children, NO animals, NO faces. NO text, letters, numbers or logos anywhere: every sign, banner, label and book cover is blank."
+ },
+ "check": {
+  "obj": [
+   "There is no person, human face or hand anywhere.",
+   "There is no text, letter, number or logo anywhere.",
+   "It is a soft watercolour illustration with ink outlines, like a children's book.",
+   "The background is plain flat white with no ground, grass or scenery, and nothing touches the edges of the picture (the whole subject is inside the frame with a margin)."
+  ],
+  "bg": [
+   "There is no person, child, animal or face anywhere (look carefully at the edges, windows, photos and the background).",
+   "There is no readable text, letter, number or logo anywhere (blank signs are fine).",
+   "It is a soft watercolour illustration with ink outlines, like a children's book.",
+   "The middle of the picture is fairly open, not crowded."
+  ]
+ },
+ "items": [
+  {
+   "id": "bg-unit",
+   "kind": "bg",
+   "aspect": "16:9",
+   "size": "2K",
+   "refs": [
+    "town",
+    "street"
+   ],
+   "prompt": "A friendly little town on a sunny morning, seen from a green hill in front of it: a light, winding footpath leads from the bottom of the picture down to rows of small pastel houses with red, blue and green roofs, round trees between them, soft green hills behind and a big light sky. The houses stay in the middle distance, small and calm.",
+   "shows": "a small pastel town seen from a green hill with a winding path, no people"
+  },
+  {
+   "id": "street",
+   "kind": "bg",
+   "aspect": "21:9",
+   "size": "2K",
+   "refs": [
+    "st-layout",
+    "town"
+   ],
+   "prompt": "A very wide, straight-on view of an empty green field at the edge of a small town, in the colours of the second reference: light sky with a few clouds, soft hills and a low line of tiny pastel houses far away at the back. A flat light-green lawn covers the lower part of the picture. On the lawn, FIVE empty low round building plots (flat sandy circles with a thin stone edge), in ONE straight row, evenly spaced across the whole width, all the same size, with nothing on them. A thin footpath runs along the very bottom. Layout exactly like the first reference: the five plots are in the same places and the same size as its five round platforms.",
+   "shows": "a wide green field with five empty round plots in one row, no people and no buildings near the plots",
+   "extraCheck": [
+    "There are exactly five round plots in one row, evenly spaced, and they are empty."
+   ]
+  },
+  {
+   "id": "logo",
+   "kind": "obj",
+   "aspect": "1:1",
+   "size": "1K",
+   "refs": [
+    "logo-f",
+    "town"
+   ],
+   "prompt": "A round badge emblem with exactly the same layout as the first reference: a thick golden-orange (#F0A030) outer ring instead of green, a cream inner circle, and a BLANK wide cream ribbon banner in exactly the same place, size and height as in the first reference (its middle is at 72% of the picture height, with cream circle and orange ring still showing below it; the ribbon is empty — no words). In the upper half, above the ribbon and not touching it: three small houses side by side, one pink, one yellow and one blue, with one round green tree and a small sun above them.",
+   "shows": "a round orange badge with three little houses, a tree and a sun, and an empty ribbon"
+  },
+  {
+   "id": "bld-treehouse",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a small wooden treehouse with a red roof, built in the branches of one thick green tree, a rope ladder hanging down. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a small wooden treehouse with a red roof, built in the branches of one thick green tree, a rope ladder hanging down",
+   "extraCheck": [
+    "It is clearly recognisable as: Treehouse.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-igloo",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a round igloo made of light-blue ice blocks with a dark-blue arched door and a small orange lantern beside the door. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a round igloo made of light-blue ice blocks with a dark-blue arched door and a small orange lantern beside the door",
+   "extraCheck": [
+    "It is clearly recognisable as: Igloo.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-mushroom",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a mushroom house: a fat cream stem with a round wooden door and two small windows, and a big red cap with cream spots. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a mushroom house: a fat cream stem with a round wooden door and two small windows, and a big red cap with cream spots",
+   "extraCheck": [
+    "It is clearly recognisable as: Mushroom house.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-teapot",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a house shaped like a big turquoise teapot with a spout and a handle, a yellow door, two round windows and a lid as the roof. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a house shaped like a big turquoise teapot with a spout and a handle, a yellow door, two round windows and a lid as the roof",
+   "extraCheck": [
+    "It is clearly recognisable as: Teapot house.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-lighthouse",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a tall lighthouse with red and cream stripes, a glass lamp room glowing yellow at the top and a small blue door. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a tall lighthouse with red and cream stripes, a glass lamp room glowing yellow at the top and a small blue door",
+   "extraCheck": [
+    "It is clearly recognisable as: Lighthouse.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-clocktower",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a tall brick clock tower with a pointed green roof; the round clock face has two hands and simple short tick marks only, NO numbers. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a tall brick clock tower with a pointed green roof; the round clock face has two hands and simple short tick marks only, NO numbers",
+   "extraCheck": [
+    "It is clearly recognisable as: Clock tower.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-bridge",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a curved stone bridge with one arch, wooden railings and two street lamps, a little blue water under the arch. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a curved stone bridge with one arch, wooden railings and two street lamps, a little blue water under the arch",
+   "extraCheck": [
+    "It is clearly recognisable as: Bridge.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-fountain",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a three-tier stone fountain in a round pool, light-blue water falling from tier to tier. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a three-tier stone fountain in a round pool, light-blue water falling from tier to tier",
+   "extraCheck": [
+    "It is clearly recognisable as: Fountain.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-circus",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a big round circus tent with red and yellow stripes, an open entrance and a small blue flag on top. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a big round circus tent with red and yellow stripes, an open entrance and a small blue flag on top",
+   "extraCheck": [
+    "It is clearly recognisable as: Circus tent.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-cinema",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a small cinema building with a big blank cream sign board with round light bulbs around it, red double doors and a large film reel on the roof. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a small cinema building with a big blank cream sign board with round light bulbs around it, red double doors and a large film reel on the roof",
+   "extraCheck": [
+    "It is clearly recognisable as: Cinema.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-aquarium",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a blue aquarium building with a wave-shaped roof and one very large round window showing blue water, green water plants and pink coral, with no fish. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a blue aquarium building with a wave-shaped roof and one very large round window showing blue water, green water plants and pink coral, with no fish",
+   "extraCheck": [
+    "It is clearly recognisable as: Aquarium.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-pool",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a small rectangular swimming pool full of blue water seen from the front and slightly above, with a tiled cream edge, a green water slide and a yellow swim ring floating on it. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a small rectangular swimming pool full of blue water seen from the front and slightly above, with a tiled cream edge, a green water slide and a yellow swim ring floating on it",
+   "extraCheck": [
+    "It is clearly recognisable as: Swimming pool.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-ferriswheel",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a big Ferris wheel with eight empty cabins in red, yellow, blue and green on a strong stand. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a big Ferris wheel with eight empty cabins in red, yellow, blue and green on a strong stand",
+   "extraCheck": [
+    "It is clearly recognisable as: Ferris wheel.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-merrygoround",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a merry-go-round with a striped pink and cream roof and three painted wooden horses on golden poles. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a merry-go-round with a striped pink and cream roof and three painted wooden horses on golden poles",
+   "extraCheck": [
+    "It is clearly recognisable as: Merry-go-round.",
+    "Every sign is blank and there are no people or animals (painted wooden horses are fine)."
+   ]
+  },
+  {
+   "id": "bld-rollercoaster",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a small roller coaster: an orange track with one loop on white-blue posts, and one short empty red train on the track. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a small roller coaster: an orange track with one loop on white-blue posts, and one short empty red train on the track",
+   "extraCheck": [
+    "It is clearly recognisable as: Roller coaster.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-bouncy",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a colourful blow-up bouncy castle in red, yellow and blue with four round soft towers and an open front. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a colourful blow-up bouncy castle in red, yellow and blue with four round soft towers and an open front",
+   "extraCheck": [
+    "It is clearly recognisable as: Bouncy castle.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-space",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a small round space centre building with a silver-blue dome and a big satellite dish, and one red and cream rocket standing beside it. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a small round space centre building with a silver-blue dome and a big satellite dish, and one red and cream rocket standing beside it",
+   "extraCheck": [
+    "It is clearly recognisable as: Space centre.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-stadium",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a small round football stadium seen from the front and slightly above: empty blue stands around a green pitch with two goals, and four tall floodlights. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a small round football stadium seen from the front and slightly above: empty blue stands around a green pitch with two goals, and four tall floodlights",
+   "extraCheck": [
+    "It is clearly recognisable as: Football stadium.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-icepalace",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: an ice palace of light-blue and turquoise crystal with three pointed towers and a purple-blue door. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "an ice palace of light-blue and turquoise crystal with three pointed towers and a purple-blue door",
+   "extraCheck": [
+    "It is clearly recognisable as: Ice palace.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  },
+  {
+   "id": "bld-gingerbread",
+   "kind": "obj",
+   "refs": [
+    "b-shop",
+    "b-school"
+   ],
+   "prompt": "One small storybook town building or attraction: a brown gingerbread house with thick cream icing on the roof edges, colourful round sweets on the walls and two red-and-cream candy canes beside the door. Friendly toy-town proportions, seen straight from the front or very slightly from the side, the same drawing style, line thickness and soft colours as the reference buildings. The whole of it from the bottom to the top is visible.",
+   "shows": "a brown gingerbread house with thick cream icing on the roof edges, colourful round sweets on the walls and two red-and-cream candy canes beside the door",
+   "extraCheck": [
+    "It is clearly recognisable as: Gingerbread house.",
+    "Every sign is blank and there are no people or animals."
+   ]
+  }
+ ]
+}
