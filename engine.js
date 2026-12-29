@@ -2423,15 +2423,15 @@
   }
   function route() {
     const hsh = (location.hash || "").slice(1).toLowerCase();
-    const m = hsh.match(/^([a-j]\d)(?:--(.+))?$/);
+    const m = hsh.match(/^([a-o]\d)(?:--(.+))?$/);
     if (m) return openLesson(m[1].toUpperCase(), m[2]);
-    const u = hsh.match(/^unit-([a-j])$/);
+    const u = hsh.match(/^unit-([a-o])$/);
     if (u) return showUnit(u[1].toUpperCase());
     if (hsh === "voices") return showVoices();
     if (hsh === "passport") return showPassport();
-    const pp = hsh.match(/^passport-([a-j])$/);
+    const pp = hsh.match(/^passport-([a-o])$/);
     if (pp) return showUnitPage(pp[1].toUpperCase(), { back: showPassport });
-    const rt = hsh.match(/^reward-test(?:-([a-j]))?$/);
+    const rt = hsh.match(/^reward-test(?:-([a-o]))?$/);
     if (rt) return demoProgress("almost", rt[1] && rt[1].toUpperCase()).then(showPassport);
     showUnits();
   }
@@ -2470,7 +2470,7 @@
   /* splash background: the unit's `bg` (people-free theme art) of the opened lesson / unit, else the catalog's */
   (function splashBg() {
     const hsh = (location.hash || "").slice(1).toUpperCase();
-    const meta = lessonMeta((hsh.match(/^([A-J]\d)/) || [])[1]);
+    const meta = lessonMeta((hsh.match(/^([A-O]\d)/) || [])[1]);
     const unit = meta ? meta.unit : CAT.units.find((u) => hsh === "UNIT-" + u.id);
     const src = (meta && meta.unit.bg) || (unit && unit.bg) || (CAT.splash && CAT.splash.bg) || BG_FALLBACK;
     const el = $("#startBg"); if (el) el.style.backgroundImage = `url("${ver(src)}")`;
