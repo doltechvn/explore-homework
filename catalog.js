@@ -270,6 +270,19 @@
           { id: "K5", title: "Around my town", skills: ["L", "S", "R", "W"], file: "lessons/k5.js", review: true, ready: true, cover: "assets/k5/img/scene-town.webp", bg: "assets/unit-k/bg-k5.webp",
             rewards: [bld("space", "Space centre"), bld("stadium", "Football stadium"), bld("icepalace", "Ice palace"), bld("gingerbread", "Gingerbread house")] }
         ]
+      },
+      {
+        /* Unit M — My Day (map approved 30/12/2026). M2–M5, rewards (My Kite Sky), logo and backgrounds come later. */
+        id: "M", title: "My Day", nick: "My Day", badge: "🪁", ready: true,
+        kim: "assets/unit-m/kim/",   /* Kim as in the class pictures of this unit (red T-shirt, hairband) */
+        cover: "assets/m1/img/get-up-morning.webp", bg: "assets/m1/img/scene-day.webp",
+        lessons: [
+          { id: "M1", title: "My Day", skills: ["L", "S"], file: "lessons/m1.js", ready: true, cover: "assets/m1/img/get-up-morning.webp", bg: "assets/m1/img/scene-day.webp" },
+          { id: "M2", title: "Read and write: Kim and Hugo's day", skills: ["R", "W"], file: "lessons/m2.js", ready: false },
+          { id: "M3", title: "Sports in the park", skills: ["L", "S"], file: "lessons/m3.js", ready: false },
+          { id: "M4", title: "Read and write: who plays what?", skills: ["R", "W"], file: "lessons/m4.js", ready: false },
+          { id: "M5", title: "Kim and Hugo's Monday", skills: ["L", "S", "R", "W"], file: "lessons/m5.js", review: true, ready: false }
+        ]
       }
     ]
   };

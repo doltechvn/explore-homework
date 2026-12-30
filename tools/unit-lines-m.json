@@ -1,0 +1,427 @@
+[
+ {
+  "voice": "kim",
+  "text": "Hooray! What a great day!",
+  "id": "u001"
+ },
+ {
+  "voice": "narrator",
+  "text": "get up",
+  "id": "u002"
+ },
+ {
+  "voice": "narrator",
+  "text": "have breakfast",
+  "id": "u003"
+ },
+ {
+  "voice": "narrator",
+  "text": "go to school",
+  "id": "u004"
+ },
+ {
+  "voice": "narrator",
+  "text": "have lunch",
+  "id": "u005"
+ },
+ {
+  "voice": "narrator",
+  "text": "go home",
+  "id": "u006"
+ },
+ {
+  "voice": "narrator",
+  "text": "have dinner",
+  "id": "u007"
+ },
+ {
+  "voice": "narrator",
+  "text": "have a bath",
+  "id": "u008"
+ },
+ {
+  "voice": "narrator",
+  "text": "go to bed",
+  "id": "u009"
+ },
+ {
+  "voice": "kim",
+  "text": "Good morning! I'm Kim. This is my day!",
+  "id": "u010"
+ },
+ {
+  "voice": "narrator",
+  "text": "Good morning, Kim! Get up!",
+  "id": "u011"
+ },
+ {
+  "voice": "narrator",
+  "text": "Yummy! Have breakfast!",
+  "id": "u012"
+ },
+ {
+  "voice": "narrator",
+  "text": "Let's go! Go to school!",
+  "id": "u013"
+ },
+ {
+  "voice": "narrator",
+  "text": "Rice and an apple. Have lunch!",
+  "id": "u014"
+ },
+ {
+  "voice": "narrator",
+  "text": "Bye-bye, school! Go home!",
+  "id": "u015"
+ },
+ {
+  "voice": "narrator",
+  "text": "Mum, Dad and Kim. Have dinner!",
+  "id": "u016"
+ },
+ {
+  "voice": "narrator",
+  "text": "Splash, splash! Have a bath!",
+  "id": "u017"
+ },
+ {
+  "voice": "narrator",
+  "text": "Good night, Kim! Go to bed!",
+  "id": "u018"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now it's your turn. Tap a place in the picture!",
+  "id": "u019"
+ },
+ {
+  "voice": "kim",
+  "text": "Let's play! Listen. Then pop the right picture!",
+  "id": "u020"
+ },
+ {
+  "voice": "kim",
+  "text": "Now it's your turn to talk! Look at the photo and say it, like this: get up!",
+  "id": "u021"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the photo. Say it!",
+  "id": "u022"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! You said Kim's day!",
+  "id": "u023"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the sky! It's morning.",
+  "id": "u024"
+ },
+ {
+  "voice": "kim",
+  "text": "I get up in the morning.",
+  "id": "u025"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now it's afternoon.",
+  "id": "u026"
+ },
+ {
+  "voice": "kim",
+  "text": "I go home in the afternoon.",
+  "id": "u027"
+ },
+ {
+  "voice": "narrator",
+  "text": "The sun goes down. It's evening.",
+  "id": "u028"
+ },
+ {
+  "voice": "kim",
+  "text": "I have dinner in the evening.",
+  "id": "u029"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the moon! It's night.",
+  "id": "u030"
+ },
+ {
+  "voice": "kim",
+  "text": "I go to bed at night.",
+  "id": "u031"
+ },
+ {
+  "voice": "narrator",
+  "text": "In the morning, in the afternoon, in the evening. But be careful: at night! Now tap and listen!",
+  "id": "u032"
+ },
+ {
+  "voice": "kim",
+  "text": "I have breakfast in the morning.",
+  "id": "u033"
+ },
+ {
+  "voice": "kim",
+  "text": "I have a bath in the evening.",
+  "id": "u034"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen. Look at the picture and look at the sky. Tap the right picture!",
+  "id": "u035"
+ },
+ {
+  "voice": "narrator",
+  "text": "I get up in the morning.",
+  "id": "u036"
+ },
+ {
+  "voice": "narrator",
+  "text": "I go to school in the morning.",
+  "id": "u037"
+ },
+ {
+  "voice": "narrator",
+  "text": "I go home in the afternoon.",
+  "id": "u038"
+ },
+ {
+  "voice": "narrator",
+  "text": "I have dinner in the evening.",
+  "id": "u039"
+ },
+ {
+  "voice": "narrator",
+  "text": "I have a bath in the evening.",
+  "id": "u040"
+ },
+ {
+  "voice": "narrator",
+  "text": "I go to bed at night.",
+  "id": "u041"
+ },
+ {
+  "voice": "kim",
+  "text": "Now you are Kim! Look at the picture and the sky. Say the full sentence, like this: I get up in the morning!",
+  "id": "u042"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! That's a great day!",
+  "id": "u043"
+ },
+ {
+  "voice": "kim",
+  "text": "Tell me about your day!",
+  "id": "u044"
+ },
+ {
+  "voice": "narrator",
+  "text": "I have breakfast in the morning.",
+  "id": "u045"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: I have!",
+  "id": "u046"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! I have…",
+  "id": "u047"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: have breakfast!",
+  "id": "u048"
+ },
+ {
+  "voice": "kim",
+  "text": "Good! Morning, afternoon, evening or night? Say it too!",
+  "id": "u049"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the sky. When is it?",
+  "id": "u050"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: I go!",
+  "id": "u051"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! I go…",
+  "id": "u052"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: go to school!",
+  "id": "u053"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: go home!",
+  "id": "u054"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: have dinner!",
+  "id": "u055"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: have a bath!",
+  "id": "u056"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: go to bed!",
+  "id": "u057"
+ },
+ {
+  "voice": "narrator",
+  "text": "Hugo has some questions for Kim. Listen!",
+  "id": "u058"
+ },
+ {
+  "voice": "narrator",
+  "text": "What do you do in the morning?",
+  "id": "u059"
+ },
+ {
+  "voice": "kim",
+  "text": "I get up.",
+  "id": "u060"
+ },
+ {
+  "voice": "narrator",
+  "text": "What do you do in the evening?",
+  "id": "u061"
+ },
+ {
+  "voice": "kim",
+  "text": "I have dinner.",
+  "id": "u062"
+ },
+ {
+  "voice": "narrator",
+  "text": "What do you do at night?",
+  "id": "u063"
+ },
+ {
+  "voice": "kim",
+  "text": "I go to bed.",
+  "id": "u064"
+ },
+ {
+  "voice": "narrator",
+  "text": "What do you do? I… Now tap and listen!",
+  "id": "u065"
+ },
+ {
+  "voice": "kim",
+  "text": "I have breakfast.",
+  "id": "u066"
+ },
+ {
+  "voice": "narrator",
+  "text": "What do you do in the afternoon?",
+  "id": "u067"
+ },
+ {
+  "voice": "kim",
+  "text": "I go home.",
+  "id": "u068"
+ },
+ {
+  "voice": "kim",
+  "text": "I have a bath.",
+  "id": "u069"
+ },
+ {
+  "voice": "kim",
+  "text": "I'm very sleepy! Look at the picture. Listen to the question and my answer. Am I right? Tap tick. Am I silly? Tap cross!",
+  "id": "u070"
+ },
+ {
+  "voice": "kim",
+  "text": "Tap the window and look! Then listen to my question and answer: I…!",
+  "id": "u071"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! You can talk about your day!",
+  "id": "u072"
+ },
+ {
+  "voice": "kim",
+  "text": "Tap the window!",
+  "id": "u073"
+ },
+ {
+  "voice": "kim",
+  "text": "What do you do in the morning?",
+  "id": "u074"
+ },
+ {
+  "voice": "narrator",
+  "text": "I get up.",
+  "id": "u075"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: I get up!",
+  "id": "u076"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! I get up…",
+  "id": "u077"
+ },
+ {
+  "voice": "narrator",
+  "text": "I go to school.",
+  "id": "u078"
+ },
+ {
+  "voice": "kim",
+  "text": "What do you do in the afternoon?",
+  "id": "u079"
+ },
+ {
+  "voice": "narrator",
+  "text": "I go home.",
+  "id": "u080"
+ },
+ {
+  "voice": "kim",
+  "text": "What do you do in the evening?",
+  "id": "u081"
+ },
+ {
+  "voice": "narrator",
+  "text": "I have dinner.",
+  "id": "u082"
+ },
+ {
+  "voice": "narrator",
+  "text": "I have a bath.",
+  "id": "u083"
+ },
+ {
+  "voice": "kim",
+  "text": "What do you do at night?",
+  "id": "u084"
+ },
+ {
+  "voice": "narrator",
+  "text": "I go to bed.",
+  "id": "u085"
+ }
+]
