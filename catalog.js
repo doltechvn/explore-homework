@@ -270,6 +270,14 @@
           { id: "K5", title: "Around my town", skills: ["L", "S", "R", "W"], file: "lessons/k5.js", review: true, ready: true, cover: "assets/k5/img/scene-town.webp", bg: "assets/unit-k/bg-k5.webp",
             rewards: [bld("space", "Space centre"), bld("stadium", "Football stadium"), bld("icepalace", "Ice palace"), bld("gingerbread", "Gingerbread house")] }
         ]
+      },
+      {
+        /* Unit L — My home (map approved 30/12/2026). Rewards "My Secret Clubhouse" (street / logo / 20 things) come later: a unit without them shows none. */
+        id: "L", title: "My home", nick: "Clubhouse", badge: "🏠", ready: true,
+        cover: "assets/l1/img/scene-house.webp", bg: "assets/unit-l/bg-unit.webp",
+        lessons: [
+          { id: "L1", title: "Rooms in my home", skills: ["L", "S"], file: "lessons/l1.js", ready: true, cover: "assets/l1/img/scene-house.webp", bg: "assets/unit-l/bg-l1.webp" }
+        ]
       }
     ]
   };
