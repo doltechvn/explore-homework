@@ -276,7 +276,11 @@
         id: "L", title: "My home", nick: "Clubhouse", badge: "🏠", ready: true,
         cover: "assets/l1/img/scene-house.webp", bg: "assets/unit-l/bg-unit.webp",
         lessons: [
-          { id: "L1", title: "Rooms in my home", skills: ["L", "S"], file: "lessons/l1.js", ready: true, cover: "assets/l1/img/scene-house.webp", bg: "assets/unit-l/bg-l1.webp" }
+          { id: "L1", title: "Rooms in my home", skills: ["L", "S"], file: "lessons/l1.js", ready: true, cover: "assets/l1/img/scene-house.webp", bg: "assets/unit-l/bg-l1.webp" },
+          { id: "L2", title: "Room signs", skills: ["R", "W"], file: "lessons/l2.js", ready: true, cover: "assets/l1/img/house-down.webp", bg: "assets/unit-l/bg-l2.webp" },
+          { id: "L3", title: "Things in my home", skills: ["L", "S"], file: "lessons/l3.js", ready: true, cover: "assets/l3/img/scene-lorry.webp", bg: "assets/unit-l/bg-l3.webp" },
+          { id: "L4", title: "The new living room", skills: ["R", "W"], file: "lessons/l4.js", ready: true, cover: "assets/l4/img/home-new.webp", bg: "assets/unit-l/bg-l4.webp" },
+          { id: "L5", title: "New home party", skills: ["L", "S", "R", "W"], file: "lessons/l5.js", review: true, ready: true, cover: "assets/l5/img/lr-both.webp", bg: "assets/unit-l/bg-l5.webp" }
         ]
       }
     ]

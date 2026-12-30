@@ -1,417 +1,1057 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! Welcome to the new house!",
-  "id": "u001"
- },
- {
-  "voice": "narrator",
-  "text": "kitchen",
-  "id": "u002"
- },
- {
-  "voice": "narrator",
-  "text": "bathroom",
-  "id": "u003"
- },
- {
-  "voice": "narrator",
-  "text": "bedroom",
-  "id": "u004"
- },
- {
-  "voice": "narrator",
-  "text": "living room",
-  "id": "u005"
- },
- {
-  "voice": "narrator",
-  "text": "dining room",
-  "id": "u006"
- },
- {
-  "voice": "narrator",
-  "text": "garden",
-  "id": "u007"
- },
- {
-  "voice": "narrator",
-  "text": "house",
-  "id": "u008"
+  "text": "Hooray! Every room has a sign!",
+  "id": "u084"
  },
  {
   "voice": "kim",
-  "text": "Hello! It's moving day. Look at all the boxes!",
-  "id": "u009"
+  "text": "The new house needs signs. Let's read!",
+  "id": "u085"
  },
  {
   "voice": "narrator",
-  "text": "It's a big, new house.",
-  "id": "u010"
+  "text": "Bed… room. Bath… room. One word!",
+  "id": "u086"
  },
  {
   "voice": "narrator",
-  "text": "One box for the kitchen!",
-  "id": "u011"
+  "text": "Living… room. Dining… room. Two words!",
+  "id": "u087"
  },
  {
   "voice": "narrator",
-  "text": "One box for the dining room!",
-  "id": "u012"
+  "text": "Kitchen. T, C and H.",
+  "id": "u088"
  },
  {
   "voice": "narrator",
-  "text": "And one for the living room!",
-  "id": "u013"
+  "text": "Garden. A and R.",
+  "id": "u089"
  },
  {
   "voice": "narrator",
-  "text": "Bed… room. Bedroom!",
-  "id": "u014"
- },
- {
-  "voice": "narrator",
-  "text": "Bath… room. Bathroom!",
-  "id": "u015"
- },
- {
-  "voice": "narrator",
-  "text": "A big tree and lots of flowers.",
-  "id": "u016"
- },
- {
-  "voice": "narrator",
-  "text": "Now it's your turn. Tap a place in the house!",
-  "id": "u017"
+  "text": "House. O and U.",
+  "id": "u090"
  },
  {
   "voice": "kim",
-  "text": "Let's turn on the lights! Listen to the word. Then pop the right room!",
-  "id": "u018"
+  "text": "Look at the room. Read the signs. Tap the right sign!",
+  "id": "u091"
+ },
+ {
+  "voice": "narrator",
+  "text": "Read with me. She's in the living room.",
+  "id": "u092"
+ },
+ {
+  "voice": "narrator",
+  "text": "She's not in the kitchen.",
+  "id": "u093"
+ },
+ {
+  "voice": "narrator",
+  "text": "He's in the dining room. He's not in the garden.",
+  "id": "u094"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the cat! It's not in the bathroom.",
+  "id": "u095"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're in the garden. They're not in the bedroom.",
+  "id": "u096"
+ },
+ {
+  "voice": "narrator",
+  "text": "One little word: not! Now tap and read.",
+  "id": "u097"
+ },
+ {
+  "voice": "narrator",
+  "text": "He's not in the bathroom.",
+  "id": "u098"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's not in the kitchen.",
+  "id": "u099"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're not in the living room.",
+  "id": "u100"
  },
  {
   "voice": "kim",
-  "text": "Now it's your turn to talk! Look at the room and say the word!",
-  "id": "u019"
+  "text": "Look at the picture. Read the sentence. Is it right? Tap tick. Is it wrong? Tap cross!",
+  "id": "u101"
+ },
+ {
+  "voice": "narrator",
+  "text": "She's in the dining room.",
+  "id": "u102"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's not in the dining room.",
+  "id": "u103"
  },
  {
   "voice": "kim",
-  "text": "Look at the room. Say the word!",
-  "id": "u020"
+  "text": "Look at the picture. Read the words. Build the sentence!",
+  "id": "u104"
  },
  {
   "voice": "kim",
-  "text": "Well done! You said all the rooms!",
-  "id": "u021"
+  "text": "Don't forget are!",
+  "id": "u105"
  },
  {
   "voice": "kim",
-  "text": "What's this room?",
-  "id": "u022"
- },
- {
-  "voice": "narrator",
-  "text": "Look at Mum!",
-  "id": "u023"
- },
- {
-  "voice": "narrator",
-  "text": "She's in the bathroom.",
-  "id": "u024"
- },
- {
-  "voice": "narrator",
-  "text": "And Dad? He's in the garden.",
-  "id": "u025"
- },
- {
-  "voice": "narrator",
-  "text": "Look at the cat! It's in the living room.",
-  "id": "u026"
- },
- {
-  "voice": "narrator",
-  "text": "Eva and Dan! They're in the kitchen.",
-  "id": "u027"
- },
- {
-  "voice": "narrator",
-  "text": "And you? I'm in the bedroom.",
-  "id": "u028"
- },
- {
-  "voice": "narrator",
-  "text": "In the kitchen, in the garden. Now tap and listen!",
-  "id": "u029"
- },
- {
-  "voice": "narrator",
-  "text": "He's in the garden.",
-  "id": "u030"
- },
- {
-  "voice": "narrator",
-  "text": "It's in the living room.",
-  "id": "u031"
- },
- {
-  "voice": "narrator",
-  "text": "They're in the kitchen.",
-  "id": "u032"
+  "text": "Look at the picture. Who is it?",
+  "id": "u106"
  },
  {
   "voice": "kim",
-  "text": "Look at the rooms. Listen. Who is it? And where? Tap the right picture!",
-  "id": "u033"
+  "text": "Don't forget is!",
+  "id": "u107"
  },
  {
   "voice": "narrator",
-  "text": "She's in the garden.",
-  "id": "u034"
+  "text": "She's not in the bathroom.",
+  "id": "u108"
  },
  {
   "voice": "narrator",
-  "text": "He's in the kitchen.",
-  "id": "u035"
+  "text": "It's in the garden.",
+  "id": "u109"
  },
  {
   "voice": "narrator",
-  "text": "They're in the bedroom.",
-  "id": "u036"
+  "text": "He's not in the bedroom.",
+  "id": "u110"
  },
  {
   "voice": "narrator",
-  "text": "It's in the bathroom.",
-  "id": "u037"
+  "text": "Is Dan in the dining room?",
+  "id": "u111"
  },
  {
   "voice": "narrator",
-  "text": "He's in the dining room.",
-  "id": "u038"
+  "text": "Is Mum in the living room?",
+  "id": "u112"
  },
  {
   "voice": "narrator",
-  "text": "They're in the living room.",
-  "id": "u039"
- },
- {
-  "voice": "kim",
-  "text": "Where are they? Look and say the full sentence, like this: She's in the bathroom!",
-  "id": "u040"
- },
- {
-  "voice": "kim",
-  "text": "Which room is it? Look again!",
-  "id": "u041"
- },
- {
-  "voice": "kim",
-  "text": "Who is it? He, she, it or they? Look again!",
-  "id": "u042"
- },
- {
-  "voice": "kim",
-  "text": "Look at Dad!",
-  "id": "u043"
- },
- {
-  "voice": "kim",
-  "text": "Start with: He's…!",
-  "id": "u044"
- },
- {
-  "voice": "kim",
-  "text": "Look at Mum!",
-  "id": "u045"
- },
- {
-  "voice": "kim",
-  "text": "Start with: She's…!",
-  "id": "u046"
+  "text": "Are Mum and Dad in the living room?",
+  "id": "u113"
  },
  {
   "voice": "narrator",
+  "text": "Are Eva and Dan in the garden?",
+  "id": "u114"
+ },
+ {
+  "voice": "kim",
+  "text": "Knock, knock! Look at the picture. Read the question. Tap the right answer!",
+  "id": "u115"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is Dad in the garden?",
+  "id": "u116"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is Eva in the kitchen?",
+  "id": "u117"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are Eva and Dan in the living room?",
+  "id": "u118"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the cat in the bathroom?",
+  "id": "u119"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are Eva and Dan in the bedroom?",
+  "id": "u120"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is Mum in the dining room?",
+  "id": "u121"
+ },
+ {
+  "voice": "kim",
+  "text": "Hooray! Everything is in the new house!",
+  "id": "u122"
+ },
+ {
+  "voice": "narrator",
+  "text": "door",
+  "id": "u123"
+ },
+ {
+  "voice": "narrator",
+  "text": "window",
+  "id": "u124"
+ },
+ {
+  "voice": "narrator",
+  "text": "wall",
+  "id": "u125"
+ },
+ {
+  "voice": "narrator",
+  "text": "floor",
+  "id": "u126"
+ },
+ {
+  "voice": "narrator",
+  "text": "picture",
+  "id": "u127"
+ },
+ {
+  "voice": "narrator",
+  "text": "rug",
+  "id": "u128"
+ },
+ {
+  "voice": "narrator",
+  "text": "bed",
+  "id": "u129"
+ },
+ {
+  "voice": "narrator",
+  "text": "sofa",
+  "id": "u130"
+ },
+ {
+  "voice": "narrator",
+  "text": "lamp",
+  "id": "u131"
+ },
+ {
+  "voice": "narrator",
+  "text": "bookcase",
+  "id": "u132"
+ },
+ {
+  "voice": "narrator",
+  "text": "cupboard",
+  "id": "u133"
+ },
+ {
+  "voice": "narrator",
+  "text": "box",
+  "id": "u134"
+ },
+ {
+  "voice": "kim",
+  "text": "Beep, beep! The lorry is here! What's in it?",
+  "id": "u135"
+ },
+ {
+  "voice": "narrator",
+  "text": "A big, soft sofa.",
+  "id": "u136"
+ },
+ {
+  "voice": "narrator",
+  "text": "Good night! It's a bed.",
+  "id": "u137"
+ },
+ {
+  "voice": "narrator",
+  "text": "A red rug for the floor.",
+  "id": "u138"
+ },
+ {
+  "voice": "narrator",
+  "text": "Lots of books! It's a bookcase.",
+  "id": "u139"
+ },
+ {
+  "voice": "narrator",
+  "text": "This is for the kitchen.",
+  "id": "u140"
+ },
+ {
+  "voice": "narrator",
+  "text": "Open the door!",
+  "id": "u141"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now it's your turn. Tap a room in the house!",
+  "id": "u142"
+ },
+ {
+  "voice": "kim",
+  "text": "Help me with the lorry! Listen. What do we need? Tap the right thing!",
+  "id": "u143"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bookcase, please!",
+  "id": "u144"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cupboard, please!",
+  "id": "u145"
+ },
+ {
+  "voice": "narrator",
+  "text": "The picture, please!",
+  "id": "u146"
+ },
+ {
+  "voice": "narrator",
+  "text": "The rug, please!",
+  "id": "u147"
+ },
+ {
+  "voice": "narrator",
+  "text": "The sofa, please!",
+  "id": "u148"
+ },
+ {
+  "voice": "narrator",
+  "text": "The lamp, please!",
+  "id": "u149"
+ },
+ {
+  "voice": "narrator",
+  "text": "The bed, please!",
+  "id": "u150"
+ },
+ {
+  "voice": "narrator",
+  "text": "The box, please!",
+  "id": "u151"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look! The cat is in the box.",
+  "id": "u152"
+ },
+ {
+  "voice": "narrator",
+  "text": "And now? The cat is under the table!",
+  "id": "u153"
+ },
+ {
+  "voice": "narrator",
+  "text": "Be careful! We say: on the wall. The picture is on the wall.",
+  "id": "u154"
+ },
+ {
+  "voice": "narrator",
+  "text": "The lamp is on the table.",
+  "id": "u155"
+ },
+ {
+  "voice": "narrator",
+  "text": "The picture is under the bed.",
+  "id": "u156"
+ },
+ {
+  "voice": "narrator",
+  "text": "The picture is on the wall.",
+  "id": "u157"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the pictures. Listen. Where is it? Tap the right picture!",
+  "id": "u158"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is on the cupboard.",
+  "id": "u159"
+ },
+ {
+  "voice": "narrator",
+  "text": "The box is on the sofa.",
+  "id": "u160"
+ },
+ {
+  "voice": "narrator",
+  "text": "The rug is on the sofa.",
+  "id": "u161"
+ },
+ {
+  "voice": "kim",
+  "text": "Where are they? Look and say the full sentence, like this: The cat is in the box!",
+  "id": "u162"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the lamp!",
+  "id": "u163"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The lamp is…",
+  "id": "u164"
+ },
+ {
+  "voice": "narrator",
+  "text": "The lamp is under the table.",
+  "id": "u165"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture!",
+  "id": "u166"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The picture is…",
+  "id": "u167"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the box!",
+  "id": "u168"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The box is…",
+  "id": "u169"
+ },
+ {
+  "voice": "narrator",
+  "text": "The box is under the sofa.",
+  "id": "u170"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is on the bed.",
+  "id": "u171"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the rug!",
+  "id": "u172"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! The rug is…",
+  "id": "u173"
+ },
+ {
+  "voice": "narrator",
+  "text": "The rug is on the floor.",
+  "id": "u174"
+ },
+ {
+  "voice": "narrator",
+  "text": "The lamp is in the cupboard.",
+  "id": "u175"
+ },
+ {
+  "voice": "kim",
+  "text": "So many things! Where's the lamp?",
+  "id": "u176"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the lamp?",
+  "id": "u177"
+ },
+ {
+  "voice": "kim",
+  "text": "It's on the bookcase.",
+  "id": "u178"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the cat? It's in the cupboard.",
+  "id": "u179"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the box? It's under the table.",
+  "id": "u180"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the lamp? It's… Now tap and listen!",
+  "id": "u181"
+ },
+ {
+  "voice": "kim",
+  "text": "It's in the cupboard.",
+  "id": "u182"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the box?",
+  "id": "u183"
+ },
+ {
+  "voice": "kim",
+  "text": "It's under the table.",
+  "id": "u184"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the picture?",
+  "id": "u185"
+ },
+ {
+  "voice": "kim",
+  "text": "It's on the wall.",
+  "id": "u186"
+ },
+ {
+  "voice": "kim",
+  "text": "It's on the sofa.",
+  "id": "u187"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's the rug?",
+  "id": "u188"
+ },
+ {
+  "voice": "kim",
+  "text": "It's on the table.",
+  "id": "u189"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's under the bed.",
+  "id": "u190"
+ },
+ {
+  "voice": "kim",
+  "text": "Where's the lamp?",
+  "id": "u191"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's on the cupboard.",
+  "id": "u192"
+ },
+ {
+  "voice": "kim",
+  "text": "Where's the picture?",
+  "id": "u193"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's on the table.",
+  "id": "u194"
+ },
+ {
+  "voice": "kim",
+  "text": "Where's the box?",
+  "id": "u195"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's on the sofa.",
+  "id": "u196"
+ },
+ {
+  "voice": "kim",
+  "text": "Where's the rug?",
+  "id": "u197"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's on the bed.",
+  "id": "u198"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's in the box.",
+  "id": "u199"
+ },
+ {
+  "voice": "kim",
+  "text": "Hooray! The living room is ready!",
+  "id": "u200"
+ },
+ {
+  "voice": "kim",
+  "text": "Every box has a label. Let's read!",
+  "id": "u201"
+ },
+ {
+  "voice": "narrator",
+  "text": "Cup… board. We say: cupboard!",
+  "id": "u202"
+ },
+ {
+  "voice": "narrator",
+  "text": "Book… case. Bookcase! Two Os in book.",
+  "id": "u203"
+ },
+ {
+  "voice": "narrator",
+  "text": "Pic… ture. Picture!",
+  "id": "u204"
+ },
+ {
+  "voice": "narrator",
+  "text": "Door. Floor. Two Os!",
+  "id": "u205"
+ },
+ {
+  "voice": "narrator",
+  "text": "Window. O and W at the end.",
+  "id": "u206"
+ },
+ {
+  "voice": "narrator",
+  "text": "Wall. Two Ls!",
+  "id": "u207"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now it's your turn. Tap a room and read!",
+  "id": "u208"
+ },
+ {
+  "voice": "kim",
+  "text": "Tap a room. Read the words, then tap and listen.",
+  "id": "u209"
+ },
+ {
+  "voice": "kim",
+  "text": "Read the word on the label. Tap the right picture!",
+  "id": "u210"
+ },
+ {
+  "voice": "kim",
+  "text": "This is the new living room. Where do the things go?",
+  "id": "u211"
+ },
+ {
+  "voice": "narrator",
+  "text": "Read with me. The lamp is next to the bed.",
+  "id": "u212"
+ },
+ {
+  "voice": "narrator",
+  "text": "The box is in front of the sofa.",
+  "id": "u213"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is between the TV and the bookcase.",
+  "id": "u214"
+ },
+ {
+  "voice": "narrator",
+  "text": "Behind. Only one word! The cat is behind the door.",
+  "id": "u215"
+ },
+ {
+  "voice": "narrator",
+  "text": "The box is next to the bookcase.",
+  "id": "u216"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is behind the door.",
+  "id": "u217"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the living room. Read about it. Tap the word that fits the gap!",
+  "id": "u218"
+ },
+ {
+  "voice": "narrator",
+  "text": "The lamp is next to the sofa. The box is in front of the sofa.",
+  "id": "u219"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is between the TV and the bookcase. The picture is next to the window.",
+  "id": "u220"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is behind the door. The lamp is between the sofa and the TV.",
+  "id": "u221"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is in front of the sofa.",
+  "id": "u222"
+ },
+ {
+  "voice": "kim",
+  "text": "One box… is!",
+  "id": "u223"
+ },
+ {
+  "voice": "narrator",
+  "text": "The box is behind the door.",
+  "id": "u224"
+ },
+ {
+  "voice": "narrator",
+  "text": "The lamp is between the sofa and the TV.",
+  "id": "u225"
+ },
+ {
+  "voice": "narrator",
+  "text": "The rug is next to the bed.",
+  "id": "u226"
+ },
+ {
+  "voice": "narrator",
+  "text": "The picture is next to the door.",
+  "id": "u227"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is between the box and the lamp.",
+  "id": "u228"
+ },
+ {
+  "voice": "kim",
+  "text": "It's next to the bookcase.",
+  "id": "u229"
+ },
+ {
+  "voice": "kim",
+  "text": "It's between the TV and the bookcase.",
+  "id": "u230"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the box behind the door?",
+  "id": "u231"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the picture next to the window?",
+  "id": "u232"
+ },
+ {
+  "voice": "kim",
+  "text": "No, it isn't. It's next to the door.",
+  "id": "u233"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the lamp next to the bookcase?",
+  "id": "u234"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the picture next to the door?",
+  "id": "u235"
+ },
+ {
+  "voice": "narrator",
+  "text": "No, it isn't. It's next to the window.",
+  "id": "u236"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's behind the door.",
+  "id": "u237"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the box between the sofa and the TV?",
+  "id": "u238"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's in front of the sofa.",
+  "id": "u239"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the lamp on the bed?",
+  "id": "u240"
+ },
+ {
+  "voice": "narrator",
+  "text": "No, it isn't. It's next to the bed.",
+  "id": "u241"
+ },
+ {
+  "voice": "kim",
+  "text": "Hooray! What a great party!",
+  "id": "u242"
+ },
+ {
+  "voice": "kim",
+  "text": "Welcome to the new home party! Come in!",
+  "id": "u243"
+ },
+ {
+  "voice": "narrator",
+  "text": "A house and a garden.",
+  "id": "u244"
+ },
+ {
+  "voice": "narrator",
+  "text": "A bedroom and a bathroom.",
+  "id": "u245"
+ },
+ {
+  "voice": "narrator",
+  "text": "A kitchen, a dining room and a living room.",
+  "id": "u246"
+ },
+ {
+  "voice": "narrator",
+  "text": "A sofa, a lamp and a rug. A bookcase and a picture.",
+  "id": "u247"
+ },
+ {
+  "voice": "narrator",
+  "text": "A bed, a door and a window. The wall and the floor.",
+  "id": "u248"
+ },
+ {
+  "voice": "narrator",
+  "text": "A cupboard and a box. Now you try!",
+  "id": "u249"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Read the word. Is it right? Tap tick. Is it wrong? Tap cross!",
+  "id": "u250"
+ },
+ {
+  "voice": "kim",
+  "text": "First, look at the rooms. Who is there?",
+  "id": "u251"
+ },
+ {
+  "voice": "narrator",
+  "text": "Dad is in the garden.",
+  "id": "u252"
+ },
+ {
+  "voice": "narrator",
+  "text": "Two people? Are! Eva and Dan are in the kitchen.",
+  "id": "u253"
+ },
+ {
+  "voice": "kim",
+  "text": "Now zoom in! Where are the things?",
+  "id": "u254"
+ },
+ {
+  "voice": "narrator",
+  "text": "Rooms first, then things. Now you try!",
+  "id": "u255"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the room, then zoom in! Say the full sentence, like this: Dad is in the garden!",
+  "id": "u256"
+ },
+ {
+  "voice": "kim",
+  "text": "Look again! Who or what is it? And where?",
+  "id": "u257"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! Mum is…",
+  "id": "u258"
+ },
+ {
+  "voice": "narrator",
+  "text": "Mum is in the living room.",
+  "id": "u259"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! Dan is…",
+  "id": "u260"
+ },
+ {
+  "voice": "narrator",
+  "text": "Dan is in the bedroom.",
+  "id": "u261"
+ },
+ {
+  "voice": "narrator",
+  "text": "The rug is on the bed.",
+  "id": "u262"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! Eva and Dan are…",
+  "id": "u263"
+ },
+ {
+  "voice": "narrator",
+  "text": "Eva and Dan are in the living room.",
+  "id": "u264"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Read the letter. Tap the word that fits the gap!",
+  "id": "u265"
+ },
+ {
+  "voice": "narrator",
+  "text": "Dan is in the bedroom. The lamp is on the bed.",
+  "id": "u266"
+ },
+ {
+  "voice": "narrator",
+  "text": "Eva and Dan are in the living room. The cat is in front of the sofa.",
+  "id": "u267"
+ },
+ {
+  "voice": "narrator",
+  "text": "Mum is in the living room. The box is between the TV and the bookcase.",
+  "id": "u268"
+ },
+ {
+  "voice": "kim",
+  "text": "One person… is!",
+  "id": "u269"
+ },
+ {
+  "voice": "kim",
+  "text": "Rooms… in the!",
+  "id": "u270"
+ },
+ {
+  "voice": "narrator",
+  "text": "Dad is in the bathroom.",
+  "id": "u271"
+ },
+ {
+  "voice": "kim",
+  "text": "Two people… are!",
+  "id": "u272"
+ },
+ {
+  "voice": "narrator",
+  "text": "Eva and Dan are in the garden.",
+  "id": "u273"
+ },
+ {
+  "voice": "kim",
+  "text": "We say: on the wall!",
+  "id": "u274"
+ },
+ {
+  "voice": "kim",
+  "text": "One picture… is!",
+  "id": "u275"
+ },
+ {
+  "voice": "narrator",
+  "text": "The lamp is next to the bookcase.",
+  "id": "u276"
+ },
+ {
+  "voice": "narrator",
+  "text": "The cat is under the table.",
+  "id": "u277"
+ },
+ {
+  "voice": "narrator",
+  "text": "The box is between the lamp and the sofa.",
+  "id": "u278"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where's Mum? She's in the garden.",
+  "id": "u279"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is Mum in the garden? Yes, she is.",
+  "id": "u280"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are Eva and Dan in the bathroom? No, they aren't.",
+  "id": "u281"
+ },
+ {
+  "voice": "narrator",
+  "text": "Listen to the first word: where, is or are!",
+  "id": "u282"
+ },
+ {
+  "voice": "kim",
   "text": "She's in the kitchen.",
-  "id": "u047"
+  "id": "u283"
  },
  {
   "voice": "kim",
-  "text": "Look at Eva and Dan!",
-  "id": "u048"
+  "text": "They're in the living room.",
+  "id": "u284"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is the cat under the bed?",
+  "id": "u285"
  },
  {
   "voice": "kim",
-  "text": "Start with: They're…!",
-  "id": "u049"
- },
- {
-  "voice": "narrator",
-  "text": "They're in the garden.",
-  "id": "u050"
+  "text": "It's a cat.",
+  "id": "u286"
  },
  {
   "voice": "kim",
-  "text": "Start with: It's…!",
-  "id": "u051"
+  "text": "It's behind the door.",
+  "id": "u287"
  },
  {
   "voice": "narrator",
-  "text": "It's in the bedroom.",
-  "id": "u052"
+  "text": "Is Eva in the bathroom?",
+  "id": "u288"
  },
  {
   "voice": "kim",
-  "text": "Look at Eva!",
-  "id": "u053"
- },
- {
-  "voice": "narrator",
-  "text": "She's in the living room.",
-  "id": "u054"
+  "text": "Listen to the first word: where, is or are! Look at the picture and answer. Let's go to the party!",
+  "id": "u289"
  },
  {
   "voice": "kim",
-  "text": "Look at Dan!",
-  "id": "u055"
- },
- {
-  "voice": "narrator",
-  "text": "He's in the bathroom.",
-  "id": "u056"
+  "text": "Is Dad in the living room?",
+  "id": "u290"
  },
  {
   "voice": "kim",
-  "text": "Ring, ring! Hello! Where are you?",
-  "id": "u057"
- },
- {
-  "voice": "narrator",
-  "text": "I'm in the bedroom.",
-  "id": "u058"
- },
- {
-  "voice": "narrator",
-  "text": "Where's Mum?",
-  "id": "u059"
+  "text": "Is the lamp on the bed?",
+  "id": "u291"
  },
  {
   "voice": "kim",
-  "text": "She's in the bathroom.",
-  "id": "u060"
- },
- {
-  "voice": "narrator",
-  "text": "Where are Eva and Dan?",
-  "id": "u061"
+  "text": "Is Eva in the bathroom?",
+  "id": "u292"
  },
  {
   "voice": "kim",
-  "text": "They're in the kitchen.",
-  "id": "u062"
- },
- {
-  "voice": "narrator",
-  "text": "Where's Mum? Where are Eva and Dan? Now tap and listen!",
-  "id": "u063"
+  "text": "Are Eva and Dan in the living room?",
+  "id": "u293"
  },
  {
   "voice": "kim",
-  "text": "It's in the living room.",
-  "id": "u064"
- },
- {
-  "voice": "narrator",
-  "text": "Where are you?",
-  "id": "u065"
- },
- {
-  "voice": "kim",
-  "text": "I'm in the bedroom.",
-  "id": "u066"
- },
- {
-  "voice": "kim",
-  "text": "Ring, ring! Listen to the question and the answer. Tap the right picture!",
-  "id": "u067"
- },
- {
-  "voice": "narrator",
-  "text": "Where's Mum? She's in the dining room.",
-  "id": "u068"
- },
- {
-  "voice": "narrator",
-  "text": "Where are Eva and Dan? They're in the bedroom.",
-  "id": "u069"
- },
- {
-  "voice": "narrator",
-  "text": "Where's the cat? It's in the garden.",
-  "id": "u070"
- },
- {
-  "voice": "narrator",
-  "text": "Where's Dad? He's in the living room.",
-  "id": "u071"
- },
- {
-  "voice": "narrator",
-  "text": "Where are you? I'm in the garden.",
-  "id": "u072"
- },
- {
-  "voice": "narrator",
-  "text": "Where's Eva? She's in the bathroom.",
-  "id": "u073"
- },
- {
-  "voice": "kim",
-  "text": "Listen to my question. Look at the picture and answer. Let's go to the new house!",
-  "id": "u074"
- },
- {
-  "voice": "kim",
-  "text": "Where's Dad?",
-  "id": "u075"
- },
- {
-  "voice": "kim",
-  "text": "Where are Eva and Dan?",
-  "id": "u076"
- },
- {
-  "voice": "narrator",
-  "text": "It's in the kitchen.",
-  "id": "u077"
- },
- {
-  "voice": "kim",
-  "text": "Where are you?",
-  "id": "u078"
- },
- {
-  "voice": "kim",
-  "text": "Start with: I'm…!",
-  "id": "u079"
- },
- {
-  "voice": "narrator",
-  "text": "I'm in the dining room.",
-  "id": "u080"
- },
- {
-  "voice": "kim",
-  "text": "Where's Mum?",
-  "id": "u081"
- },
- {
-  "voice": "kim",
-  "text": "Where's Eva?",
-  "id": "u082"
- },
- {
-  "voice": "narrator",
-  "text": "She's in the bedroom.",
-  "id": "u083"
+  "text": "Are Mum and Dad in the kitchen?",
+  "id": "u294"
  }
 ]
