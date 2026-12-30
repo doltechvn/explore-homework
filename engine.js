@@ -1516,7 +1516,9 @@
     return near.length ? "be" : "food";
   }
   /* any (D5, opt-in by item): a question about the child — "Do you like peas?" → "Yes, I do." and "No, I don't." are both right */
-  function judgeShort(alts, it, sNot = false) {
+  /* sFull (L, opt-in by step.sFull): the pronoun counts too — "No, she isn't." about Dad is the L1 / L2 STS error ("No, isn't" stays right, as before) —
+   * and "No, they're not." is right like "No, she's not." */
+  function judgeShort(alts, it, sNot = false, sFull = false) {
     const jx = auxOf(it);
     if (jx === "can" || jx === "am") return judgeShortJ(alts, it, jx);
     if (it.any) { const y = judgeShort(alts, Object.assign({}, it, { any: false, short: "Yes, " + it.s + " " + auxOf(it) + "." }), sNot);
@@ -1529,7 +1531,9 @@
     const tail = (t) => yes ? new RegExp("\\b" + sx + " " + aux + "\\b").test(t)   /* "Yes, she's" is the STS Insights error → not accepted */ && !new RegExp(aux + "n'?t|" + aux + " not").test(t)
                             : new RegExp("\\b" + sx + " (" + aux + "n'?t|" + aux + " not|" + aux + "nt)\\b|\\b" + aux + "n'?t\\b").test(t);
     const notS = (t) => sNot && !yes && aux === "is" && new RegExp("\\b(" + it.s + " ?'?s|" + it.s + "s" + (it.s === "he" ? "|his" : "") + ") not\\b").test(t);
-    if (norm.some((t) => yn(t) && (tail(t) || notS(t)))) return "ok";
+    const wrongS = (t) => sFull && !new RegExp("\\b" + sx + "\\b").test(t) && ["he", "she", "it", "they"].some((p) => new RegExp("\\b" + p + " (is|are)").test(t));
+    const reNot = (t) => sFull && !yes && it.s === "they" && NEG_RX.they.test(t);
+    if (norm.some((t) => yn(t) && !wrongS(t) && (tail(t) || notS(t) || reNot(t)))) return "ok";
     if (norm.some(yn)) return "short";
     return "yn";
   }
@@ -2027,7 +2031,7 @@
         /* not (E3 "Is it red or purple?", opt-in per item): the other colour said too ("It's red or purple") is no answer → foodLine */
         const notSaid = (t) => it.not.some((f) => L.words[f].say.some((k) => (" " + t.toLowerCase().replace(/[^a-z' ]/g, " ") + " ").includes(k)));
         const use = it.not && !it.short ? alts.filter((t) => !notSaid(t)) : alts;
-        let v = it.short ? judgeShort(alts, it, step.sNot) : judgeSentence(use, it.s, it.foods, verbs, step.verbSet, !!whoLine, step.polarity ? !!it.neg : undefined);
+        let v = it.short ? judgeShort(alts, it, step.sNot, step.sFull) : judgeSentence(use, it.s, it.foods, verbs, step.verbSet, !!whoLine, step.polarity ? !!it.neg : undefined);
         /* pool (D5, opt-in by item): a question about the child — any ONE word of the pool is right ("What fruit do you like?" → "I like mangoes.") */
         if (it.pool && !it.short) { const vs = it.pool.map((f) => judgeSentence(alts, it.s, [f], null, step.verbSet)); v = vs.includes("ok") ? "ok" : vs.includes("be") ? "be" : "food"; }
         /* ing (J3, opt-in by step.ing): the whole -ing word must be heard — "He's play the guitar" → its own hint */
