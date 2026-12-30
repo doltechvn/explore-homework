@@ -15,6 +15,9 @@
   /* Open the window: "What do you do in the morning?" → "I get up." */
   const ask = (img, v, thing, t) => ({ s: "i", img: `${img}-${t}`, q: `What do you do ${when(t)}?`, ps: [v, thing] });
 
+  /* Watch: one big picture on the day scene. Not `food` and not a room: both add small word cards that cover the picture */
+  const show = (w, text) => ({ scene: "scene-day", dim: true, actors: [{ img: w, x: 35, y: 8, w: 30 }], strip: `<b>${w.replace(/-/g, " ")}</b>`, line: { text } });
+
   window.LESSON = {
     id: "M1",
     unit: "Unit M · My Day",
@@ -74,14 +77,14 @@
           { type: "watch", id: "v-watch", title: "Kim's day", skipLabel: "Go to Kim's house ▶",
             cues: [
               { scene: "scene-day", line: { text: "Good morning! I'm Kim. This is my day!", who: "kim" } },
-              { scene: "room-bedroom", food: "get-up", wordFirst: true, line: { text: "Good morning, Kim! Get up!" } },
-              { scene: "room-kitchen", food: "have-breakfast", wordFirst: true, line: { text: "Yummy! Have breakfast!" } },
-              { scene: "room-road", food: "go-to-school", wordFirst: true, line: { text: "Let's go! Go to school!" } },
-              { scene: "room-school", food: "have-lunch", wordFirst: true, line: { text: "Rice and an apple. Have lunch!" } },
-              { scene: "room-road", food: "go-home", wordFirst: true, line: { text: "Bye-bye, school! Go home!" } },
-              { scene: "room-kitchen", food: "have-dinner", wordFirst: true, line: { text: "Mum, Dad and Kim. Have dinner!" } },
-              { scene: "room-bathroom", food: "have-a-bath", wordFirst: true, line: { text: "Splash, splash! Have a bath!" } },
-              { scene: "room-bedroom", food: "go-to-bed", wordFirst: true, line: { text: "Good night, Kim! Go to bed!" } },
+              show("get-up", "Good morning, Kim! Get up!"),
+              show("have-breakfast", "Yummy! Have breakfast!"),
+              show("go-to-school", "Let's go! Go to school!"),
+              show("have-lunch", "Rice and an apple. Have lunch!"),
+              show("go-home", "Bye-bye, school! Go home!"),
+              show("have-dinner", "Mum, Dad and Kim. Have dinner!"),
+              show("have-a-bath", "Splash, splash! Have a bath!"),
+              show("go-to-bed", "Good night, Kim! Go to bed!"),
               { scene: "scene-day", line: { text: "Now it's your turn. Tap a place in the picture!" } }
             ] },
 
