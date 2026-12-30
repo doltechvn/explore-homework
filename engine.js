@@ -146,8 +146,9 @@
   /* ======================= Kim (v3 · decision #56) =======================
    * Full body only on the splash. Her round HEAD: the Watch caption (tap = hear the line again), the roadmap
    * "you are here" marker, celebrating on the Done screen. Explore and practice: her voice only. */
-  const kimArt = (pose) => ver("assets/common/kim/kim-" + pose + ".webp");
-  const kimHead = (pose = "point", cls = "") => h("span", { class: "kh " + cls, style: `background-image:url("${kimArt("head-" + pose)}")`, "aria-hidden": "true" });
+  /* M: a unit can bring its own Kim heads (catalog unit.kim = a folder with kim-head-*.webp); default = the common Kim */
+  const kimArt = (pose, u) => ver((((u || (lessonMeta(L && L.id) || {}).unit) || {}).kim || "assets/common/kim/") + "kim-" + pose + ".webp");
+  const kimHead = (pose = "point", cls = "", u = null) => h("span", { class: "kh " + cls, style: `background-image:url("${kimArt("head-" + pose, u)}")`, "aria-hidden": "true" });
   const kimVoice = (text) => (text ? Audio_.speak(text, "kim") : Promise.resolve());
   /* small UI icons (stroke style, currentColor) */
   const UI = {
@@ -344,8 +345,8 @@
     return api;
   }
   /* Kim's head as the "you are here" pin: round, red ring, small tail pointing at the node */
-  function kimPin(say) {
-    const pin = h("button", { class: "nv-kim", type: "button", "aria-label": "Kim" }, kimHead("point"), h("i", { class: "tail" }));
+  function kimPin(say, u = null) {
+    const pin = h("button", { class: "nv-kim", type: "button", "aria-label": "Kim" }, kimHead("point", "", u), h("i", { class: "tail" }));
     pin.onclick = () => { pin.classList.add("talk"); playSafe(() => kimVoice(say())).then(() => pin.classList.remove("talk")); };
     return pin;
   }
@@ -440,7 +441,7 @@
       padX: (W) => Math.max(40, W * 0.06), padTopLand: 74, bigGap: 0, smallGap: (it) => Math.max(70, 220 - it.d), stretch: 2.2, rowGap: 40,
       wobble: (r) => r[0].d * 0.22, roadW: (its) => clampN(26, its[0].d * 0.3, 42)
     });
-    const pin = kimPin(() => "Choose a lesson!");
+    const pin = kimPin(() => "Choose a lesson!", u);
     R.wrap.append(pin);
     R.onLayout = (W) => {
       items.forEach((it) => {
@@ -1515,6 +1516,45 @@
     if (near.some((t) => /\b(he|she|it|i|they|we|you) +can/.test(t))) return "who";
     return near.length ? "be" : "food";
   }
+  /* M (opt-in by item.ps = [verb, thing]): the present simple — "I get up in the morning." · "She has dinner." · "He doesn't play hockey."
+   * item: s (i / you / he / she) · name ("hugo": the name is right too) · neg · t (morning / afternoon / evening / night, only when it must be said).
+   * verdicts: food = another thing · phrase = "go bed", "have bath", "play the tennis" · polar = plays ↔ doesn't play · who = another person ·
+   * form = "She play", "I'm get up", "He don't play" · be = no person said · when = no time · time = another time */
+  const PS_THIRD = { get: "gets", have: "has", go: "goes", play: "plays" };
+  const PS_SAY = { bath: "a bath", school: "to school", bed: "to bed" };   /* thing → the words after the verb (default: the thing itself) */
+  const PS_RX = { up: "\\bup\\b", bath: "\\ba (?:bath|barth)\\b", school: "(?<!the )\\bto school\\b", bed: "\\bto bed\\b", home: "(?<!to )\\bhome\\b",
+    breakfast: "\\bbreakfasts?\\b", football: "\\bfoot ?ball\\b", basketball: "\\bbasket ?ball\\b", baseball: "\\bbase ?ball\\b", tennis: "(?<!table )\\btennis\\b", "table tennis": "\\btable tennis\\b" };
+  const PS_NEAR = { bath: "\\bbath\\b", school: "\\bschool\\b", bed: "\\bbed\\b", home: "\\bhome\\b" };
+  const PS_TIME = { morning: "\\bin the morning\\b", afternoon: "\\bin the afternoon\\b", evening: "\\bin the evening\\b", night: "\\bat night\\b" };
+  const psPhrase = (it) => `${it.ps[0]} ${PS_SAY[it.ps[1]] || it.ps[1]}`;
+  /* the start of the model sentence: "She plays" · "He doesn't play" · "I get up" */
+  const psHead = (it) => { const he = it.s === "he" || it.s === "she", v = it.ps[0];
+    return `${it.s[0].toUpperCase() + it.s.slice(1)} ${it.neg ? (he ? "doesn't " : "don't ") + v : he ? PS_THIRD[v] : v}${v === "get" ? " up" : ""}`; };
+  function judgePS(alts, it) {
+    const norm = alts.map((t) => normSay(t).replace(/ +/g, " ")), [v, o] = it.ps, he = it.s === "he" || it.s === "she";
+    const rx = (r) => (t) => new RegExp(r).test(t);
+    const S = `\\b(?:${it.s}${it.name ? "|" + it.name : ""})`, aux = he ? "(?:doesn'?t|does not)" : "(?:don'?t|do not)";
+    const thing = rx(PS_RX[o] || `\\b${o}\\b`), near = rx(PS_NEAR[o] || PS_RX[o] || `\\b${o}\\b`), the = rx("\\b(?:plays?|have|has) the\\b");
+    const head = rx(it.neg ? `${S} ${aux} ${v}\\b` : `${S} ${he ? PS_THIRD[v] : v}\\b`);
+    const time = (t) => !it.t || rx(PS_TIME[it.t])(t), other = (t) => !!it.t && Object.keys(PS_TIME).some((k) => k !== it.t && rx(PS_TIME[k])(t));
+    if (norm.some((t) => head(t) && thing(t) && !the(t) && time(t) && !other(t))) return "ok";
+    const hit = norm.filter(near);
+    if (!hit.length) return "food";
+    if (hit.some((t) => head(t) && thing(t) && !the(t))) return hit.some(other) ? "time" : "when";
+    if (hit.every((t) => !thing(t) || the(t))) return "phrase";
+    if (hit.some((t) => !!it.neg !== /\b(?:no|not|don'?t|doesn'?t)\b/.test(t))) return "polar";
+    if (hit.some(rx(`${S}\\b`))) return "form";
+    return hit.some(rx("\\b(?:i|you|he|she|it|we|they|kim|hugo|mum|mom|dad)\\b")) ? "who" : "be";
+  }
+  /* M: "Yes, he does." / "No, she doesn't." — the pronoun must be the right one ("Yes, he is." and "No, he don't." are the M4 STS errors).
+   * With item.ps the true sentence must follow the No: "No, she doesn't. She plays badminton." → "then" when it is missing */
+  function judgeShortDoes(alts, it) {
+    const yes = it.short.startsWith("Yes"), W = yes ? /\b(yes|yeah|yep)\b/ : /\b(no|nope)\b/;
+    const A = new RegExp(yes ? `\\b${it.s} does\\b(?!n| not\\b)(?!')` : `\\b${it.s} (?:doesn'?t|does not)\\b`);
+    const good = alts.filter((t) => W.test(normSay(t)) && A.test(normSay(t)));
+    if (good.length) return !it.ps || judgePS(good, it) === "ok" ? "ok" : "then";
+    return alts.some((t) => W.test(normSay(t))) ? "short" : "yn";
+  }
   /* any (D5, opt-in by item): a question about the child — "Do you like peas?" → "Yes, I do." and "No, I don't." are both right */
   /* sFull (L, opt-in by step.sFull): the pronoun counts too — "No, she isn't." about Dad is the L1 / L2 STS error ("No, isn't" stays right, as before) —
    * and "No, they're not." is right like "No, she's not." */
@@ -1960,7 +2000,7 @@
     if (step.board) {
       board = h("div", { class: "px-board", "aria-label": "Race home" });
       for (let k = 0; k <= pool.length; k++) board.append(h("span", { class: k === pool.length ? "home" : "" }, k === pool.length ? step.home || "🏠" : String(k + 1)));
-      token = h("img", { class: "px-token", src: ver("assets/common/kim/kim-head-cheer.webp"), alt: "" });
+      token = h("img", { class: "px-token", src: kimArt("head-cheer"), alt: "" });
       board.firstChild.append(token);
       head.append(board);
     }
@@ -1980,7 +2020,8 @@
     /* F1+: no foods = just the pronoun + BE chunk ("He is" · "They are"); owner: "He is Eva's dad."; model: the whole model sentence when the default would not fit */
     const partsOf = (it) => it.parts || [{ verb: it.verb != null ? it.verb : it.foods.length ? vOf(it.foods[0]) : "", foods: it.foods }];
     const own = (it, fs) => (it.owner ? it.owner + " " : "") + join(fs);
-    const model = (it) => it.model ? it.model : it.short ? it.short : it.can != null ? `${FULL[it.s].split(" ")[0]} ${it.can ? "can" : "can't"} ${join(it.foods)}.` : partsOf(it).map((p) => p.verb === "got" ? `${PRON_GOT[it.s]} got ${join(p.foods)}.` : p.verb ? `${PRON[it.s]} ${p.verb} ${join(p.foods)}.` : p.foods.length ? `${FULL[it.s]} ${own(it, p.foods)}.` : `${FULL[it.s]}!`).join(" ");
+    const psModel = (it) => `${psHead(it)}${it.ps[0] === "get" ? "" : " " + (PS_SAY[it.ps[1]] || it.ps[1])}${it.t ? (it.t === "night" ? " at night" : " in the " + it.t) : ""}.`;
+    const model = (it) => it.model ? it.model : it.ps ? (it.short ? it.short + " " : "") + psModel(it) : it.short ? it.short : it.can != null ? `${FULL[it.s].split(" ")[0]} ${it.can ? "can" : "can't"} ${join(it.foods)}.` : partsOf(it).map((p) => p.verb === "got" ? `${PRON_GOT[it.s]} got ${join(p.foods)}.` : p.verb ? `${PRON[it.s]} ${p.verb} ${join(p.foods)}.` : p.foods.length ? `${FULL[it.s]} ${own(it, p.foods)}.` : `${FULL[it.s]}!`).join(" ");
     function paintPic(it) {
       pic.innerHTML = "";
       if (it.plate) {
@@ -2020,6 +2061,16 @@
       },
       ask: (it) => Audio_.speak(it.q, "kim"),
       judge: (alts, it) => {
+        if (it.short && /\bdoes(n'?t)?\b/i.test(it.short)) {   /* M: Does he play …? */
+          const c = judgeShortDoes(alts, it);
+          return c === "ok" ? true : c === "then" ? step.thenLine || `Good! What does ${it.s} play?` : c === "short" ? `Say: ${it.short.split(". ")[0].replace(/\.$/, "")}!` : it.ynLine || "Yes or no? Look again!";
+        }
+        if (it.ps && !it.short) {   /* M: the present simple */
+          const c = judgePS(alts, it);
+          return c === "ok" ? true : c === "phrase" ? `Almost! Say: ${psPhrase(it)}!` : c === "form" ? `Almost! Say: ${psHead(it)}!` : c === "be" ? `Full sentence, please! ${psHead(it)}…`
+            : c === "who" ? step.whoLine || "Who is it? Look again!" : c === "polar" ? step.polarLine || "Yes or no? Look again!" : c === "when" ? step.whenLine || "Good! When? Say it too!"
+            : c === "time" ? step.timeLine || "Look at the sky. When is it?" : it.foodLine || step.foodLine || "Look at the picture again. Try again!";
+        }
         if (it.can != null && !it.short) {   /* J: can / can't + the plain verb */
           const c = judgeCan(alts, it);
           return c === "ok" ? true : c === "polar" ? "Can or can't? Look again!" : c === "who" ? "Who is it? Look again!" : c === "be" ? "Full sentence, please! Can or can't?"
@@ -2171,7 +2222,7 @@
       grid.append(b);
     });
     add.onclick = () => { if (!sel) return; Rewards.setCart(lid, sel); showUnitPage(u.id, { arrive: lid, back: o.pageBack || leave }); };
-    const kim = h("div", { class: "rw-pkim" }, kimHead("cheer"));
+    const kim = h("div", { class: "rw-pkim" }, kimHead("cheer", "", u));
     const root = h("div", { class: "st rw-pick" }, navBg(u.bg),
       h("div", { class: "rw-pin" },
         h("div", { class: "rw-ptop" }, iconBtn("px-x", "✕", o.change ? "Back" : "Not now", () => { if (!o.change) pickLater.add(lid); leave(); })),

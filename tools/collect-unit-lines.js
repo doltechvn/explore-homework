@@ -74,6 +74,24 @@ for (const id of lessons) {
           ["Can or can't? Look again!", "Who is it? Look again!", "Full sentence, please! Can or can't?", `Almost! Say: ${it.can ? "can" : "can't"} ${join(fs0)}!`].forEach((t) => add("kim", t));
           return;
         }
+        const does = /\bdoes(n'?t)?\b/i.test(it.short || "");
+        if (it.ps || does) {   /* M: the present simple (engine judgePS / judgeShortDoes) */
+          const he = it.s === "he" || it.s === "she", sub = it.s[0].toUpperCase() + it.s.slice(1);
+          if (it.ps) {
+            const [v, o] = it.ps, thing = { bath: "a bath", school: "to school", bed: "to bed" }[o] || o;
+            const head = `${sub} ${it.neg ? (he ? "doesn't " : "don't ") + v : he ? { get: "gets", have: "has", go: "goes", play: "plays" }[v] : v}${v === "get" ? " up" : ""}`;
+            const m = `${head}${v === "get" ? "" : " " + thing}${it.t ? (it.t === "night" ? " at night" : " in the " + it.t) : ""}.`;
+            add("narrator", it.model || (it.short ? it.short + " " : "") + m);
+            if (it.short) add("kim", s.thenLine || `Good! What does ${it.s} play?`);
+            else {
+              [`Almost! Say: ${head}!`, `Full sentence, please! ${head}…`, s.whoLine || "Who is it? Look again!", s.polarLine || "Yes or no? Look again!", it.foodLine || s.foodLine || "Look at the picture again. Try again!"].forEach((t) => add("kim", t));
+              if (v !== "get") add("kim", `Almost! Say: ${v} ${thing}!`);
+              if (it.t) [s.whenLine || "Good! When? Say it too!", s.timeLine || "Look at the sky. When is it?"].forEach((t) => add("kim", t));
+            }
+          } else add("narrator", it.model || it.short);
+          if (does) { add("kim", `Say: ${it.short.split(". ")[0].replace(/\.$/, "")}!`); add("kim", it.ynLine || "Yes or no? Look again!"); }
+          return;
+        }
         if (s.ing && !it.short) add("kim", `Almost! Say: ${parts[0].verb}!`);
         add("narrator", it.model || it.short || parts.map(sent).join(" "));
         /* the "full sentence, please" hint uses the verb of the first thing (engine: answer judge) */
