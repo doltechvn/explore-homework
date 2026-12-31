@@ -74,9 +74,9 @@
             cues: [
               { scene: "homes", line: { text: "It's Monday! This is my house, and this is Hugo's house.", who: "kim" } },
               show(W["get-up"].img, "<b>get</b> up", "Look! Get up!"),
-              show("house-have", "<b>have</b> breakfast · lunch · dinner<br><b>have</b> a bath", "The red house is HAVE. Have breakfast, have lunch, have dinner, have a bath!"),
-              show("house-go", "<b>go</b> to school · <b>go</b> home<br><b>go</b> to bed", "The green house is GO. Go to school, go home, go to bed!"),
-              show("house-play", "<b>play</b> + football, tennis, hockey …", "The blue house is PLAY. Play football, play tennis, play hockey!"),
+              show("house-have", "<b>have</b> breakfast · lunch · dinner<br><b>have</b> a bath", "The red house: have! Have breakfast, have lunch, have dinner, have a bath!"),
+              show("house-go", "<b>go</b> to school · <b>go</b> home<br><b>go</b> to bed", "The green house: go! Go to school, go home, go to bed!"),
+              show("house-play", "<b>play</b> + football, tennis, hockey …", "The blue house: play! Play football, play tennis, play hockey!"),
               show(W.football.img, "<s>play the football</s><br><b>play</b> football", "Be careful! Play football!"),
               { scene: "homes", strip: "<b>have · go · play</b>", line: { text: "Have, go and play. Now you try!" } }
             ] },
