@@ -281,7 +281,7 @@
           { id: "M2", title: "Read and write: Kim and Hugo's day", skills: ["R", "W"], file: "lessons/m2.js", ready: true, cover: "assets/m2/img/hugo-have-breakfast-morning.webp", bg: "assets/m2/img/schoolyard.webp" },
           { id: "M3", title: "Sports in the park", skills: ["L", "S"], file: "lessons/m3.js", ready: true, cover: "assets/m3/img/hugo-football-afternoon.webp", bg: "assets/m3/img/park.webp" },
           { id: "M4", title: "Read and write: who plays what?", skills: ["R", "W"], file: "lessons/m4.js", ready: true, cover: "assets/m4/img/hugo-hockey-afternoon.webp", bg: "assets/m4/img/lockers.webp" },
-          { id: "M5", title: "Kim and Hugo's Monday", skills: ["L", "S", "R", "W"], file: "lessons/m5.js", review: true, ready: false }
+          { id: "M5", title: "Kim and Hugo's Monday", skills: ["L", "S", "R", "W"], file: "lessons/m5.js", review: true, ready: true, cover: "assets/m5/img/dinner.webp", bg: "assets/m5/img/homes.webp" }
         ]
       }
     ]
