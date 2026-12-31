@@ -1,322 +1,357 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! You can read and write about sports!",
-  "id": "u238"
- },
- {
-  "voice": "narrator",
-  "text": "football",
-  "id": "u239"
- },
- {
-  "voice": "narrator",
-  "text": "basketball",
-  "id": "u240"
- },
- {
-  "voice": "narrator",
-  "text": "baseball",
-  "id": "u241"
- },
- {
-  "voice": "narrator",
-  "text": "tennis",
-  "id": "u242"
- },
- {
-  "voice": "narrator",
-  "text": "table tennis",
-  "id": "u243"
- },
- {
-  "voice": "narrator",
-  "text": "badminton",
-  "id": "u244"
- },
- {
-  "voice": "narrator",
-  "text": "hockey",
-  "id": "u245"
+  "text": "Hooray! What a great Monday!",
+  "id": "u302"
  },
  {
   "voice": "kim",
-  "text": "Look! These are the lockers. Let's read the sports!",
-  "id": "u246"
+  "text": "It's Monday! This is my house, and this is Hugo's house.",
+  "id": "u303"
  },
  {
   "voice": "narrator",
-  "text": "Foot, ball. Football! One word!",
-  "id": "u247"
+  "text": "Look! Get up!",
+  "id": "u304"
  },
  {
   "voice": "narrator",
-  "text": "Basket, ball. Basketball! One word!",
-  "id": "u248"
+  "text": "The red house: have! Have breakfast, have lunch, have dinner, have a bath!",
+  "id": "u305"
  },
  {
   "voice": "narrator",
-  "text": "Base, ball. Baseball! One word!",
-  "id": "u249"
+  "text": "The green house: go! Go to school, go home, go to bed!",
+  "id": "u306"
  },
  {
   "voice": "narrator",
-  "text": "Tennis. Two Ns!",
-  "id": "u250"
+  "text": "The blue house: play! Play football, play tennis, play hockey!",
+  "id": "u307"
  },
  {
   "voice": "narrator",
-  "text": "Table tennis. Two words!",
-  "id": "u251"
+  "text": "Be careful! Play football!",
+  "id": "u308"
  },
  {
   "voice": "narrator",
-  "text": "Bad, min, ton. Badminton!",
-  "id": "u252"
- },
- {
-  "voice": "narrator",
-  "text": "Hockey. C and K.",
-  "id": "u253"
- },
- {
-  "voice": "narrator",
-  "text": "Now it's your turn. Open a locker and read!",
-  "id": "u254"
+  "text": "Have, go and play. Now you try!",
+  "id": "u309"
  },
  {
   "voice": "kim",
-  "text": "Tap a locker. Read the word, then tap and listen.",
-  "id": "u255"
+  "text": "Read the words. Have, go or play? Tap the right house!",
+  "id": "u310"
+ },
+ {
+  "voice": "narrator",
+  "text": "Have breakfast, have lunch, have dinner, have a bath!",
+  "id": "u311"
+ },
+ {
+  "voice": "narrator",
+  "text": "Go to school, go home, go to bed!",
+  "id": "u312"
+ },
+ {
+  "voice": "narrator",
+  "text": "Play football, play tennis, play table tennis, play badminton, play hockey!",
+  "id": "u313"
+ },
+ {
+  "voice": "narrator",
+  "text": "This is Kim. She gets up in the morning.",
+  "id": "u314"
+ },
+ {
+  "voice": "narrator",
+  "text": "She has dinner in the evening.",
+  "id": "u315"
+ },
+ {
+  "voice": "narrator",
+  "text": "She plays badminton in the afternoon.",
+  "id": "u316"
+ },
+ {
+  "voice": "narrator",
+  "text": "She doesn't play hockey.",
+  "id": "u317"
+ },
+ {
+  "voice": "narrator",
+  "text": "He or she: gets, has, goes, plays, doesn't play. Now you try!",
+  "id": "u318"
  },
  {
   "voice": "kim",
-  "text": "What's in the locker? Read the words. Tap the right sport!",
-  "id": "u256"
+  "text": "Look and tell me about Kim, Hugo and Mum! He or she? Say the full sentence, like this: She has dinner in the evening!",
+  "id": "u319"
  },
  {
   "voice": "kim",
-  "text": "I play badminton.",
-  "id": "u257"
- },
- {
-  "voice": "narrator",
-  "text": "And Hugo? He plays hockey.",
-  "id": "u258"
- },
- {
-  "voice": "narrator",
-  "text": "And Hugo? He doesn't play badminton.",
-  "id": "u259"
- },
- {
-  "voice": "narrator",
-  "text": "And Kim? She doesn't play tennis.",
-  "id": "u260"
- },
- {
-  "voice": "narrator",
-  "text": "Be careful! He doesn't play. No S after doesn't!",
-  "id": "u261"
- },
- {
-  "voice": "narrator",
-  "text": "He plays. He doesn't play. Now tap and read!",
-  "id": "u262"
- },
- {
-  "voice": "narrator",
-  "text": "I play hockey.",
-  "id": "u263"
- },
- {
-  "voice": "narrator",
-  "text": "He plays hockey.",
-  "id": "u264"
- },
- {
-  "voice": "narrator",
-  "text": "I don't play badminton.",
-  "id": "u265"
- },
- {
-  "voice": "narrator",
-  "text": "He doesn't play badminton.",
-  "id": "u266"
- },
- {
-  "voice": "narrator",
-  "text": "I play tennis.",
-  "id": "u267"
- },
- {
-  "voice": "narrator",
-  "text": "I don't play football.",
-  "id": "u268"
- },
- {
-  "voice": "narrator",
-  "text": "She doesn't play football.",
-  "id": "u269"
+  "text": "Well done! You told me about them all!",
+  "id": "u320"
  },
  {
   "voice": "kim",
-  "text": "Look at the team card. Tick or cross? Tap the word that fits the gap!",
-  "id": "u270"
- },
- {
-  "voice": "narrator",
-  "text": "This is Hugo. He plays basketball. He doesn't play tennis.",
-  "id": "u271"
- },
- {
-  "voice": "narrator",
-  "text": "This is Kim. She plays table tennis. She doesn't play baseball.",
-  "id": "u272"
- },
- {
-  "voice": "narrator",
-  "text": "This is Dad. He plays football. He doesn't play table tennis.",
-  "id": "u273"
+  "text": "Who is it? He or she?",
+  "id": "u321"
  },
  {
   "voice": "kim",
-  "text": "Look at the picture. Tick or cross? Build the sentence!",
-  "id": "u274"
+  "text": "Look! Tell me about this person!",
+  "id": "u322"
  },
  {
   "voice": "kim",
-  "text": "He or she? Plays, with S!",
-  "id": "u275"
+  "text": "Almost! Say: He gets up!",
+  "id": "u323"
  },
  {
   "voice": "kim",
-  "text": "Is it a he or a she? He…",
-  "id": "u276"
- },
- {
-  "voice": "kim",
-  "text": "Is it a he or a she? She…",
-  "id": "u277"
- },
- {
-  "voice": "kim",
-  "text": "Doesn't play! No S after doesn't!",
-  "id": "u278"
- },
- {
-  "voice": "kim",
-  "text": "He or she? Doesn't, not don't!",
-  "id": "u279"
+  "text": "Full sentence, please! He gets up…",
+  "id": "u324"
  },
  {
   "voice": "narrator",
-  "text": "She doesn't play tennis.",
-  "id": "u280"
+  "text": "She has a bath in the evening.",
+  "id": "u325"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: She has!",
+  "id": "u326"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! She has…",
+  "id": "u327"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: He goes!",
+  "id": "u328"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! He goes…",
+  "id": "u329"
  },
  {
   "voice": "narrator",
-  "text": "He doesn't play baseball.",
-  "id": "u281"
+  "text": "He doesn't play tennis.",
+  "id": "u330"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: He doesn't play!",
+  "id": "u331"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! He doesn't play…",
+  "id": "u332"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: She doesn't play!",
+  "id": "u333"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! She doesn't play…",
+  "id": "u334"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: play hockey!",
+  "id": "u335"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the pictures. Read the Monday news. Tap the word that fits the gap!",
+  "id": "u336"
  },
  {
   "voice": "narrator",
+  "text": "Kim gets up in the morning. She goes to school.",
+  "id": "u337"
+ },
+ {
+  "voice": "narrator",
+  "text": "Hugo has lunch at school. He goes home in the afternoon.",
+  "id": "u338"
+ },
+ {
+  "voice": "narrator",
+  "text": "Kim plays badminton in the afternoon. She has dinner in the evening.",
+  "id": "u339"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Build the sentence for the Monday news!",
+  "id": "u340"
+ },
+ {
+  "voice": "kim",
+  "text": "He or she? Look at the end of the verb!",
+  "id": "u341"
+ },
+ {
+  "voice": "narrator",
+  "text": "He has breakfast in the morning.",
+  "id": "u342"
+ },
+ {
+  "voice": "narrator",
+  "text": "She goes home in the afternoon.",
+  "id": "u343"
+ },
+ {
+  "voice": "narrator",
+  "text": "He plays basketball in the evening.",
+  "id": "u344"
+ },
+ {
+  "voice": "narrator",
+  "text": "He has a bath in the evening.",
+  "id": "u345"
+ },
+ {
+  "voice": "narrator",
+  "text": "She doesn't play baseball.",
+  "id": "u346"
+ },
+ {
+  "voice": "narrator",
+  "text": "He doesn't play table tennis.",
+  "id": "u347"
+ },
+ {
+  "voice": "narrator",
+  "text": "Kim and Hugo have dinner. Listen to the questions!",
+  "id": "u348"
+ },
+ {
+  "voice": "narrator",
+  "text": "What do you do in the evening? I have a bath.",
+  "id": "u349"
+ },
+ {
+  "voice": "narrator",
+  "text": "What does Hugo do in the afternoon? He plays football.",
+  "id": "u350"
+ },
+ {
+  "voice": "narrator",
+  "text": "Do you play table tennis? Yes, I do.",
+  "id": "u351"
+ },
+ {
+  "voice": "narrator",
+  "text": "Does Hugo play tennis? No, he doesn't. He plays hockey.",
+  "id": "u352"
+ },
+ {
+  "voice": "narrator",
+  "text": "Listen to the first word: what, do or does!",
+  "id": "u353"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen to the question and the answer. Do they match? Tap tick. No? Tap cross!",
+  "id": "u354"
+ },
+ {
+  "voice": "narrator",
+  "text": "Do you play badminton?",
+  "id": "u355"
+ },
+ {
+  "voice": "narrator",
+  "text": "Does Dad play football?",
+  "id": "u356"
+ },
+ {
+  "voice": "narrator",
+  "text": "Does Kim play baseball?",
+  "id": "u357"
+ },
+ {
+  "voice": "kim",
+  "text": "No, she doesn't.",
+  "id": "u358"
+ },
+ {
+  "voice": "narrator",
+  "text": "What does Hugo do at night?",
+  "id": "u359"
+ },
+ {
+  "voice": "kim",
+  "text": "Let's walk home! Listen to the first word: what, do or does! Look at the picture and answer!",
+  "id": "u360"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! You're home! You can ask and answer!",
+  "id": "u361"
+ },
+ {
+  "voice": "kim",
+  "text": "Do you play hockey?",
+  "id": "u362"
+ },
+ {
+  "voice": "kim",
+  "text": "What does Kim do in the morning?",
+  "id": "u363"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: She goes!",
+  "id": "u364"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! She goes…",
+  "id": "u365"
+ },
+ {
+  "voice": "kim",
   "text": "Does Hugo play hockey?",
-  "id": "u282"
+  "id": "u366"
  },
  {
   "voice": "kim",
-  "text": "Yes, he does.",
-  "id": "u283"
- },
- {
-  "voice": "narrator",
-  "text": "Does Kim play tennis?",
-  "id": "u284"
+  "text": "Say: Yes, he does!",
+  "id": "u367"
  },
  {
   "voice": "kim",
-  "text": "No, she doesn't. She plays badminton.",
-  "id": "u285"
- },
- {
-  "voice": "narrator",
-  "text": "Does Mum play tennis?",
-  "id": "u286"
+  "text": "Do you play baseball?",
+  "id": "u368"
  },
  {
   "voice": "kim",
-  "text": "Yes, she does.",
-  "id": "u287"
+  "text": "Does Mum play football?",
+  "id": "u369"
  },
  {
   "voice": "narrator",
-  "text": "Does Dad play table tennis?",
-  "id": "u288"
+  "text": "No, she doesn't. She plays tennis.",
+  "id": "u370"
  },
  {
   "voice": "kim",
-  "text": "No, he doesn't. He plays baseball.",
-  "id": "u289"
+  "text": "Good! What does she play? Say it too!",
+  "id": "u371"
  },
  {
   "voice": "kim",
-  "text": "Look in the bag. Read the question. Tap the right answer!",
-  "id": "u290"
- },
- {
-  "voice": "narrator",
-  "text": "Does Lily play tennis?",
-  "id": "u291"
- },
- {
-  "voice": "narrator",
-  "text": "Yes, she does.",
-  "id": "u292"
- },
- {
-  "voice": "narrator",
-  "text": "Does Ben play tennis?",
-  "id": "u293"
- },
- {
-  "voice": "narrator",
-  "text": "No, he doesn't. He plays table tennis.",
-  "id": "u294"
- },
- {
-  "voice": "narrator",
-  "text": "Does Mark play football?",
-  "id": "u295"
- },
- {
-  "voice": "narrator",
-  "text": "Yes, he does.",
-  "id": "u296"
- },
- {
-  "voice": "narrator",
-  "text": "Does Dan play baseball?",
-  "id": "u297"
- },
- {
-  "voice": "narrator",
-  "text": "No, he doesn't. He plays basketball.",
-  "id": "u298"
- },
- {
-  "voice": "narrator",
-  "text": "Does Anna play baseball?",
-  "id": "u299"
- },
- {
-  "voice": "narrator",
-  "text": "Does Leo play tennis?",
-  "id": "u300"
- },
- {
-  "voice": "narrator",
-  "text": "No, he doesn't. He plays badminton.",
-  "id": "u301"
+  "text": "Say: No, she doesn't!",
+  "id": "u372"
  }
 ]
