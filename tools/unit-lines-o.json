@@ -1,0 +1,352 @@
+[
+ {
+  "voice": "kim",
+  "text": "Hooray! What a great day at the zoo!",
+  "id": "u001"
+ },
+ {
+  "voice": "narrator",
+  "text": "lion",
+  "id": "u002"
+ },
+ {
+  "voice": "narrator",
+  "text": "tiger",
+  "id": "u003"
+ },
+ {
+  "voice": "narrator",
+  "text": "zebra",
+  "id": "u004"
+ },
+ {
+  "voice": "narrator",
+  "text": "giraffe",
+  "id": "u005"
+ },
+ {
+  "voice": "narrator",
+  "text": "elephant",
+  "id": "u006"
+ },
+ {
+  "voice": "narrator",
+  "text": "hippo",
+  "id": "u007"
+ },
+ {
+  "voice": "narrator",
+  "text": "crocodile",
+  "id": "u008"
+ },
+ {
+  "voice": "narrator",
+  "text": "bear",
+  "id": "u009"
+ },
+ {
+  "voice": "narrator",
+  "text": "polar bear",
+  "id": "u010"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! Grace and Nick are at the zoo. Let's go with them!",
+  "id": "u011"
+ },
+ {
+  "voice": "narrator",
+  "text": "Ssh! What is it?",
+  "id": "u012"
+ },
+ {
+  "voice": "narrator",
+  "text": "Roar! A lion!",
+  "id": "u013"
+ },
+ {
+  "voice": "narrator",
+  "text": "Grrr! A tiger!",
+  "id": "u014"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is it a horse? No! A zebra!",
+  "id": "u015"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look up! A giraffe!",
+  "id": "u016"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the ears! An elephant!",
+  "id": "u017"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the mouth! A hippo!",
+  "id": "u018"
+ },
+ {
+  "voice": "narrator",
+  "text": "Snap, snap! A crocodile!",
+  "id": "u019"
+ },
+ {
+  "voice": "narrator",
+  "text": "Hello, bear! A bear!",
+  "id": "u020"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is it a bear? Look at the snow!",
+  "id": "u021"
+ },
+ {
+  "voice": "narrator",
+  "text": "A polar bear!",
+  "id": "u022"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now it's your turn. Tap an animal!",
+  "id": "u023"
+ },
+ {
+  "voice": "kim",
+  "text": "Tap an animal. Then tap the card and listen.",
+  "id": "u024"
+ },
+ {
+  "voice": "kim",
+  "text": "Let's play! Listen. Then pop the right animal!",
+  "id": "u025"
+ },
+ {
+  "voice": "kim",
+  "text": "Now it's your turn to talk! Look at Nick's photos and say the animal!",
+  "id": "u026"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! You said the zoo animals!",
+  "id": "u027"
+ },
+ {
+  "voice": "narrator",
+  "text": "One tiger. It's a tiger.",
+  "id": "u028"
+ },
+ {
+  "voice": "narrator",
+  "text": "Two tigers. They're tigers.",
+  "id": "u029"
+ },
+ {
+  "voice": "narrator",
+  "text": "One polar bear. It's a polar bear.",
+  "id": "u030"
+ },
+ {
+  "voice": "narrator",
+  "text": "Three polar bears. They're polar bears.",
+  "id": "u031"
+ },
+ {
+  "voice": "narrator",
+  "text": "Be careful! It's an elephant. An elephant!",
+  "id": "u032"
+ },
+ {
+  "voice": "narrator",
+  "text": "One: it's. More: they're, and an S! Now tap and listen!",
+  "id": "u033"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a crocodile.",
+  "id": "u034"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're crocodiles.",
+  "id": "u035"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's an elephant.",
+  "id": "u036"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're elephants.",
+  "id": "u037"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen. Which animal? One or more? Tap the right picture!",
+  "id": "u038"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a lion.",
+  "id": "u039"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're zebras.",
+  "id": "u040"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a giraffe.",
+  "id": "u041"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're tigers.",
+  "id": "u042"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a polar bear.",
+  "id": "u043"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're hippos.",
+  "id": "u044"
+ },
+ {
+  "voice": "kim",
+  "text": "Click! Look at the photo. One or more? Say the full sentence, like this: It's a lion! They're lions!",
+  "id": "u045"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! What great photos!",
+  "id": "u046"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the photo! Tell me!",
+  "id": "u047"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a tiger.",
+  "id": "u048"
+ },
+ {
+  "voice": "kim",
+  "text": "More than one! Say: they're… And don't forget the S!",
+  "id": "u049"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're giraffes.",
+  "id": "u050"
+ },
+ {
+  "voice": "narrator",
+  "text": "Nick has some questions for Grace. Listen!",
+  "id": "u051"
+ },
+ {
+  "voice": "kim",
+  "text": "It's an elephant.",
+  "id": "u052"
+ },
+ {
+  "voice": "kim",
+  "text": "They're giraffes.",
+  "id": "u053"
+ },
+ {
+  "voice": "kim",
+  "text": "It's a hippo.",
+  "id": "u054"
+ },
+ {
+  "voice": "narrator",
+  "text": "What is it? It's… What are they? They're… Now tap and listen!",
+  "id": "u055"
+ },
+ {
+  "voice": "kim",
+  "text": "It's a zebra.",
+  "id": "u056"
+ },
+ {
+  "voice": "kim",
+  "text": "They're polar bears.",
+  "id": "u057"
+ },
+ {
+  "voice": "kim",
+  "text": "It's a tiger.",
+  "id": "u058"
+ },
+ {
+  "voice": "kim",
+  "text": "They're lions.",
+  "id": "u059"
+ },
+ {
+  "voice": "kim",
+  "text": "Nick is very funny today! Look at the picture. Listen to my question and Nick's answer. Is he right? Tap tick. Is he silly? Tap cross!",
+  "id": "u060"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a zebra.",
+  "id": "u061"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a hippo.",
+  "id": "u062"
+ },
+ {
+  "voice": "kim",
+  "text": "Tap the gate and look! Then listen to my question and answer: It's… or They're…!",
+  "id": "u063"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! You can talk about the zoo!",
+  "id": "u064"
+ },
+ {
+  "voice": "kim",
+  "text": "Tap the gate!",
+  "id": "u065"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a bear.",
+  "id": "u066"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: it's an elephant!",
+  "id": "u067"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're polar bears.",
+  "id": "u068"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're bears.",
+  "id": "u069"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're lions.",
+  "id": "u070"
+ }
+]

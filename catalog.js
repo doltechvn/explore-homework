@@ -321,6 +321,18 @@
           { id: "M5", title: "Kim and Hugo's Monday", skills: ["L", "S", "R", "W"], file: "lessons/m5.js", review: true, ready: true, cover: "assets/m5/img/dinner.webp", bg: "assets/m5/img/homes.webp",
             rewards: [kite("moon", "Moon kite"), kite("star", "Star kite"), kite("bat", "Bat kite"), kite("spaceship", "Spaceship kite")] }
         ]
+      },
+      {
+        /* Unit O — My Zoo (map approved 31/12/2026). O2–O5 and the rewards (My Dino Island) come next. */
+        id: "O", title: "At the zoo", nick: "My Zoo", badge: "🦁", ready: true,
+        cover: "assets/o1/img/lion-1.webp", bg: "assets/o1/img/zoo-map.webp",
+        lessons: [
+          { id: "O1", title: "Big animals at the zoo", skills: ["L", "S"], file: "lessons/o1.js", ready: true, cover: "assets/o1/img/elephant-1.webp", bg: "assets/o1/img/gate.webp" },
+          { id: "O2", title: "Read and write: big or small?", skills: ["R", "W"], file: "lessons/o2.js", ready: false },
+          { id: "O3", title: "Small animals at the zoo", skills: ["L", "S"], file: "lessons/o3.js", ready: false },
+          { id: "O4", title: "Read and write: animal riddles", skills: ["R", "W"], file: "lessons/o4.js", ready: false },
+          { id: "O5", title: "Our zoo show", skills: ["L", "S", "R", "W"], file: "lessons/o5.js", review: true, ready: false }
+        ]
       }
     ]
   };
