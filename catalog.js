@@ -15,6 +15,7 @@
   const cart = (id, name) => ({ id, img: "assets/unit-i/cart-" + id + ".webp", name });
   const pet = (id, name) => ({ id, img: "assets/unit-f/pet-" + id + ".webp", name });
   const act = (id, name) => ({ id, img: "assets/unit-j/act-" + id + ".webp", name });
+  const club = (id, name) => ({ id, img: "assets/unit-l/club-" + id + ".webp", name });
   const kite = (id, name) => ({ id, img: "assets/unit-m/kite-" + id + ".webp", name });
   const bld = (id, name) => ({ id, img: "assets/unit-k/bld-" + id + ".webp", name });
   const costume = (id, name) => ({ id, img: "assets/unit-h/costume-" + id + ".webp", name });
@@ -270,6 +271,30 @@
             rewards: [bld("ferriswheel", "Ferris wheel"), bld("merrygoround", "Merry-go-round"), bld("rollercoaster", "Roller coaster"), bld("bouncy", "Bouncy castle")] },
           { id: "K5", title: "Around my town", skills: ["L", "S", "R", "W"], file: "lessons/k5.js", review: true, ready: true, cover: "assets/k5/img/scene-town.webp", bg: "assets/unit-k/bg-k5.webp",
             rewards: [bld("space", "Space centre"), bld("stadium", "Football stadium"), bld("icepalace", "Ice palace"), bld("gingerbread", "Gingerbread house")] }
+        ]
+      },
+      {
+        /* Unit L — My home (map approved 30/12/2026). Rewards = "My Secret Clubhouse": an attic with 5 spots, 1 of 4 things per lesson. */
+        id: "L", title: "My home", nick: "Clubhouse", badge: "🏠", ready: true,
+        cover: "assets/l1/img/scene-house.webp", bg: "assets/unit-l/bg-unit.webp",
+        logo: { img: "assets/unit-l/logo.webp", text: "CLUBHOUSE" },
+        street: { img: "assets/unit-l/street.webp", title: "My Secret Clubhouse",
+          spots: [[12.5, 82], [30.7, 82], [49.6, 82], [68.3, 82], [86.5, 82]], cart: { w: 16, base: 2 } },
+        rewardPrompt: "Pick a thing for your clubhouse!",
+        rewardButton: "ADD TO MY CLUBHOUSE",
+        rewardGoal: "Fill all 5 spots to get the *Clubhouse logo*!",
+        logoSay: "Hooray! What a great party!",
+        lessons: [
+          { id: "L1", title: "Rooms in my home", skills: ["L", "S"], file: "lessons/l1.js", ready: true, cover: "assets/l1/img/scene-house.webp", bg: "assets/unit-l/bg-l1.webp",
+            rewards: [club("hammock", "Hammock"), club("beanbag", "Beanbag"), club("playtent", "Play tent"), club("swing", "Swing")] },
+          { id: "L2", title: "Room signs", skills: ["R", "W"], file: "lessons/l2.js", ready: true, cover: "assets/l1/img/house-down.webp", bg: "assets/unit-l/bg-l2.webp",
+            rewards: [club("telescope", "Telescope"), club("globe", "Globe"), club("cuckoo", "Cuckoo clock"), club("mirror", "Magic mirror")] },
+          { id: "L3", title: "Things in my home", skills: ["L", "S"], file: "lessons/l3.js", ready: true, cover: "assets/l3/img/scene-lorry.webp", bg: "assets/unit-l/bg-l3.webp",
+            rewards: [club("slide", "Slide"), club("ballpit", "Ball pit"), club("trampoline", "Trampoline"), club("tunnel", "Tunnel")] },
+          { id: "L4", title: "The new living room", skills: ["R", "W"], file: "lessons/l4.js", ready: true, cover: "assets/l4/img/home-new.webp", bg: "assets/unit-l/bg-l4.webp",
+            rewards: [club("arcade", "Arcade machine"), club("jukebox", "Jukebox"), club("gumball", "Gumball machine"), club("bubble", "Bubble machine")] },
+          { id: "L5", title: "New home party", skills: ["L", "S", "R", "W"], file: "lessons/l5.js", review: true, ready: true, cover: "assets/l5/img/lr-both.webp", bg: "assets/unit-l/bg-l5.webp",
+            rewards: [club("disco", "Disco ball"), club("fireplace", "Fireplace"), club("trainset", "Train set"), club("dino", "Dinosaur skeleton")] }
         ]
       },
       {

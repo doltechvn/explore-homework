@@ -15,6 +15,8 @@
 | Unit E | E1–E5 + nền + phần thưởng "My Toy Garage" + logo — gộp `origin/main` 2026-12-24 (Thanh duyệt cách gỡ xung đột) và đưa lên `main` cùng ngày — xem SOURCE_OF_TRUTH mục Mốc #13 + Changelog 12-24. Tài liệu `explore-unit-e/` (ngoài git) |
 | Unit J | J1–J5 + nền + phần thưởng "My Talent Show" (hàm `act()` trong `catalog.js`) + logo TALENT SHOW — **đã lên web chính 2026-12-29** (nhánh `unit-j`, Huy) — xem SOURCE_OF_TRUTH Changelog 12-28. Map, script hình, giọng gốc: `explore-unit-j/` (ngoài git, máy Huy). Giọng luôn chạy với `--unit j` |
 | Unit K | K1–K5 + nền + phần thưởng "My Little Town" (hàm `bld()` trong `catalog.js`) + logo LITTLE TOWN — nhánh `unit-k` (Huy), **lên web chính 2026-12-30** — xem SOURCE_OF_TRUTH Changelog 12-29. Map, script hình, giọng gốc: `explore-unit-k/` (ngoài git, máy Huy). Giọng luôn chạy với `--unit k` |
+| Unit L | L1–L5 + nền + phần thưởng "My Secret Clubhouse" (hàm `club()` trong `catalog.js`) + logo CLUBHOUSE — nhánh `unit-l` (Huy), **chưa lên web chính** — xem SOURCE_OF_TRUTH Changelog 12-31. Map, script hình, giọng gốc: `explore-unit-l/` (ngoài git, máy Huy). Giọng luôn chạy với `--unit l` |
+| Unit M | M1–M5 + nền + phần thưởng "My Kite Sky" (hàm `kite()` trong `catalog.js`) + logo MY DAY — nhánh `unit-m` + engine hiện tại đơn `engine-present` (Huy), **chưa lên web chính** — xem SOURCE_OF_TRUTH Changelog 12-30, 12-31. Map, script hình, giọng gốc: `explore-unit-m/` (ngoài git, máy Huy). Giọng luôn chạy với `--unit m` |
 | Unit H | Map đã chốt (mục 3), slide đã tải về máy, **chưa viết code** |
 
 ## 2. Việc kế tiếp (theo thứ tự)
