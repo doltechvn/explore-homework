@@ -1434,7 +1434,9 @@
   /* one spoken answer → lower case, letters / apostrophes only. D1: speech recognition writes numbers as digits ("There is 1 banana",
      "2 hands") and drops the apostrophe ("theres") → words first, so "one" / "two" / "there's" are checked like the spoken words */
   const NUM_W = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
-  const normSay = (t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/\b\d+\b/g, (d) => NUM_W[+d] || d).replace(/\btheres\b/g, "there's").replace(/[^a-z' ]/g, " ") + " ";
+  /* N (opt-in by the lesson: teens: true): 13–20 written as digits too — "There are 15 shells." (without it they are dropped, as before) */
+  const TEEN_W = { 13: "thirteen", 14: "fourteen", 15: "fifteen", 16: "sixteen", 17: "seventeen", 18: "eighteen", 19: "nineteen", 20: "twenty" };
+  const normSay = (t) => " " + t.toLowerCase().replace(/[’`]/g, "'").replace(/\b\d+\b/g, (d) => NUM_W[+d] || (L.teens && TEEN_W[+d]) || d).replace(/\btheres\b/g, "there's").replace(/[^a-z' ]/g, " ") + " ";
   /* they / we / you + are (F1+): speech recognition often writes "they're" as "there're" / "there are" and "we're" as "were" */
   const BE_RX = { he: /\bhe ?'?s\b|\bhe is\b|\bhis\b|\bhes\b/, she: /\bshe ?'?s\b|\bshe is\b|\bshes\b/, it: /\bit ?'?s\b|\bit is\b|\bits\b/, i: /\bi ?'?m\b|\bi am\b|\bim\b|\bam\b/,
     they: /\bthey ?'?re\b|\bthey are\b|\btheyre\b|\bthere are\b|\bthere ?'?re\b|\btheir\b|\bthere\b(?!'s| is\b| isn| was)/,   /* their / there: how speech recognition often writes "they're" (E1 QA) */ we: /\bwe ?'?re\b|\bwe are\b|\bwere\b/, you: /\byou ?'?re\b|\byou are\b|\byoure\b|\byour\b/,
@@ -1555,6 +1557,23 @@
     if (good.length) return !it.ps || judgePS(good, it) === "ok" ? "ok" : "then";
     return alts.some((t) => W.test(normSay(t))) ? "short" : "yn";
   }
+  /* N (opt-in by item.then = [-ing verb, words after it]): the true sentence must follow the "not" —
+   * "He isn't fishing. He's swimming." (item: verb, foods, neg) · "No, she isn't. She's fishing." (item: short).
+   * verdicts: then = no true sentence, or a wrong one · neg = no isn't / aren't / 'm not · who = another person · ing = "isn't fish" · food = another action after the not
+   * (a short answer keeps the verdicts of judgeShort: short / yn) */
+  const THEN_RX = / (?:he|she|it|they|there|i) ?(?:'?s|'?re|'?m|is|are|am)\b| (?:hes|shes|his|theyre|their|there|im)\b/;   /* where the second sentence starts */
+  function judgeThen(alts, it, set) {
+    if (it.short) { const c = judgeShort(alts, it, true, true); if (c !== "ok") return c; }
+    const norm = alts.map((t) => normSay(t).replace(/ +/g, " ")), [v2, f2] = it.then;
+    const says = (t, v, fs) => new RegExp("\\b" + v + "\\b").test(t) && fs.every((f) => L.words[f].say.some((k) => t.includes(k)));
+    /* cut each answer after its "not": [the rest of the not-sentence, the true sentence] */
+    const cut = norm.map((t) => { const m = NEG_RX[it.s].exec(t); if (!m) return null;
+      const rest = t.slice(m.index + m[0].length), k = rest.search(THEN_RX); return k < 0 ? [rest, ""] : [rest.slice(0, k) + " ", rest.slice(k)]; }).filter(Boolean);
+    const first = (p) => !!it.short || says(p[0], it.verb, it.foods);
+    if (!cut.length) return norm.some((t) => ["i", "he", "she", "they"].some((p) => p !== it.s && NEG_RX[p].test(t))) ? "who" : "neg";
+    if (!cut.some(first)) return cut.some((p) => new RegExp("\\b" + it.verb.slice(0, -3).replace(/(.)\1$/, "$1")).test(p[0])) ? "ing" : "food";
+    return cut.some((p) => first(p) && says(p[1], v2, f2) && judgeSentence([p[1]], it.s, f2, [v2], set, false, false) === "ok") ? "ok" : "then";
+  }
   /* any (D5, opt-in by item): a question about the child — "Do you like peas?" → "Yes, I do." and "No, I don't." are both right */
   /* sFull (L, opt-in by step.sFull): the pronoun counts too — "No, she isn't." about Dad is the L1 / L2 STS error ("No, isn't" stays right, as before) —
    * and "No, they're not." is right like "No, she's not." */
@@ -1567,7 +1586,7 @@
     const yes = it.short.startsWith("Yes"), aux = auxOf(it);
     const norm = alts.map(normSay);
     const yn = (t) => (yes ? /\b(yes|yeah|yep)\b/ : /\b(no|nope)\b/).test(t);
-    const sx = it.s === "they" ? "(they|there)" : it.s;   /* B5: speech recognition writes "they are" as "there are" (BE_RX takes it too) */
+    const sx = it.s === "they" || (sFull && it.s === "there") ? "(they|there)" : it.s;   /* N: "No, there aren't." heard as "they aren't" (sFull only) */   /* B5: speech recognition writes "they are" as "there are" (BE_RX takes it too) */
     const tail = (t) => yes ? new RegExp("\\b" + sx + " " + aux + "\\b").test(t)   /* "Yes, she's" is the STS Insights error → not accepted */ && !new RegExp(aux + "n'?t|" + aux + " not").test(t)
                             : new RegExp("\\b" + sx + " (" + aux + "n'?t|" + aux + " not|" + aux + "nt)\\b|\\b" + aux + "n'?t\\b").test(t);
     const notS = (t) => sNot && !yes && aux === "is" && new RegExp("\\b(" + it.s + " ?'?s|" + it.s + "s" + (it.s === "he" ? "|his" : "") + ") not\\b").test(t);
@@ -2076,6 +2095,11 @@
           return c === "ok" ? true : c === "polar" ? "Can or can't? Look again!" : c === "who" ? "Who is it? Look again!" : c === "be" ? "Full sentence, please! Can or can't?"
             : c === "form" ? `Almost! Say: ${it.can ? "can" : "can't"} ${L.words[it.foods[0]].label}!` : it.foodLine || step.foodLine || "Look at the picture again. Try again!";
         }
+        if (it.then) {   /* N: isn't / aren't / No … + the true sentence */
+          const c = judgeThen(alts, it, step.verbSet);
+          return c === "ok" ? true : c === "then" ? it.thenLine || step.thenLine || "Good! What's the true sentence? Say it too!" : c === "short" ? `Say: ${it.short.split(". ")[0].replace(/\.$/, "")}!` : c === "yn" ? it.ynLine || "Yes or no? Look again!"
+            : c === "who" ? step.whoLine || "Who is it? Look again!" : c === "neg" ? step.negLine || "Start with not! Try again!" : c === "ing" ? `Almost! Say: ${it.verb}!` : it.foodLine || step.foodLine || "Look at the picture again. Try again!";
+        }
         /* a short answer has no foods → no verb to check (H5 Let's Play Cards mixes short answers with checkVerb: crashed before) */
         const verbs = step.checkVerb && !it.short ? [...new Set(partsOf(it).map((p) => p.verb))] : null;
         const whoLine = it.whoLine || step.whoLine;   /* per item (G5: the robot) or per step */
@@ -2086,7 +2110,7 @@
         /* pool (D5, opt-in by item): a question about the child — any ONE word of the pool is right ("What fruit do you like?" → "I like mangoes.") */
         if (it.pool && !it.short) { const vs = it.pool.map((f) => judgeSentence(alts, it.s, [f], null, step.verbSet)); v = vs.includes("ok") ? "ok" : vs.includes("be") ? "be" : "food"; }
         /* ing (J3, opt-in by step.ing): the whole -ing word must be heard — "He's play the guitar" → its own hint */
-        if (v === "ok" && step.ing && verbs && !alts.some((t) => judgeSentence([t], it.s, it.foods, verbs, step.verbSet) === "ok" && verbs.every((x) => new RegExp("\\b" + x + "\\b").test(normSay(t))))) return `Almost! Say: ${verbs[0]}!`;
+        if (v === "ok" && step.ing && verbs && !alts.some((t) => judgeSentence([t], it.s, it.foods, verbs, step.verbSet, false, step.polarity ? !!it.neg : undefined) === "ok" && verbs.every((x) => new RegExp("\\b" + x + "\\b").test(normSay(t))))) return `Almost! Say: ${verbs[0]}!`;
         if (v === "ok") return true;
         /* sAlt (B): another subject is right too — "What is this?" → "This is a robot." or "It's a robot." */
         if (!it.short && it.sAlt && it.sAlt.some((s2) => judgeSentence(alts, s2, it.foods, verbs, step.verbSet) === "ok")) return true;
