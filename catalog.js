@@ -15,6 +15,7 @@
   const cart = (id, name) => ({ id, img: "assets/unit-i/cart-" + id + ".webp", name });
   const pet = (id, name) => ({ id, img: "assets/unit-f/pet-" + id + ".webp", name });
   const act = (id, name) => ({ id, img: "assets/unit-j/act-" + id + ".webp", name });
+  const kite = (id, name) => ({ id, img: "assets/unit-m/kite-" + id + ".webp", name });
   const bld = (id, name) => ({ id, img: "assets/unit-k/bld-" + id + ".webp", name });
   const costume = (id, name) => ({ id, img: "assets/unit-h/costume-" + id + ".webp", name });
   const toy = (id, name) => ({ id, img: "assets/unit-e/toy-" + id + ".webp", name });
@@ -272,16 +273,28 @@
         ]
       },
       {
-        /* Unit M — My Day (map approved 30/12/2026). M2–M5, rewards (My Kite Sky), logo and backgrounds come later. */
+        /* Unit M — My Day (map approved 30/12/2026). Kite strings are drawn by code (explore-unit-m/scripts/build_unit_m.py). */
         id: "M", title: "My Day", nick: "My Day", badge: "🪁", ready: true,
         kim: "assets/unit-m/kim/",   /* Kim as in the class pictures of this unit (red T-shirt, hairband) */
         cover: "assets/m1/img/get-up-morning.webp", bg: "assets/m1/img/scene-day.webp",
+        logo: { img: "assets/unit-m/logo.webp", text: "MY DAY" },
+        street: { img: "assets/unit-m/street.webp", title: "My Kite Sky",
+          spots: [[12.5, 80], [30.7, 80], [49.7, 80], [68.3, 80], [86.6, 80]], cart: { w: 18, base: 0.5 } },
+        rewardPrompt: "Pick a kite for your sky!",
+        rewardButton: "FLY IT",
+        rewardGoal: "Fly all 5 kites to get the *My Day logo*!",
+        logoSay: "Hooray! What a great day!",
         lessons: [
-          { id: "M1", title: "My Day", skills: ["L", "S"], file: "lessons/m1.js", ready: true, cover: "assets/m1/img/get-up-morning.webp", bg: "assets/m1/img/scene-day.webp" },
-          { id: "M2", title: "Read and write: Kim and Hugo's day", skills: ["R", "W"], file: "lessons/m2.js", ready: true, cover: "assets/m2/img/hugo-have-breakfast-morning.webp", bg: "assets/m2/img/schoolyard.webp" },
-          { id: "M3", title: "Sports in the park", skills: ["L", "S"], file: "lessons/m3.js", ready: true, cover: "assets/m3/img/hugo-football-afternoon.webp", bg: "assets/m3/img/park.webp" },
-          { id: "M4", title: "Read and write: who plays what?", skills: ["R", "W"], file: "lessons/m4.js", ready: true, cover: "assets/m4/img/hugo-hockey-afternoon.webp", bg: "assets/m4/img/lockers.webp" },
-          { id: "M5", title: "Kim and Hugo's Monday", skills: ["L", "S", "R", "W"], file: "lessons/m5.js", review: true, ready: true, cover: "assets/m5/img/dinner.webp", bg: "assets/m5/img/homes.webp" }
+          { id: "M1", title: "My Day", skills: ["L", "S"], file: "lessons/m1.js", ready: true, cover: "assets/m1/img/get-up-morning.webp", bg: "assets/m1/img/scene-day.webp",
+            rewards: [kite("butterfly", "Butterfly kite"), kite("bee", "Bee kite"), kite("ladybird", "Ladybird kite"), kite("rooster", "Rooster kite")] },
+          { id: "M2", title: "Read and write: Kim and Hugo's day", skills: ["R", "W"], file: "lessons/m2.js", ready: true, cover: "assets/m2/img/hugo-have-breakfast-morning.webp", bg: "assets/m2/img/schoolyard.webp",
+            rewards: [kite("rainbow", "Rainbow kite"), kite("sun", "Sun kite"), kite("cloud", "Cloud kite"), kite("fish", "Fish kite")] },
+          { id: "M3", title: "Sports in the park", skills: ["L", "S"], file: "lessons/m3.js", ready: true, cover: "assets/m3/img/hugo-football-afternoon.webp", bg: "assets/m3/img/park.webp",
+            rewards: [kite("dragon", "Dragon kite"), kite("shark", "Shark kite"), kite("octopus", "Octopus kite"), kite("pirate", "Pirate ship kite")] },
+          { id: "M4", title: "Read and write: who plays what?", skills: ["R", "W"], file: "lessons/m4.js", ready: true, cover: "assets/m4/img/hugo-hockey-afternoon.webp", bg: "assets/m4/img/lockers.webp",
+            rewards: [kite("dinosaur", "Dinosaur kite"), kite("peacock", "Peacock kite"), kite("flamingo", "Flamingo kite"), kite("robot", "Robot kite")] },
+          { id: "M5", title: "Kim and Hugo's Monday", skills: ["L", "S", "R", "W"], file: "lessons/m5.js", review: true, ready: true, cover: "assets/m5/img/dinner.webp", bg: "assets/m5/img/homes.webp",
+            rewards: [kite("moon", "Moon kite"), kite("star", "Star kite"), kite("bat", "Bat kite"), kite("spaceship", "Spaceship kite")] }
         ]
       }
     ]
