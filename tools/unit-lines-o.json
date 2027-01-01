@@ -1,212 +1,322 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! You can read and write animal riddles!",
-  "id": "u184"
+  "text": "Hooray! What a great zoo show!",
+  "id": "u226"
  },
  {
   "voice": "narrator",
-  "text": "monkeys",
-  "id": "u185"
+  "text": "It's a zebra.",
+  "id": "u227"
  },
  {
   "voice": "narrator",
-  "text": "tail",
-  "id": "u186"
+  "text": "It's a bird.",
+  "id": "u228"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're birds.",
+  "id": "u229"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a snake.",
+  "id": "u230"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're snakes.",
+  "id": "u231"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a frog.",
+  "id": "u232"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're frogs.",
+  "id": "u233"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a bee.",
+  "id": "u234"
+ },
+ {
+  "voice": "narrator",
+  "text": "They're bees.",
+  "id": "u235"
  },
  {
   "voice": "kim",
-  "text": "Look! Grace has a zoo album. Let's read the words!",
-  "id": "u187"
+  "text": "Today is the zoo show! Let's see all the animals!",
+  "id": "u236"
  },
  {
   "voice": "narrator",
-  "text": "Bird. I and R!",
-  "id": "u188"
+  "text": "Big animals! Lion, tiger, zebra, giraffe!",
+  "id": "u237"
  },
  {
   "voice": "narrator",
-  "text": "Lizard. Z, then A and R!",
-  "id": "u189"
+  "text": "Elephant, hippo, crocodile, bear, polar bear!",
+  "id": "u238"
  },
  {
   "voice": "narrator",
-  "text": "Spider. S, P, I!",
-  "id": "u190"
+  "text": "Small animals! Monkey, bird, snake, lizard!",
+  "id": "u239"
  },
  {
   "voice": "narrator",
-  "text": "Frog. F and R!",
-  "id": "u191"
+  "text": "Frog, bee, spider!",
+  "id": "u240"
  },
  {
   "voice": "narrator",
-  "text": "Bee. Two Es!",
-  "id": "u192"
+  "text": "One! It's an elephant.",
+  "id": "u241"
  },
  {
   "voice": "narrator",
-  "text": "Snake. Don't forget the E at the end!",
-  "id": "u193"
+  "text": "More than one! They're lions.",
+  "id": "u242"
  },
  {
   "voice": "narrator",
-  "text": "Monkey. E and Y at the end!",
-  "id": "u194"
- },
- {
-  "voice": "narrator",
-  "text": "Three monkeys. Add an S!",
-  "id": "u195"
- },
- {
-  "voice": "narrator",
-  "text": "Tail. A and I!",
-  "id": "u196"
+  "text": "You know all the animals! Now you try!",
+  "id": "u243"
  },
  {
   "voice": "kim",
-  "text": "Look at the photo in Grace's album. Read the words. Tap the right word!",
-  "id": "u197"
+  "text": "Read the word. Is it a big animal or a small animal? Tap the right gate!",
+  "id": "u244"
+ },
+ {
+  "voice": "narrator",
+  "text": "Big animals!",
+  "id": "u245"
+ },
+ {
+  "voice": "narrator",
+  "text": "Small animals!",
+  "id": "u246"
  },
  {
   "voice": "kim",
-  "text": "The word snake is hungry! It ate some letters! Look at the picture. Tap the missing letters!",
-  "id": "u198"
+  "text": "One or more? Listen. Then pop the right picture!",
+  "id": "u247"
  },
  {
   "voice": "kim",
-  "text": "Grace has a riddle for Nick. Let's read it!",
-  "id": "u199"
- },
- {
-  "voice": "narrator",
-  "text": "It's brown.",
-  "id": "u200"
- },
- {
-  "voice": "narrator",
-  "text": "It's brown. It's got a long tail.",
-  "id": "u201"
+  "text": "The letters are mixed up. Look at the animal. Tap the letters in the right order!",
+  "id": "u248"
  },
  {
   "voice": "kim",
-  "text": "It's a monkey!",
-  "id": "u202"
+  "text": "Shh! The show starts now! Look at the animals!",
+  "id": "u249"
  },
  {
   "voice": "narrator",
-  "text": "Be careful! It's got four legs.",
-  "id": "u203"
+  "text": "Wow! It can jump!",
+  "id": "u250"
  },
  {
   "voice": "narrator",
-  "text": "A colour? It's! Legs or a tail? It's got! Now tap and read!",
-  "id": "u204"
+  "text": "Look at the bird! It can fly!",
+  "id": "u251"
+ },
+ {
+  "voice": "narrator",
+  "text": "Be careful! It can fly. After can, no S!",
+  "id": "u252"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's… It's got… It can… Now you try!",
+  "id": "u253"
  },
  {
   "voice": "kim",
-  "text": "Look at the animal. Read Grace's riddle. Tap the word that fits the gap!",
-  "id": "u205"
- },
- {
-  "voice": "narrator",
-  "text": "It's green. It's got four legs. What is it?",
-  "id": "u206"
- },
- {
-  "voice": "narrator",
-  "text": "It's got four legs. It's got a short tail. What is it?",
-  "id": "u207"
- },
- {
-  "voice": "narrator",
-  "text": "It's yellow. It's got six legs. What is it?",
-  "id": "u208"
+  "text": "You are the zoo guide! Look at the animal, listen and say the full sentence, like this: It's green! It's got four legs! It can jump!",
+  "id": "u254"
  },
  {
   "voice": "kim",
-  "text": "Now you write a riddle! Look at the animal. Build the line!",
-  "id": "u209"
+  "text": "Well done! You are a great zoo guide!",
+  "id": "u255"
  },
  {
   "voice": "kim",
-  "text": "Don't forget the S: it's!",
-  "id": "u210"
+  "text": "Big or small? Tell me!",
+  "id": "u256"
  },
  {
   "voice": "kim",
-  "text": "A colour? It's!",
-  "id": "u211"
- },
- {
-  "voice": "kim",
-  "text": "More than one leg: legs, with an S!",
-  "id": "u212"
- },
- {
-  "voice": "kim",
-  "text": "Legs or a tail? It's got!",
-  "id": "u213"
- },
- {
-  "voice": "kim",
-  "text": "A, then long or short, then tail!",
-  "id": "u214"
- },
- {
-  "voice": "kim",
-  "text": "One animal: What is it?",
-  "id": "u215"
- },
- {
-  "voice": "kim",
-  "text": "Now Nick has some questions for Grace!",
-  "id": "u216"
+  "text": "What colour is it?",
+  "id": "u257"
  },
  {
   "voice": "narrator",
-  "text": "Has it got a tail?",
-  "id": "u217"
+  "text": "It's white.",
+  "id": "u258"
+ },
+ {
+  "voice": "kim",
+  "text": "What can it do?",
+  "id": "u259"
  },
  {
   "voice": "narrator",
-  "text": "Has it got a long tail?",
-  "id": "u218"
+  "text": "It can jump.",
+  "id": "u260"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: can jump!",
+  "id": "u261"
  },
  {
   "voice": "narrator",
-  "text": "Be careful! Has it got? Yes, it has.",
-  "id": "u219"
+  "text": "It can fly.",
+  "id": "u262"
+ },
+ {
+  "voice": "kim",
+  "text": "Almost! Say: can fly!",
+  "id": "u263"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the animal. Read Nick's notebook. Tap the word that fits the gap!",
+  "id": "u264"
  },
  {
   "voice": "narrator",
-  "text": "Has it got a short tail?",
-  "id": "u220"
+  "text": "It's big and green. It can swim.",
+  "id": "u265"
  },
  {
   "voice": "narrator",
-  "text": "Has it got two legs?",
-  "id": "u221"
+  "text": "It's small. It's got six legs. It can fly.",
+  "id": "u266"
  },
  {
   "voice": "narrator",
+  "text": "It's got a long tail. It can jump.",
+  "id": "u267"
+ },
+ {
+  "voice": "kim",
+  "text": "Let's make a zoo poster! Look at the picture. Build the sentence!",
+  "id": "u268"
+ },
+ {
+  "voice": "kim",
+  "text": "An elephant! Not a!",
+  "id": "u269"
+ },
+ {
+  "voice": "kim",
+  "text": "One animal: It's!",
+  "id": "u270"
+ },
+ {
+  "voice": "kim",
+  "text": "More than one: They're!",
+  "id": "u271"
+ },
+ {
+  "voice": "kim",
+  "text": "More than one: add an S!",
+  "id": "u272"
+ },
+ {
+  "voice": "kim",
+  "text": "Grace and Nick ask five questions. Listen!",
+  "id": "u273"
+ },
+ {
+  "voice": "narrator",
+  "text": "What is it? It's a giraffe.",
+  "id": "u274"
+ },
+ {
+  "voice": "narrator",
+  "text": "What are they? They're bears.",
+  "id": "u275"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is it big? Yes, it is.",
+  "id": "u276"
+ },
+ {
+  "voice": "narrator",
+  "text": "Has it got a tail? No, it hasn't.",
+  "id": "u277"
+ },
+ {
+  "voice": "narrator",
+  "text": "Can it swim? Yes, it can.",
+  "id": "u278"
+ },
+ {
+  "voice": "narrator",
+  "text": "Listen to the first word. It comes back in the answer!",
+  "id": "u279"
+ },
+ {
+  "voice": "kim",
+  "text": "It's a lizard.",
+  "id": "u280"
+ },
+ {
+  "voice": "kim",
+  "text": "It's a bear.",
+  "id": "u281"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is it green?",
+  "id": "u282"
+ },
+ {
+  "voice": "kim",
+  "text": "Let's find the way out of the zoo! Look at the picture. Listen to the first word and answer!",
+  "id": "u283"
+ },
+ {
+  "voice": "kim",
+  "text": "Hooray! You are out of the zoo! You can ask and answer!",
+  "id": "u284"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a spider.",
+  "id": "u285"
+ },
+ {
+  "voice": "kim",
+  "text": "Is it small?",
+  "id": "u286"
+ },
+ {
+  "voice": "kim",
   "text": "Has it got six legs?",
-  "id": "u222"
+  "id": "u287"
  },
  {
   "voice": "kim",
-  "text": "Look at the animal. Read the question. Tap the right answer!",
-  "id": "u223"
+  "text": "Can it swim?",
+  "id": "u288"
  },
  {
-  "voice": "narrator",
-  "text": "Has it got four legs?",
-  "id": "u224"
- },
- {
-  "voice": "narrator",
-  "text": "Has it got eight legs?",
-  "id": "u225"
+  "voice": "kim",
+  "text": "Say: Yes, it can!",
+  "id": "u289"
  }
 ]

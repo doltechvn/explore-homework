@@ -331,7 +331,7 @@
           { id: "O2", title: "Read and write: big or small?", skills: ["R", "W"], file: "lessons/o2.js", ready: true, cover: "assets/o2/img/elephant-11s.webp", bg: "assets/o2/img/baby-house.webp" },
           { id: "O3", title: "Small animals at the zoo", skills: ["L", "S"], file: "lessons/o3.js", ready: true, cover: "assets/o3/img/monkey-1.webp", bg: "assets/o3/img/small-gate.webp" },
           { id: "O4", title: "Read and write: animal riddles", skills: ["R", "W"], file: "lessons/o4.js", ready: true, cover: "assets/o3/img/lizard-1.webp", bg: "assets/o4/img/bench.webp" },
-          { id: "O5", title: "Our zoo show", skills: ["L", "S", "R", "W"], file: "lessons/o5.js", review: true, ready: false }
+          { id: "O5", title: "Our zoo show", skills: ["L", "S", "R", "W"], file: "lessons/o5.js", review: true, ready: true, cover: "assets/o5/img/frog-jump.webp", bg: "assets/o5/img/zoo.webp" }
         ]
       }
     ]
