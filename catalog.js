@@ -323,14 +323,14 @@
         ]
       },
       {
-        /* Unit N — At the beach (map approved 31/12/2026). N4–N5, the rewards (My Coral Reef) and the logo come next. */
+        /* Unit N — At the beach (map approved 31/12/2026). N5, the rewards (My Coral Reef) and the logo come next. */
         id: "N", title: "At the beach", nick: "Beach Day", badge: "🏖️", ready: true,
         cover: "assets/n1/img/run.webp", bg: "assets/n1/img/beach.webp",
         lessons: [
           { id: "N1", title: "Things at the Beach", skills: ["L", "S"], file: "lessons/n1.js", ready: true, cover: "assets/n1/img/see-shell.webp", bg: "assets/n1/img/beach.webp" },
           { id: "N2", title: "Read and write: Sand, Shells and Water", skills: ["R", "W"], file: "lessons/n2.js", ready: true, cover: "assets/n2/img/say-shells.webp", bg: "assets/n2/img/sand-page.webp" },
           { id: "N3", title: "Fun at the Beach", skills: ["L", "S"], file: "lessons/n3.js", ready: true, cover: "assets/n3/img/tour-0.webp", bg: "assets/n3/img/shore.webp" },
-          { id: "N4", title: "Read and write: Jill's Beach Photos", skills: ["R", "W"], file: "lessons/n4.js", ready: false },
+          { id: "N4", title: "Read and write: Jill's Beach Photos", skills: ["R", "W"], file: "lessons/n4.js", ready: true, cover: "assets/n4/img/jill.webp", bg: "assets/n4/img/beach.webp" },
           { id: "N5", title: "Our Beach Day", skills: ["L", "S", "R", "W"], file: "lessons/n5.js", review: true, ready: false }
         ]
       }
