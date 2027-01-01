@@ -301,11 +301,6 @@
  },
  {
   "voice": "narrator",
-  "text": "It's a zebra.",
-  "id": "u061"
- },
- {
-  "voice": "narrator",
   "text": "It's a hippo.",
   "id": "u062"
  },

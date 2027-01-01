@@ -184,7 +184,7 @@
           /* P1 · Listening — by ear, no text to read. A wrong answer changes the animal only */
           { type: "choose", id: "f-p1", skill: "L", title: "Funny Nick", layout: "mark",
             intro: "Nick is very funny today! Look at the picture. Listen to my question and Nick's answer. Is he right? Tap tick. Is he silly? Tap cross!",
-            items: [nick("lion", 3, "tiger"), nick("zebra", 1), nick("bear", 1, "polar-bear"), nick("crocodile", 3), nick("elephant", 1, "hippo"), nick("giraffe", 3)] },
+            items: [nick("lion", 3, "tiger"), nick("tiger", 1), nick("bear", 1, "polar-bear"), nick("crocodile", 3), nick("elephant", 1, "hippo"), nick("giraffe", 3)] },
 
           /* P2 · Speaking — the gate opens, answer Kim's question */
           { type: "answer", id: "f-p2", skill: "S", title: "Open the gate", style: "garage",
