@@ -1,217 +1,342 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! You can read and write about the zoo!",
-  "id": "u071"
+  "text": "Hooray! You can talk about the small animals!",
+  "id": "u114"
+ },
+ {
+  "voice": "narrator",
+  "text": "monkey",
+  "id": "u115"
+ },
+ {
+  "voice": "narrator",
+  "text": "bird",
+  "id": "u116"
+ },
+ {
+  "voice": "narrator",
+  "text": "snake",
+  "id": "u117"
+ },
+ {
+  "voice": "narrator",
+  "text": "lizard",
+  "id": "u118"
+ },
+ {
+  "voice": "narrator",
+  "text": "frog",
+  "id": "u119"
+ },
+ {
+  "voice": "narrator",
+  "text": "bee",
+  "id": "u120"
+ },
+ {
+  "voice": "narrator",
+  "text": "spider",
+  "id": "u121"
  },
  {
   "voice": "kim",
-  "text": "Beep, beep! Grace and Nick are in the jeep. Let's read the zoo signs!",
-  "id": "u072"
+  "text": "Look! Grace and Nick are at the small zoo. Let's count the legs!",
+  "id": "u122"
  },
  {
   "voice": "narrator",
-  "text": "Zebra. Z, not S!",
-  "id": "u073"
+  "text": "No legs! A snake!",
+  "id": "u123"
  },
  {
   "voice": "narrator",
-  "text": "Giraffe. Two Fs and an E!",
-  "id": "u074"
+  "text": "Two legs, and a banana! A monkey!",
+  "id": "u124"
  },
  {
   "voice": "narrator",
-  "text": "Elephant. P and H!",
-  "id": "u075"
+  "text": "Two legs! A bird!",
+  "id": "u125"
  },
  {
   "voice": "narrator",
-  "text": "Hippo. Two Ps!",
-  "id": "u076"
+  "text": "Four legs! A lizard!",
+  "id": "u126"
  },
  {
   "voice": "narrator",
-  "text": "Crocodile. Two Cs, and an E at the end!",
-  "id": "u077"
+  "text": "Four legs! Jump, jump! A frog!",
+  "id": "u127"
  },
  {
   "voice": "narrator",
-  "text": "Polar bear. Two words!",
-  "id": "u078"
+  "text": "Six legs! Buzz, buzz! A bee!",
+  "id": "u128"
  },
  {
   "voice": "narrator",
-  "text": "Now it's your turn. Tap an animal and read!",
-  "id": "u079"
+  "text": "Wow! Eight legs! A spider!",
+  "id": "u129"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the monkey. A long tail!",
+  "id": "u130"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the bird. A short tail!",
+  "id": "u131"
  },
  {
   "voice": "kim",
-  "text": "Tap an animal. Read the word, then tap and listen.",
-  "id": "u080"
+  "text": "Listen. Where is the animal? Tap the right home!",
+  "id": "u132"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where is the lizard?",
+  "id": "u133"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where is the spider?",
+  "id": "u134"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where is the bird?",
+  "id": "u135"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where is the snake?",
+  "id": "u136"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where is the frog?",
+  "id": "u137"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where is the bee?",
+  "id": "u138"
+ },
+ {
+  "voice": "narrator",
+  "text": "Where is the monkey?",
+  "id": "u139"
  },
  {
   "voice": "kim",
-  "text": "Look at the animal. Read the words. Tap the right sign!",
-  "id": "u081"
+  "text": "Now it's your turn to talk! Look at the photos. Say the animal, a long tail or a short tail!",
+  "id": "u140"
  },
  {
   "voice": "kim",
-  "text": "Oh no! The zoo signs are broken! Look at the animal. Tap the missing letters!",
-  "id": "u082"
+  "text": "Well done! You said the small animals!",
+  "id": "u141"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the spider! It's got eight legs.",
+  "id": "u142"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the lizard! It's got four legs.",
+  "id": "u143"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the monkey! It's got a long tail.",
+  "id": "u144"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the bird! It's got a short tail.",
+  "id": "u145"
+ },
+ {
+  "voice": "narrator",
+  "text": "Be careful! It's got a long tail.",
+  "id": "u146"
+ },
+ {
+  "voice": "narrator",
+  "text": "Legs and tails: it's got! Now tap and listen!",
+  "id": "u147"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's got two legs.",
+  "id": "u148"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's got six legs.",
+  "id": "u149"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's got eight legs.",
+  "id": "u150"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's got a long tail.",
+  "id": "u151"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's got a short tail.",
+  "id": "u152"
  },
  {
   "voice": "kim",
-  "text": "Look! A mummy elephant and a baby elephant!",
-  "id": "u083"
+  "text": "Listen. Count the legs and look at the tails. Tap the right animal!",
+  "id": "u153"
  },
  {
   "voice": "narrator",
-  "text": "Look at the mummy. It's big.",
-  "id": "u084"
- },
- {
-  "voice": "narrator",
-  "text": "It's big. It isn't small.",
-  "id": "u085"
- },
- {
-  "voice": "narrator",
-  "text": "Look at the baby. It's small. It isn't big.",
-  "id": "u086"
- },
- {
-  "voice": "narrator",
-  "text": "Two hippos! They're big. They aren't small.",
-  "id": "u087"
- },
- {
-  "voice": "narrator",
-  "text": "Two baby tigers! They're small. They're orange.",
-  "id": "u088"
- },
- {
-  "voice": "narrator",
-  "text": "Be careful! It's big. No A!",
-  "id": "u089"
- },
- {
-  "voice": "narrator",
-  "text": "One: it isn't. More: they aren't! Now tap and read!",
-  "id": "u090"
- },
- {
-  "voice": "narrator",
-  "text": "It's big.",
-  "id": "u091"
- },
- {
-  "voice": "narrator",
-  "text": "It isn't small.",
-  "id": "u092"
- },
- {
-  "voice": "narrator",
-  "text": "It isn't big.",
-  "id": "u093"
- },
- {
-  "voice": "narrator",
-  "text": "They aren't small.",
-  "id": "u094"
- },
- {
-  "voice": "narrator",
-  "text": "They aren't big.",
-  "id": "u095"
+  "text": "It's got four legs.",
+  "id": "u154"
  },
  {
   "voice": "kim",
-  "text": "Read the sentences. Look at the red arrows. Tap the right picture!",
-  "id": "u096"
- },
- {
-  "voice": "narrator",
-  "text": "It's small. It's brown.",
-  "id": "u097"
- },
- {
-  "voice": "narrator",
-  "text": "It's big. It's green.",
-  "id": "u098"
- },
- {
-  "voice": "narrator",
-  "text": "They're small. They're green.",
-  "id": "u099"
- },
- {
-  "voice": "narrator",
-  "text": "It isn't big. It's orange.",
-  "id": "u100"
- },
- {
-  "voice": "narrator",
-  "text": "They aren't small. They're grey.",
-  "id": "u101"
- },
- {
-  "voice": "narrator",
-  "text": "They're big. They aren't brown.",
-  "id": "u102"
+  "text": "Look closer! Look at the legs or the tail. Say the full sentence, like this: It's got four legs! It's got a long tail!",
+  "id": "u155"
  },
  {
   "voice": "kim",
-  "text": "Look at the red arrows. Read Nick's notes. Tap the word that fits the gap!",
-  "id": "u103"
- },
- {
-  "voice": "narrator",
-  "text": "It's a hippo. It isn't small.",
-  "id": "u104"
- },
- {
-  "voice": "narrator",
-  "text": "They're small. They aren't big.",
-  "id": "u105"
- },
- {
-  "voice": "narrator",
-  "text": "They're brown. They aren't small.",
-  "id": "u106"
+  "text": "Well done! You looked very closely!",
+  "id": "u156"
  },
  {
   "voice": "kim",
-  "text": "Look at the red arrows. One or more? Build the sentence!",
-  "id": "u107"
+  "text": "Look at the legs! Tell me!",
+  "id": "u157"
  },
  {
   "voice": "kim",
-  "text": "One animal: isn't!",
-  "id": "u108"
+  "text": "Look at the tail! Tell me!",
+  "id": "u158"
  },
  {
   "voice": "kim",
-  "text": "No A here. It isn't small!",
-  "id": "u109"
+  "text": "Look at the frog! Tell me about it!",
+  "id": "u159"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's green. It's got four legs.",
+  "id": "u160"
  },
  {
   "voice": "kim",
-  "text": "No S! Big, small: never an S!",
-  "id": "u110"
+  "text": "Look at the spider! Tell me about it!",
+  "id": "u161"
  },
  {
   "voice": "narrator",
-  "text": "It isn't green.",
-  "id": "u111"
+  "text": "It's black. It's got eight legs.",
+  "id": "u162"
  },
  {
   "voice": "narrator",
-  "text": "They aren't orange.",
-  "id": "u112"
+  "text": "Be careful! It's green.",
+  "id": "u163"
  },
  {
   "voice": "narrator",
-  "text": "They are orange.",
-  "id": "u113"
+  "text": "Green? It's! Legs and tails? It's got! Now tap and listen!",
+  "id": "u164"
+ },
+ {
+  "voice": "narrator",
+  "text": "Tell me about it!",
+  "id": "u165"
+ },
+ {
+  "voice": "kim",
+  "text": "It's green. It's got a long tail.",
+  "id": "u166"
+ },
+ {
+  "voice": "kim",
+  "text": "It's big. It's got four legs.",
+  "id": "u167"
+ },
+ {
+  "voice": "kim",
+  "text": "It's small. It's got six legs.",
+  "id": "u168"
+ },
+ {
+  "voice": "kim",
+  "text": "It's brown. It's got a short tail.",
+  "id": "u169"
+ },
+ {
+  "voice": "kim",
+  "text": "Listen to two sentences. Which animal is it? Tap the right one!",
+  "id": "u170"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's green. It's got a long tail.",
+  "id": "u171"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's brown. It's got a short tail.",
+  "id": "u172"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's small. It's got eight legs.",
+  "id": "u173"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's yellow. It's got six legs.",
+  "id": "u174"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's orange. It's got a long tail.",
+  "id": "u175"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's grey. It's got four legs.",
+  "id": "u176"
+ },
+ {
+  "voice": "kim",
+  "text": "Let's race to the frog pond! Look at the animal. Say two sentences, like this: It's green. It's got four legs!",
+  "id": "u177"
+ },
+ {
+  "voice": "kim",
+  "text": "Hooray! You are at the frog pond!",
+  "id": "u178"
+ },
+ {
+  "voice": "kim",
+  "text": "Tell me about it!",
+  "id": "u179"
+ },
+ {
+  "voice": "kim",
+  "text": "Two sentences, please! It's… It's got…",
+  "id": "u180"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's big. It's got a long tail.",
+  "id": "u181"
  }
 ]
