@@ -161,7 +161,7 @@
             intro: "Look at the two photos. Read the beach news. Tap the word that fits the gap!",
             pages: [
               { img: "news-1", text: "There {g-are|g-is,g-am} fourteen shells. There {g-is|g-are,g-am} {g-water|g-waters} in the boat.", line: "There are fourteen shells. There is water in the boat." },
-              { img: "news-2", text: "She is {g-taking|g-take,g-catching} photos. They {g-arent|g-isnt,g-are} fishing.", line: "She is taking photos. They aren't fishing." },
+              { img: "news-2", text: "She's {g-taking|g-take,g-catching} photos. They {g-arent|g-isnt,g-are} fishing.", line: "She's taking photos. They aren't fishing." },
               { img: "news-3", text: "I {g-like|g-amlike,g-likes} {g-flying|g-fly} a kite. I {g-dontlike|g-like,g-notlike} kicking a ball.", line: "I like flying a kite. I don't like kicking a ball." }
             ] },
 
