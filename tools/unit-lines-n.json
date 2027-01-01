@@ -1,282 +1,397 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! Jill's photo album is ready!",
-  "id": "u230"
+  "text": "Hooray! What a great beach day!",
+  "id": "u286"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's a beach day! Look at the sea! Look at the boat!",
+  "id": "u287"
+ },
+ {
+  "voice": "narrator",
+  "text": "Look at the sand! Look at the shells!",
+  "id": "u288"
+ },
+ {
+  "voice": "narrator",
+  "text": "Wow! A jellyfish! And fish!",
+  "id": "u289"
+ },
+ {
+  "voice": "narrator",
+  "text": "Oh no! There is water in the boat!",
+  "id": "u290"
+ },
+ {
+  "voice": "narrator",
+  "text": "The boy is swimming. The man is fishing.",
+  "id": "u291"
+ },
+ {
+  "voice": "narrator",
+  "text": "The boy is kicking a ball.",
+  "id": "u292"
+ },
+ {
+  "voice": "narrator",
+  "text": "The girl is throwing a ball. The boy is catching a ball.",
+  "id": "u293"
+ },
+ {
+  "voice": "narrator",
+  "text": "Mark is flying a kite. Jill is taking photos.",
+  "id": "u294"
+ },
+ {
+  "voice": "narrator",
+  "text": "Things and activities. Now you try!",
+  "id": "u295"
  },
  {
   "voice": "kim",
-  "text": "Jill is making a photo album. Let's read the words!",
-  "id": "u231"
+  "text": "Read the words. Is it a thing, or an activity? Tap the right bucket!",
+  "id": "u296"
  },
  {
   "voice": "narrator",
-  "text": "Swimming. Two Ms!",
-  "id": "u232"
+  "text": "Sand, shell, boat, fish, jellyfish, water. Things!",
+  "id": "u297"
  },
  {
   "voice": "narrator",
-  "text": "Fishing. S and H.",
-  "id": "u233"
+  "text": "Swimming, fishing, flying a kite, taking photos, kicking a ball, catching a ball. Activities!",
+  "id": "u298"
  },
  {
   "voice": "narrator",
-  "text": "Flying a kite. F, L, Y!",
-  "id": "u234"
- },
- {
-  "voice": "narrator",
-  "text": "Taking photos. P and H. Not F!",
-  "id": "u235"
- },
- {
-  "voice": "narrator",
-  "text": "Kicking a ball. C and K.",
-  "id": "u236"
- },
- {
-  "voice": "narrator",
-  "text": "Throwing a ball. T and H.",
-  "id": "u237"
- },
- {
-  "voice": "narrator",
-  "text": "Catching a ball. T, C, H!",
-  "id": "u238"
- },
- {
-  "voice": "narrator",
-  "text": "Now it's your turn. Tap the people and read!",
-  "id": "u239"
+  "text": "Look, now! She's flying a kite.",
+  "id": "u299"
  },
  {
   "voice": "kim",
-  "text": "Tap the people. Read the words, then tap and listen.",
-  "id": "u240"
+  "text": "I like swimming.",
+  "id": "u300"
  },
  {
   "voice": "kim",
-  "text": "Look at Jill's photo. Read the words. Tap the right words!",
-  "id": "u241"
+  "text": "I don't like fishing.",
+  "id": "u301"
+ },
+ {
+  "voice": "narrator",
+  "text": "Be careful! Say: I like swimming!",
+  "id": "u302"
+ },
+ {
+  "voice": "narrator",
+  "text": "I like taking photos. Don't forget I N G!",
+  "id": "u303"
+ },
+ {
+  "voice": "narrator",
+  "text": "Now: is or are! Heart: I like! Cross: I don't like! Now tap and listen!",
+  "id": "u304"
+ },
+ {
+  "voice": "narrator",
+  "text": "She is kicking a ball.",
+  "id": "u305"
+ },
+ {
+  "voice": "narrator",
+  "text": "I like swimming.",
+  "id": "u306"
+ },
+ {
+  "voice": "narrator",
+  "text": "I don't like fishing.",
+  "id": "u307"
  },
  {
   "voice": "kim",
-  "text": "Jill is writing her words. Look at the picture. Tap the missing letters!",
-  "id": "u242"
- },
- {
-  "voice": "narrator",
-  "text": "He is fishing.",
-  "id": "u243"
- },
- {
-  "voice": "narrator",
-  "text": "He isn't swimming.",
-  "id": "u244"
- },
- {
-  "voice": "narrator",
-  "text": "They aren't kicking a ball.",
-  "id": "u245"
- },
- {
-  "voice": "narrator",
-  "text": "Be careful! He isn't fishing. Don't forget I N G!",
-  "id": "u246"
- },
- {
-  "voice": "narrator",
-  "text": "Be careful! They aren't fishing.",
-  "id": "u247"
- },
- {
-  "voice": "narrator",
-  "text": "He or she: is, isn't. They: are, aren't! Now tap and read!",
-  "id": "u248"
- },
- {
-  "voice": "narrator",
-  "text": "He is taking photos.",
-  "id": "u249"
- },
- {
-  "voice": "narrator",
-  "text": "She isn't catching a ball.",
-  "id": "u250"
- },
- {
-  "voice": "narrator",
-  "text": "They aren't swimming.",
-  "id": "u251"
+  "text": "Look and tell me! There is, there are, she's, they're, I like, or I don't like. Say the full sentence!",
+  "id": "u308"
  },
  {
   "voice": "kim",
-  "text": "Look at the two photos. Read Jill's sentences. Tap the word that fits the gap!",
-  "id": "u252"
- },
- {
-  "voice": "narrator",
-  "text": "He is swimming. They aren't swimming.",
-  "id": "u253"
- },
- {
-  "voice": "narrator",
-  "text": "She isn't catching a ball. They are flying a kite.",
-  "id": "u254"
- },
- {
-  "voice": "narrator",
-  "text": "He isn't kicking a ball. She is kicking a ball.",
-  "id": "u255"
+  "text": "Well done! You told me about our beach day!",
+  "id": "u309"
  },
  {
   "voice": "kim",
-  "text": "Look at the photo. What's true? Build the sentence!",
-  "id": "u256"
+  "text": "More things: there are! How many?",
+  "id": "u310"
  },
  {
   "voice": "kim",
-  "text": "Look at the picture again. Is it true?",
-  "id": "u257"
+  "text": "You can't count water. Say: there is water!",
+  "id": "u311"
+ },
+ {
+  "voice": "narrator",
+  "text": "She's taking photos.",
+  "id": "u312"
  },
  {
   "voice": "kim",
-  "text": "Don't forget I N G!",
-  "id": "u258"
- },
- {
-  "voice": "narrator",
-  "text": "He is kicking a ball.",
-  "id": "u259"
+  "text": "Full sentence, please! She's taking…",
+  "id": "u313"
  },
  {
   "voice": "kim",
-  "text": "They? Are, or aren't!",
-  "id": "u260"
+  "text": "What's the action? Don't forget I N G!",
+  "id": "u314"
  },
  {
   "voice": "kim",
-  "text": "Say is, isn't, are or aren't. Not do!",
-  "id": "u261"
- },
- {
-  "voice": "narrator",
-  "text": "They aren't fishing.",
-  "id": "u262"
- },
- {
-  "voice": "narrator",
-  "text": "She isn't throwing a ball.",
-  "id": "u263"
+  "text": "Look! A heart, or a cross? I like, or I don't like?",
+  "id": "u315"
  },
  {
   "voice": "kim",
-  "text": "He or she? Is, or isn't!",
-  "id": "u264"
+  "text": "Look at the heart! Say: I like!",
+  "id": "u316"
  },
  {
   "voice": "narrator",
-  "text": "She is taking photos.",
-  "id": "u265"
- },
- {
-  "voice": "narrator",
-  "text": "Mark and Jill are playing a game. Mark asks. Jill answers!",
-  "id": "u266"
- },
- {
-  "voice": "narrator",
-  "text": "Is she swimming?",
-  "id": "u267"
+  "text": "I like flying a kite.",
+  "id": "u317"
  },
  {
   "voice": "kim",
-  "text": "No, she isn't. She's fishing.",
-  "id": "u268"
+  "text": "Look at the cross! Say: I don't like!",
+  "id": "u318"
  },
  {
   "voice": "narrator",
+  "text": "I don't like kicking a ball.",
+  "id": "u319"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the two photos. Read the beach news. Tap the word that fits the gap!",
+  "id": "u320"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are fourteen shells. There is water in the boat.",
+  "id": "u321"
+ },
+ {
+  "voice": "narrator",
+  "text": "She is taking photos. They aren't fishing.",
+  "id": "u322"
+ },
+ {
+  "voice": "narrator",
+  "text": "I like flying a kite. I don't like kicking a ball.",
+  "id": "u323"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the picture. Build the sentence about the beach!",
+  "id": "u324"
+ },
+ {
+  "voice": "kim",
+  "text": "More than one? There are!",
+  "id": "u325"
+ },
+ {
+  "voice": "kim",
+  "text": "More than one? Look at the S!",
+  "id": "u326"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are twenty balls.",
+  "id": "u327"
+ },
+ {
+  "voice": "kim",
+  "text": "Just one, or can't count it? There is!",
+  "id": "u328"
+ },
+ {
+  "voice": "kim",
+  "text": "You can't count sand. No A!",
+  "id": "u329"
+ },
+ {
+  "voice": "narrator",
+  "text": "There is sand in the hat.",
+  "id": "u330"
+ },
+ {
+  "voice": "kim",
+  "text": "He or she? Is!",
+  "id": "u331"
+ },
+ {
+  "voice": "narrator",
+  "text": "She is throwing a ball.",
+  "id": "u332"
+ },
+ {
+  "voice": "kim",
+  "text": "Say: I like! Not: I am like!",
+  "id": "u333"
+ },
+ {
+  "voice": "narrator",
+  "text": "I like taking photos.",
+  "id": "u334"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the cross! I don't like!",
+  "id": "u335"
+ },
+ {
+  "voice": "narrator",
+  "text": "I don't like catching a ball.",
+  "id": "u336"
+ },
+ {
+  "voice": "narrator",
+  "text": "Mark and Jill are at the beach. Listen to the questions!",
+  "id": "u337"
+ },
+ {
+  "voice": "narrator",
+  "text": "How many shells are there? There are twelve shells.",
+  "id": "u338"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is there a boat? Yes, there is.",
+  "id": "u339"
+ },
+ {
+  "voice": "narrator",
+  "text": "What is he doing? He's fishing.",
+  "id": "u340"
+ },
+ {
+  "voice": "narrator",
+  "text": "Are they swimming? No, they aren't. They're flying a kite.",
+  "id": "u341"
+ },
+ {
+  "voice": "narrator",
+  "text": "What do you like doing? I like swimming.",
+  "id": "u342"
+ },
+ {
+  "voice": "narrator",
+  "text": "Listen to the first word! Now you try!",
+  "id": "u343"
+ },
+ {
+  "voice": "kim",
+  "text": "There are fifteen fish.",
+  "id": "u344"
+ },
+ {
+  "voice": "narrator",
+  "text": "Is she fishing?",
+  "id": "u345"
+ },
+ {
+  "voice": "kim",
+  "text": "No, she isn't. She's flying a kite.",
+  "id": "u346"
+ },
+ {
+  "voice": "kim",
+  "text": "Yes, they do.",
+  "id": "u347"
+ },
+ {
+  "voice": "narrator",
+  "text": "What do you like doing?",
+  "id": "u348"
+ },
+ {
+  "voice": "kim",
+  "text": "I like taking photos.",
+  "id": "u349"
+ },
+ {
+  "voice": "kim",
+  "text": "I'm swimming.",
+  "id": "u350"
+ },
+ {
+  "voice": "kim",
+  "text": "Let's walk home! Look at the picture. Listen to my question and answer!",
+  "id": "u351"
+ },
+ {
+  "voice": "kim",
+  "text": "Well done! You're home! What a great beach day!",
+  "id": "u352"
+ },
+ {
+  "voice": "narrator",
+  "text": "There are sixteen kites.",
+  "id": "u353"
+ },
+ {
+  "voice": "kim",
+  "text": "Is there a hat?",
+  "id": "u354"
+ },
+ {
+  "voice": "kim",
+  "text": "Say: Yes, there is!",
+  "id": "u355"
+ },
+ {
+  "voice": "narrator",
+  "text": "He's kicking a ball.",
+  "id": "u356"
+ },
+ {
+  "voice": "kim",
+  "text": "Full sentence, please! He's kicking…",
+  "id": "u357"
+ },
+ {
+  "voice": "kim",
+  "text": "Are there boats?",
+  "id": "u358"
+ },
+ {
+  "voice": "kim",
+  "text": "Say: No, there aren't!",
+  "id": "u359"
+ },
+ {
+  "voice": "kim",
   "text": "Are they flying a kite?",
-  "id": "u269"
- },
- {
-  "voice": "narrator",
-  "text": "Jill, are you swimming?",
-  "id": "u270"
+  "id": "u360"
  },
  {
   "voice": "kim",
-  "text": "No, I'm not. I'm taking photos.",
-  "id": "u271"
- },
- {
-  "voice": "narrator",
-  "text": "Is he? Is she? Are they? Now tap and read!",
-  "id": "u272"
- },
- {
-  "voice": "narrator",
-  "text": "Is she flying a kite?",
-  "id": "u273"
- },
- {
-  "voice": "narrator",
-  "text": "Is he swimming?",
-  "id": "u274"
- },
- {
-  "voice": "kim",
-  "text": "No, he isn't. He's taking photos.",
-  "id": "u275"
- },
- {
-  "voice": "narrator",
-  "text": "Are they kicking a ball?",
-  "id": "u276"
- },
- {
-  "voice": "kim",
-  "text": "No, they aren't. They're fishing.",
-  "id": "u277"
- },
- {
-  "voice": "narrator",
   "text": "Is she catching a ball?",
-  "id": "u278"
+  "id": "u361"
  },
  {
   "voice": "kim",
-  "text": "Look with Mark! Read the question. Tap the right answer!",
-  "id": "u279"
+  "text": "What do you like doing?",
+  "id": "u362"
  },
  {
-  "voice": "narrator",
-  "text": "Is he fishing?",
-  "id": "u280"
+  "voice": "kim",
+  "text": "Start with: I like!",
+  "id": "u363"
  },
  {
-  "voice": "narrator",
-  "text": "No, she isn't. She's throwing a ball.",
-  "id": "u281"
- },
- {
-  "voice": "narrator",
-  "text": "Are they swimming?",
-  "id": "u282"
- },
- {
-  "voice": "narrator",
-  "text": "No, she isn't. She's taking photos.",
-  "id": "u283"
- },
- {
-  "voice": "narrator",
-  "text": "No, they aren't. They're flying a kite.",
-  "id": "u284"
- },
- {
-  "voice": "narrator",
-  "text": "Jill, are you taking photos?",
-  "id": "u285"
+  "voice": "kim",
+  "text": "Say: I like! Then a beach activity with I N G!",
+  "id": "u364"
  }
 ]
