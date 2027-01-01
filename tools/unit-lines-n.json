@@ -1,422 +1,292 @@
 [
  {
   "voice": "kim",
-  "text": "Hooray! What a great day at the beach!",
-  "id": "u001"
+  "text": "Hooray! You can read and write at the beach!",
+  "id": "u085"
  },
  {
   "voice": "narrator",
-  "text": "sea",
-  "id": "u002"
+  "text": "water",
+  "id": "u086"
  },
  {
   "voice": "narrator",
-  "text": "sand",
-  "id": "u003"
+  "text": "ball",
+  "id": "u087"
  },
  {
   "voice": "narrator",
-  "text": "shell",
-  "id": "u004"
- },
- {
-  "voice": "narrator",
-  "text": "boat",
-  "id": "u005"
- },
- {
-  "voice": "narrator",
-  "text": "jellyfish",
-  "id": "u006"
+  "text": "hat",
+  "id": "u088"
  },
  {
   "voice": "kim",
-  "text": "Good morning! Look! Mark and Jill are at the beach!",
-  "id": "u007"
+  "text": "Look! Words in the sand! Read them, quick! Here comes the sea!",
+  "id": "u089"
  },
  {
   "voice": "narrator",
-  "text": "Ooh, it's warm! It's sand!",
-  "id": "u008"
+  "text": "Sea. E and A.",
+  "id": "u090"
  },
  {
   "voice": "narrator",
-  "text": "Look at the big blue water! It's the sea!",
-  "id": "u009"
+  "text": "Shell. S and H. Two Ls!",
+  "id": "u091"
  },
  {
   "voice": "narrator",
-  "text": "What's this? It's a shell!",
-  "id": "u010"
+  "text": "Boat. O and A.",
+  "id": "u092"
  },
  {
   "voice": "narrator",
-  "text": "Look over there! It's a boat!",
-  "id": "u011"
+  "text": "Fish. S and H again!",
+  "id": "u093"
  },
  {
   "voice": "narrator",
-  "text": "Splash! It's a fish!",
-  "id": "u012"
+  "text": "A new word! Water. E and R.",
+  "id": "u094"
  },
  {
   "voice": "narrator",
-  "text": "Oh no! Be careful, Jill! It's a jellyfish!",
-  "id": "u013"
+  "text": "Thirteen, fourteen, fifteen. Look: teen, teen, teen!",
+  "id": "u095"
+ },
+ {
+  "voice": "narrator",
+  "text": "Eleven, twelve, twenty. No teen here!",
+  "id": "u096"
  },
  {
   "voice": "kim",
-  "text": "Now it's your turn to talk! Look at the picture. What is it? Say the word!",
-  "id": "u014"
+  "text": "Look at the picture and count! Read the notes from the bottle. Tap the right note!",
+  "id": "u097"
+ },
+ {
+  "voice": "narrator",
+  "text": "Sixteen shells.",
+  "id": "u098"
+ },
+ {
+  "voice": "narrator",
+  "text": "Eleven boats.",
+  "id": "u099"
+ },
+ {
+  "voice": "narrator",
+  "text": "Nineteen fish.",
+  "id": "u100"
+ },
+ {
+  "voice": "narrator",
+  "text": "Fourteen jellyfish.",
+  "id": "u101"
+ },
+ {
+  "voice": "narrator",
+  "text": "Twenty balls.",
+  "id": "u102"
+ },
+ {
+  "voice": "narrator",
+  "text": "Fifteen kites.",
+  "id": "u103"
+ },
+ {
+  "voice": "narrator",
+  "text": "Twelve hats.",
+  "id": "u104"
+ },
+ {
+  "voice": "narrator",
+  "text": "Thirteen boats.",
+  "id": "u105"
  },
  {
   "voice": "kim",
-  "text": "Look at the picture. Say it!",
-  "id": "u015"
- },
- {
-  "voice": "kim",
-  "text": "Well done! You know the beach words!",
-  "id": "u016"
+  "text": "Oh no! The sea took some letters! Look at the picture. Tap the missing letters!",
+  "id": "u106"
  },
  {
   "voice": "narrator",
-  "text": "Jill has lots of shells. Let's count with Jill!",
-  "id": "u017"
+  "text": "Look, Mark! There are twelve shells!",
+  "id": "u107"
  },
  {
   "voice": "narrator",
-  "text": "Eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty!",
-  "id": "u018"
+  "text": "There is a boat.",
+  "id": "u108"
  },
  {
   "voice": "narrator",
-  "text": "There is a ball.",
-  "id": "u019"
+  "text": "One, two, three. You can count shells!",
+  "id": "u109"
  },
  {
   "voice": "narrator",
-  "text": "There are sixteen shells.",
-  "id": "u020"
+  "text": "Look! There is sand in the hat!",
+  "id": "u110"
  },
  {
   "voice": "narrator",
-  "text": "There are twelve fish. Not fishes!",
-  "id": "u021"
+  "text": "One, two… Oh no! You can't count sand!",
+  "id": "u111"
  },
  {
   "voice": "narrator",
-  "text": "There are fourteen jellyfish.",
-  "id": "u022"
+  "text": "Oh no! There is water! You can't count water.",
+  "id": "u112"
  },
  {
   "voice": "narrator",
-  "text": "One thing: there is. More things: there are! Now tap and listen!",
-  "id": "u023"
+  "text": "Be careful! There is sand. No A, no number, no S!",
+  "id": "u113"
  },
  {
   "voice": "narrator",
-  "text": "thirteen",
-  "id": "u024"
+  "text": "Can you count it? Now tap and read!",
+  "id": "u114"
  },
  {
   "voice": "narrator",
-  "text": "fourteen",
-  "id": "u025"
- },
- {
-  "voice": "narrator",
-  "text": "fifteen",
-  "id": "u026"
- },
- {
-  "voice": "narrator",
-  "text": "sixteen",
-  "id": "u027"
- },
- {
-  "voice": "narrator",
-  "text": "seventeen",
-  "id": "u028"
- },
- {
-  "voice": "narrator",
-  "text": "eighteen",
-  "id": "u029"
- },
- {
-  "voice": "narrator",
-  "text": "nineteen",
-  "id": "u030"
- },
- {
-  "voice": "narrator",
-  "text": "twenty",
-  "id": "u031"
- },
- {
-  "voice": "narrator",
-  "text": "There are thirteen boats.",
-  "id": "u032"
- },
- {
-  "voice": "narrator",
-  "text": "There are eleven fish.",
-  "id": "u033"
- },
- {
-  "voice": "narrator",
-  "text": "There are twelve jellyfish.",
-  "id": "u034"
- },
- {
-  "voice": "kim",
-  "text": "Let's take photos! Listen. What is it? How many? Tap the right photo!",
-  "id": "u035"
- },
- {
-  "voice": "narrator",
-  "text": "There are twenty shells.",
-  "id": "u036"
- },
- {
-  "voice": "narrator",
-  "text": "There are thirteen jellyfish.",
-  "id": "u037"
- },
- {
-  "voice": "narrator",
-  "text": "There are fifteen boats.",
-  "id": "u038"
- },
- {
-  "voice": "narrator",
-  "text": "There are nineteen kites.",
-  "id": "u039"
- },
- {
-  "voice": "narrator",
-  "text": "There are eighteen fish.",
-  "id": "u040"
- },
- {
-  "voice": "kim",
-  "text": "Look at the picture and count! Start with there is or there are!",
-  "id": "u041"
- },
- {
-  "voice": "kim",
-  "text": "Well done! You can count the beach!",
-  "id": "u042"
- },
- {
-  "voice": "kim",
-  "text": "Look again! What is it? How many?",
-  "id": "u043"
- },
- {
-  "voice": "kim",
-  "text": "What's in the picture?",
-  "id": "u044"
- },
- {
-  "voice": "kim",
-  "text": "One thing: there is. More things: there are! Try again!",
-  "id": "u045"
- },
- {
-  "voice": "narrator",
-  "text": "There are twelve shells.",
-  "id": "u046"
- },
- {
-  "voice": "narrator",
-  "text": "There are nineteen fish.",
-  "id": "u047"
- },
- {
-  "voice": "narrator",
-  "text": "There is a kite.",
-  "id": "u048"
- },
- {
-  "voice": "narrator",
-  "text": "There are fourteen boats.",
-  "id": "u049"
- },
- {
-  "voice": "narrator",
-  "text": "There are eleven jellyfish.",
-  "id": "u050"
- },
- {
-  "voice": "narrator",
-  "text": "There are seventeen balls.",
-  "id": "u051"
- },
- {
-  "voice": "narrator",
-  "text": "The sun is very big! Mark can't see. He asks Jill.",
-  "id": "u052"
- },
- {
-  "voice": "narrator",
-  "text": "How many boats are there?",
-  "id": "u053"
- },
- {
-  "voice": "kim",
-  "text": "There are eleven boats.",
-  "id": "u054"
- },
- {
-  "voice": "kim",
-  "text": "There are twelve fish.",
-  "id": "u055"
- },
- {
-  "voice": "narrator",
-  "text": "How many balls are there?",
-  "id": "u056"
- },
- {
-  "voice": "kim",
-  "text": "There is a ball.",
-  "id": "u057"
- },
- {
-  "voice": "narrator",
-  "text": "How many? There is, or there are! Now tap and listen!",
-  "id": "u058"
- },
- {
-  "voice": "narrator",
-  "text": "How many shells are there?",
-  "id": "u059"
- },
- {
-  "voice": "kim",
   "text": "There are nineteen shells.",
-  "id": "u060"
+  "id": "u115"
  },
  {
   "voice": "narrator",
-  "text": "How many kites are there?",
-  "id": "u061"
+  "text": "There is sand.",
+  "id": "u116"
+ },
+ {
+  "voice": "narrator",
+  "text": "There is water.",
+  "id": "u117"
  },
  {
   "voice": "kim",
+  "text": "Look at the picture and read the word. Can you count it? Tap the right box!",
+  "id": "u118"
+ },
+ {
+  "voice": "narrator",
+  "text": "Boats, shells, fish. You can count them!",
+  "id": "u119"
+ },
+ {
+  "voice": "narrator",
+  "text": "Sand and water. You can't count them!",
+  "id": "u120"
+ },
+ {
+  "voice": "kim",
+  "text": "Jill is writing a postcard. Look at the picture. Build the sentence!",
+  "id": "u121"
+ },
+ {
+  "voice": "kim",
+  "text": "One thing: there is!",
+  "id": "u122"
+ },
+ {
+  "voice": "kim",
+  "text": "More than one: there are!",
+  "id": "u123"
+ },
+ {
+  "voice": "kim",
+  "text": "More than one! Don't forget the S!",
+  "id": "u124"
+ },
+ {
+  "voice": "kim",
+  "text": "You can't count sand. There is!",
+  "id": "u125"
+ },
+ {
+  "voice": "kim",
+  "text": "You can't count it. No A!",
+  "id": "u126"
+ },
+ {
+  "voice": "narrator",
+  "text": "There is sand in the boat.",
+  "id": "u127"
+ },
+ {
+  "voice": "kim",
+  "text": "No S! One jellyfish, two jellyfish!",
+  "id": "u128"
+ },
+ {
+  "voice": "kim",
+  "text": "You can't count water. There is!",
+  "id": "u129"
+ },
+ {
+  "voice": "kim",
+  "text": "You can't count water. No S!",
+  "id": "u130"
+ },
+ {
+  "voice": "narrator",
   "text": "There are seventeen kites.",
-  "id": "u062"
+  "id": "u131"
  },
  {
   "voice": "narrator",
-  "text": "How many jellyfish are there?",
-  "id": "u063"
- },
- {
-  "voice": "kim",
-  "text": "There are fourteen jellyfish.",
-  "id": "u064"
+  "text": "Is there a boat?",
+  "id": "u132"
  },
  {
   "voice": "narrator",
-  "text": "How many hats are there?",
-  "id": "u065"
- },
- {
-  "voice": "kim",
-  "text": "There is a hat.",
-  "id": "u066"
- },
- {
-  "voice": "kim",
-  "text": "Mark is counting in the sun! Look at the picture and count. Listen to Mark. Is he right? Tap tick. Is he silly? Tap cross!",
-  "id": "u067"
- },
- {
-  "voice": "kim",
-  "text": "How many hats are there?",
-  "id": "u068"
+  "text": "Is there a kite?",
+  "id": "u133"
  },
  {
   "voice": "narrator",
-  "text": "There are twenty hats.",
-  "id": "u069"
- },
- {
-  "voice": "kim",
-  "text": "How many boats are there?",
-  "id": "u070"
+  "text": "Are there shells?",
+  "id": "u134"
  },
  {
   "voice": "narrator",
-  "text": "There are eleven boats.",
-  "id": "u071"
- },
- {
-  "voice": "kim",
-  "text": "How many shells are there?",
-  "id": "u072"
+  "text": "Are there jellyfish?",
+  "id": "u135"
  },
  {
   "voice": "narrator",
-  "text": "There are thirteen shells.",
-  "id": "u073"
- },
- {
-  "voice": "kim",
-  "text": "How many balls are there?",
-  "id": "u074"
+  "text": "Yes, there is.",
+  "id": "u136"
  },
  {
   "voice": "narrator",
-  "text": "There are sixteen balls.",
-  "id": "u075"
- },
- {
-  "voice": "kim",
-  "text": "How many kites are there?",
-  "id": "u076"
- },
- {
-  "voice": "kim",
-  "text": "Tap the door and look! Then listen to my question. Count and answer: there is, or there are!",
-  "id": "u077"
+  "text": "Yes, there are.",
+  "id": "u137"
  },
  {
   "voice": "narrator",
-  "text": "There are eighteen shells.",
-  "id": "u078"
+  "text": "Are there kites?",
+  "id": "u138"
  },
  {
   "voice": "narrator",
-  "text": "There are fifteen fish.",
-  "id": "u079"
+  "text": "No, there aren't.",
+  "id": "u139"
  },
  {
   "voice": "narrator",
-  "text": "There is a hat.",
-  "id": "u080"
+  "text": "Is there a ball?",
+  "id": "u140"
  },
  {
   "voice": "narrator",
-  "text": "There are sixteen boats.",
-  "id": "u081"
- },
- {
-  "voice": "kim",
-  "text": "How many jellyfish are there?",
-  "id": "u082"
+  "text": "No, there isn't.",
+  "id": "u141"
  },
  {
   "voice": "narrator",
-  "text": "There are twenty jellyfish.",
-  "id": "u083"
- },
- {
-  "voice": "narrator",
-  "text": "There are fourteen kites.",
-  "id": "u084"
+  "text": "Are there hats?",
+  "id": "u142"
  }
 ]
