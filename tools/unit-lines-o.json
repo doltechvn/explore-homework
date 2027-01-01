@@ -1,12 +1,212 @@
 [
  {
-  "voice": "narrator",
-  "text": "a long tail",
-  "id": "u182"
+  "voice": "kim",
+  "text": "Hooray! You can read and write animal riddles!",
+  "id": "u184"
  },
  {
   "voice": "narrator",
-  "text": "a short tail",
-  "id": "u183"
+  "text": "monkeys",
+  "id": "u185"
+ },
+ {
+  "voice": "narrator",
+  "text": "tail",
+  "id": "u186"
+ },
+ {
+  "voice": "kim",
+  "text": "Look! Grace has a zoo album. Let's read the words!",
+  "id": "u187"
+ },
+ {
+  "voice": "narrator",
+  "text": "Bird. I and R!",
+  "id": "u188"
+ },
+ {
+  "voice": "narrator",
+  "text": "Lizard. Z, then A and R!",
+  "id": "u189"
+ },
+ {
+  "voice": "narrator",
+  "text": "Spider. S, P, I!",
+  "id": "u190"
+ },
+ {
+  "voice": "narrator",
+  "text": "Frog. F and R!",
+  "id": "u191"
+ },
+ {
+  "voice": "narrator",
+  "text": "Bee. Two Es!",
+  "id": "u192"
+ },
+ {
+  "voice": "narrator",
+  "text": "Snake. Don't forget the E at the end!",
+  "id": "u193"
+ },
+ {
+  "voice": "narrator",
+  "text": "Monkey. E and Y at the end!",
+  "id": "u194"
+ },
+ {
+  "voice": "narrator",
+  "text": "Three monkeys. Add an S!",
+  "id": "u195"
+ },
+ {
+  "voice": "narrator",
+  "text": "Tail. A and I!",
+  "id": "u196"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the photo in Grace's album. Read the words. Tap the right word!",
+  "id": "u197"
+ },
+ {
+  "voice": "kim",
+  "text": "The word snake is hungry! It ate some letters! Look at the picture. Tap the missing letters!",
+  "id": "u198"
+ },
+ {
+  "voice": "kim",
+  "text": "Grace has a riddle for Nick. Let's read it!",
+  "id": "u199"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's brown.",
+  "id": "u200"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's brown. It's got a long tail.",
+  "id": "u201"
+ },
+ {
+  "voice": "kim",
+  "text": "It's a monkey!",
+  "id": "u202"
+ },
+ {
+  "voice": "narrator",
+  "text": "Be careful! It's got four legs.",
+  "id": "u203"
+ },
+ {
+  "voice": "narrator",
+  "text": "A colour? It's! Legs or a tail? It's got! Now tap and read!",
+  "id": "u204"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the animal. Read Grace's riddle. Tap the word that fits the gap!",
+  "id": "u205"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's green. It's got four legs. What is it?",
+  "id": "u206"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's got four legs. It's got a short tail. What is it?",
+  "id": "u207"
+ },
+ {
+  "voice": "narrator",
+  "text": "It's yellow. It's got six legs. What is it?",
+  "id": "u208"
+ },
+ {
+  "voice": "kim",
+  "text": "Now you write a riddle! Look at the animal. Build the line!",
+  "id": "u209"
+ },
+ {
+  "voice": "kim",
+  "text": "Don't forget the S: it's!",
+  "id": "u210"
+ },
+ {
+  "voice": "kim",
+  "text": "A colour? It's!",
+  "id": "u211"
+ },
+ {
+  "voice": "kim",
+  "text": "More than one leg: legs, with an S!",
+  "id": "u212"
+ },
+ {
+  "voice": "kim",
+  "text": "Legs or a tail? It's got!",
+  "id": "u213"
+ },
+ {
+  "voice": "kim",
+  "text": "A, then long or short, then tail!",
+  "id": "u214"
+ },
+ {
+  "voice": "kim",
+  "text": "One animal: What is it?",
+  "id": "u215"
+ },
+ {
+  "voice": "kim",
+  "text": "Now Nick has some questions for Grace!",
+  "id": "u216"
+ },
+ {
+  "voice": "narrator",
+  "text": "Has it got a tail?",
+  "id": "u217"
+ },
+ {
+  "voice": "narrator",
+  "text": "Has it got a long tail?",
+  "id": "u218"
+ },
+ {
+  "voice": "narrator",
+  "text": "Be careful! Has it got? Yes, it has.",
+  "id": "u219"
+ },
+ {
+  "voice": "narrator",
+  "text": "Has it got a short tail?",
+  "id": "u220"
+ },
+ {
+  "voice": "narrator",
+  "text": "Has it got two legs?",
+  "id": "u221"
+ },
+ {
+  "voice": "narrator",
+  "text": "Has it got six legs?",
+  "id": "u222"
+ },
+ {
+  "voice": "kim",
+  "text": "Look at the animal. Read the question. Tap the right answer!",
+  "id": "u223"
+ },
+ {
+  "voice": "narrator",
+  "text": "Has it got four legs?",
+  "id": "u224"
+ },
+ {
+  "voice": "narrator",
+  "text": "Has it got eight legs?",
+  "id": "u225"
  }
 ]
