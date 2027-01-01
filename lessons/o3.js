@@ -18,8 +18,8 @@
     frog:   { label: "frog",   img: "frog",   say: [" frog"] },
     bee:    { label: "bee",    img: "bee",    say: [" bee ", " bees ", " be ", " b "] },
     spider: { label: "spider", img: "spider", say: [" spider"] },
-    "long-tail":  { label: "a long tail",  img: "long-tail",  phrase: true, say: [" long tail", " long tale"] },
-    "short-tail": { label: "a short tail", img: "short-tail", phrase: true, say: [" short tail", " short tale"] }
+    "long-tail":  { label: "a long tail",  img: "long-tail",  say: [" long tail", " long tale"] },
+    "short-tail": { label: "a short tail", img: "short-tail", say: [" short tail", " short tale"] }
   };
 
   /* one sentence: It's got … */
