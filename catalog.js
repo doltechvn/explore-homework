@@ -17,6 +17,7 @@
   const act = (id, name) => ({ id, img: "assets/unit-j/act-" + id + ".webp", name });
   const club = (id, name) => ({ id, img: "assets/unit-l/club-" + id + ".webp", name });
   const kite = (id, name) => ({ id, img: "assets/unit-m/kite-" + id + ".webp", name });
+  const sea = (id, name) => ({ id, img: "assets/unit-n/sea-" + id + ".webp", name });
   const bld = (id, name) => ({ id, img: "assets/unit-k/bld-" + id + ".webp", name });
   const costume = (id, name) => ({ id, img: "assets/unit-h/costume-" + id + ".webp", name });
   const toy = (id, name) => ({ id, img: "assets/unit-e/toy-" + id + ".webp", name });
@@ -323,15 +324,27 @@
         ]
       },
       {
-        /* Unit N — At the beach (map approved 31/12/2026). The rewards (My Coral Reef) and the logo come next. */
+        /* Unit N — At the beach (map approved 31/12/2026). Reward pictures: explore-unit-n/scripts/build_unit_n.py. */
         id: "N", title: "At the beach", nick: "Beach Day", badge: "🏖️", ready: true,
         cover: "assets/n1/img/run.webp", bg: "assets/n1/img/beach.webp",
+        logo: { img: "assets/unit-n/logo.webp", text: "BEACH DAY" },
+        street: { img: "assets/unit-n/street.webp", title: "My Coral Reef",
+          spots: [[12.5, 81], [30.8, 81], [49.7, 81], [68.3, 81], [86.5, 81]], cart: { w: 16.5, base: 2 } },
+        rewardPrompt: "Pick a sea friend for your reef!",
+        rewardButton: "ADD TO MY REEF",
+        rewardGoal: "Get all 5 sea friends to win the *Beach Day logo*!",
+        logoSay: "Hooray! What a great beach day!",
         lessons: [
-          { id: "N1", title: "Things at the Beach", skills: ["L", "S"], file: "lessons/n1.js", ready: true, cover: "assets/n1/img/see-shell.webp", bg: "assets/n1/img/beach.webp" },
-          { id: "N2", title: "Read and write: Sand, Shells and Water", skills: ["R", "W"], file: "lessons/n2.js", ready: true, cover: "assets/n2/img/say-shells.webp", bg: "assets/n2/img/sand-page.webp" },
-          { id: "N3", title: "Fun at the Beach", skills: ["L", "S"], file: "lessons/n3.js", ready: true, cover: "assets/n3/img/tour-0.webp", bg: "assets/n3/img/shore.webp" },
-          { id: "N4", title: "Read and write: Jill's Beach Photos", skills: ["R", "W"], file: "lessons/n4.js", ready: true, cover: "assets/n4/img/jill.webp", bg: "assets/n4/img/beach.webp" },
-          { id: "N5", title: "Our Beach Day", skills: ["L", "S", "R", "W"], file: "lessons/n5.js", review: true, ready: true, cover: "assets/n5/img/day-kite.webp", bg: "assets/n5/img/beach.webp" }
+          { id: "N1", title: "Things at the Beach", skills: ["L", "S"], file: "lessons/n1.js", ready: true, cover: "assets/n1/img/see-shell.webp", bg: "assets/n1/img/beach.webp",
+            rewards: [sea("starfish", "Starfish"), sea("seahorse", "Seahorse"), sea("crab", "Crab"), sea("clownfish", "Clownfish")] },
+          { id: "N2", title: "Read and write: Sand, Shells and Water", skills: ["R", "W"], file: "lessons/n2.js", ready: true, cover: "assets/n2/img/say-shells.webp", bg: "assets/n2/img/sand-page.webp",
+            rewards: [sea("dolphin", "Dolphin"), sea("whale", "Whale"), sea("seal", "Seal"), sea("pufferfish", "Pufferfish")] },
+          { id: "N3", title: "Fun at the Beach", skills: ["L", "S"], file: "lessons/n3.js", ready: true, cover: "assets/n3/img/tour-0.webp", bg: "assets/n3/img/shore.webp",
+            rewards: [sea("stingray", "Stingray"), sea("lobster", "Lobster"), sea("squid", "Squid"), sea("swordfish", "Swordfish")] },
+          { id: "N4", title: "Read and write: Jill's Beach Photos", skills: ["R", "W"], file: "lessons/n4.js", ready: true, cover: "assets/n4/img/jill.webp", bg: "assets/n4/img/beach.webp",
+            rewards: [sea("narwhal", "Narwhal"), sea("walrus", "Walrus"), sea("otter", "Sea otter"), sea("manatee", "Manatee")] },
+          { id: "N5", title: "Our Beach Day", skills: ["L", "S", "R", "W"], file: "lessons/n5.js", review: true, ready: true, cover: "assets/n5/img/day-kite.webp", bg: "assets/n5/img/beach.webp",
+            rewards: [sea("mermaid", "Mermaid"), sea("seadragon", "Sea dragon"), sea("anglerfish", "Anglerfish"), sea("clam", "Pearl clam")] }
         ]
       }
     ]
