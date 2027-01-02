@@ -17,6 +17,7 @@
 | Unit K | K1–K5 + nền + phần thưởng "My Little Town" (hàm `bld()` trong `catalog.js`) + logo LITTLE TOWN — nhánh `unit-k` (Huy), **lên web chính 2026-12-30** — xem SOURCE_OF_TRUTH Changelog 12-29. Map, script hình, giọng gốc: `explore-unit-k/` (ngoài git, máy Huy). Giọng luôn chạy với `--unit k` |
 | Unit L | L1–L5 + nền + phần thưởng "My Secret Clubhouse" (hàm `club()` trong `catalog.js`) + logo CLUBHOUSE — nhánh `unit-l` (Huy), **lên web chính 2026-12-31** — xem SOURCE_OF_TRUTH Changelog 12-31. Map, script hình, giọng gốc: `explore-unit-l/` (ngoài git, máy Huy). Giọng luôn chạy với `--unit l` |
 | Unit M | M1–M5 + nền + phần thưởng "My Kite Sky" (hàm `kite()` trong `catalog.js`) + logo MY DAY — nhánh `unit-m` + engine hiện tại đơn `engine-present` (Huy), **lên web chính 2026-12-31** — xem SOURCE_OF_TRUTH Changelog 12-30, 12-31. Map, script hình, giọng gốc: `explore-unit-m/` (ngoài git, máy Huy). Giọng luôn chạy với `--unit m` |
+| Unit N | N1–N5 + nền + phần thưởng "My Coral Reef" (hàm `sea()` trong `catalog.js`) + logo BEACH DAY — nhánh `unit-n` + engine số 13–20 và câu sau "not" `engine-beach` (Huy), **chưa gộp `main`** — xem SOURCE_OF_TRUTH Changelog 12-31, 01-02. Map, script hình, giọng gốc: `explore-unit-n/` (ngoài git, máy Huy). Giọng luôn chạy với `--unit n` |
 | Unit H | Map đã chốt (mục 3), slide đã tải về máy, **chưa viết code** |
 
 ## 2. Việc kế tiếp (theo thứ tự)
