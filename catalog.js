@@ -18,6 +18,7 @@
   const club = (id, name) => ({ id, img: "assets/unit-l/club-" + id + ".webp", name });
   const kite = (id, name) => ({ id, img: "assets/unit-m/kite-" + id + ".webp", name });
   const sea = (id, name) => ({ id, img: "assets/unit-n/sea-" + id + ".webp", name });
+  const dino = (id, name) => ({ id, img: "assets/unit-o/dino-" + id + ".webp", name });
   const bld = (id, name) => ({ id, img: "assets/unit-k/bld-" + id + ".webp", name });
   const costume = (id, name) => ({ id, img: "assets/unit-h/costume-" + id + ".webp", name });
   const toy = (id, name) => ({ id, img: "assets/unit-e/toy-" + id + ".webp", name });
@@ -345,6 +346,30 @@
             rewards: [sea("narwhal", "Narwhal"), sea("walrus", "Walrus"), sea("otter", "Sea otter"), sea("manatee", "Manatee")] },
           { id: "N5", title: "Our Beach Day", skills: ["L", "S", "R", "W"], file: "lessons/n5.js", review: true, ready: true, cover: "assets/n5/img/day-kite.webp", bg: "assets/n5/img/beach.webp",
             rewards: [sea("mermaid", "Mermaid"), sea("seadragon", "Sea dragon"), sea("anglerfish", "Anglerfish"), sea("clam", "Pearl clam")] }
+        ]
+      },
+      {
+        /* Unit O — My Zoo (map approved 31/12/2026). Reward pictures: explore-unit-o/scripts/build_unit_o.py. */
+        id: "O", title: "At the zoo", nick: "My Zoo", badge: "🦁", ready: true,
+        cover: "assets/o1/img/lion-1.webp", bg: "assets/unit-o/bg-unit.webp",
+        logo: { img: "assets/unit-o/logo.webp", text: "ZOO STAR" },
+        street: { img: "assets/unit-o/street.webp", title: "My Dino Island",
+          spots: [[12.4, 80], [30.7, 80], [49.7, 80], [68.2, 80], [86.5, 80]], cart: { w: 16.5, base: 2 } },
+        rewardPrompt: "Pick a dino for your island!",
+        rewardButton: "ADD TO MY ISLAND",
+        rewardGoal: "Get all 5 dinos to win the *My Zoo logo*!",
+        logoSay: "Hooray! What a great zoo show!",
+        lessons: [
+          { id: "O1", title: "Big animals at the zoo", skills: ["L", "S"], file: "lessons/o1.js", ready: true, cover: "assets/o1/img/elephant-1.webp", bg: "assets/unit-o/bg-o1.webp",
+            rewards: [dino("trex", "T-rex"), dino("threehorn", "Three-horn dino"), dino("longneck", "Long-neck dino"), dino("spiky", "Spiky-back dino")] },
+          { id: "O2", title: "Read and write: big or small?", skills: ["R", "W"], file: "lessons/o2.js", ready: true, cover: "assets/o2/img/elephant-11s.webp", bg: "assets/o2/img/baby-house.webp",
+            rewards: [dino("egg", "Baby dino in an egg"), dino("sleepy", "Sleepy baby dino"), dino("twins", "Dino twins"), dino("mummy", "Mummy and baby dino")] },
+          { id: "O3", title: "Small animals at the zoo", skills: ["L", "S"], file: "lessons/o3.js", ready: true, cover: "assets/o3/img/monkey-1.webp", bg: "assets/unit-o/bg-o3.webp",
+            rewards: [dino("swim", "Swimming dino"), dino("fly", "Flying dino"), dino("duckbill", "Duck-bill dino"), dino("fishing", "Fishing dino")] },
+          { id: "O4", title: "Read and write: animal riddles", skills: ["R", "W"], file: "lessons/o4.js", ready: true, cover: "assets/o3/img/lizard-1.webp", bg: "assets/unit-o/bg-o4.webp",
+            rewards: [dino("rainbow", "Rainbow dino"), dino("crystal", "Crystal dino"), dino("reading", "Reading dino"), dino("detective", "Detective dino")] },
+          { id: "O5", title: "Our zoo show", skills: ["L", "S", "R", "W"], file: "lessons/o5.js", review: true, ready: true, cover: "assets/o5/img/frog-jump.webp", bg: "assets/o5/img/zoo.webp",
+            rewards: [dino("king", "King dino"), dino("rock", "Rock star dino"), dino("party", "Party dino"), dino("lava", "Lava dino")] }
         ]
       }
     ]
